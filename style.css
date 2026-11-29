@@ -325,14 +325,14 @@ float: right; margin-right: 20px;z-index: -200;font-size: 20px;color:crimson; bo
 }
 
 
-.balk  {  border: solid 4px #FFCC99;  z-index: -400;
+.balk  {  border: solid 4px #FFCC99;  z-index: -400;position: relative;
 }
 
 
-.streep  {  border: solid 9px #001970;  z-index: -500; 
+.streep  {  border: solid 9px #001970;  z-index: -300; position: relative;
 }
 
-#strip  {  border: solid 10px #001970;  z-index: -500; 
+#strip  {  border: solid 10px #001970;  z-index: -500; position: relative;
 }
 
 
@@ -479,8 +479,15 @@ filter:opacity(75%);
 
 .info {
  
-background : linear-gradient(90deg,#00CCFF,#66CCFF); color: white; 
-border-radius: 5px; z-index: -500; width: 51px; height: 34px; font-size: 17px; display:block; margin: auto auto auto auto; z-index:-300;
+background: linear-gradient(90deg, #FF5F6D, #FFC371);
+color: white;
+border: 1px solid #FFD699;
+box-shadow: 0 0 10px rgba(255,140,0,0.4);
+
+
+
+
+ z-index: -500; width: 51px; height: 34px; font-size: 17px; display:block; margin: auto auto auto auto; z-index:-300;
 
 
 }
