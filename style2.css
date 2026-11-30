@@ -357,7 +357,7 @@ i.fa-step-backward {
 .header {
 background-color: black; 
  
-color:Silver;     margin: -19px -19px -19px -19px;  font-family: Arial ,Helvetica,sans-serif; z-index: -200; padding-bottom: 15px;
+color:Silver;     margin: -19px -19px -19px -19px;  font-family: Arial ,Helvetica,sans-serif; padding-bottom: 15px;
 }
 
 
@@ -430,9 +430,9 @@ animation: trackPulse 8s ease-in-out infinite;
     display: flex;
     align-items: center;
     justify-content: center;
-z-index: -600;
+z-index: 10;
     margin: auto;
-
+position: relative;
     background: linear-gradient(
         180deg,
         #160000 0%,
@@ -952,7 +952,7 @@ z-index: -400;  margin: -15px auto auto auto ; background:linear-gradient(45deg,
 .new {  color: #009999; font-size: 15px; font-family: Arial ,Helvetica,sans-serif; font-style: italic;
 }
 
-   .arrow {   background: linear-gradient(90deg,transparent,#FFFACD,transparent);  margin-left: -10px; margin-right: -10px; border: solid 1px #FF0000; z-index: -20;
+   .arrow {   background: linear-gradient(90deg,transparent,#FFFACD,transparent);  margin-left: -10px; margin-right: -10px; border: solid 1px #D61F26; z-index: -200; position: relative;
 }
 
 
@@ -2222,7 +2222,11 @@ background: #FF2A2A;
     display:flex;
     justify-content:center;
     align-items:flex-end;
-    gap:4px; z-index: -800;
+    gap:4px; 
+z-index: -200;
+position: relative;
+ opacity: 0.8;
+
 }
 
 .spectrum span{

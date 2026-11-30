@@ -5377,7 +5377,7 @@ timeCategory: "soulshow",
     artist: "Vanity Six ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Vanity Six - Nasty Girl (maxi).mp3",
-
+year: 1982,
    timeCategory: "eighties"
 }, 
 
@@ -5955,7 +5955,7 @@ playcount: 0
     artist: "Gary Byrd   ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Gary Byrd - The Crown (eighties).mp3",
-  volumeBoost: 3.0,
+  volumeBoost: 3.5,
  timeCategory: "eighties"
 
 },
@@ -8585,7 +8585,8 @@ volumeBoost: 2.0
     artist: "Snap",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Snap- Exterminate (maxi).mp3",
-       timeCategory: "nineties"
+       timeCategory: "nineties",
+volumeBoost: 1.50
 }, 
 
 
@@ -13228,7 +13229,8 @@ year: 1982,
     artist: "Tanner Adell ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
-        timeCategory: "afternoon"
+        timeCategory: "afternoon",
+ year: 2026
 },
 
 
@@ -13238,7 +13240,8 @@ year: 1982,
     artist: "Rose Gray",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
-        timeCategory: "afternoon"
+        timeCategory: "afternoon",
+     year: 2026
 },
 
 {
@@ -15810,7 +15813,8 @@ quickFade: true
     artist: "Bebe Rexha",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bebe Rexha & Alok - Deep In Your Love.mp3",
-         timeCategory: "afternoon"
+         timeCategory: "afternoon",
+ year: 2024
 }, 
 
 {
@@ -16561,7 +16565,7 @@ year:2026
     artist: "KC Sunshine Band ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/KC - All In Mix.mp3",
-year: 2023,
+year: 1975,
     timeCategory: " afternoon"
 }, 
 
@@ -16579,7 +16583,7 @@ year: 2023,
     artist: "Rose Royce ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Rose Royce - Carwash Crossfade.mp3",
-year: 2023,
+year: 1976,
     timeCategory: " afternoon"
 }, 
 
@@ -16845,7 +16849,7 @@ year: 1982
     artist: "Kiesza  ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Kiesza - Giant In My Heart.mp3",
- 
+ volumeBoost: 1.5,
     timeCategory: "afternoon"
 
 },
@@ -17095,6 +17099,15 @@ playcount: 0
 
 
 
+ {
+     name: "The Crown",
+    artist: "Gary Byrd   ",
+    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+    path: "https://danceoldies10.netlify.app/Gary Byrd - The Crown.mp3",
+ volumeBoost: 3.5,
+ timeCategory: "afternoon"
+
+},
 
 
 
@@ -17684,15 +17697,6 @@ year:2024
 
 
 
-{
-    name: "  Giant In My Heart",
-    artist: "Kiesza ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://jazzmusic05.netlify.app/Kiesza - Giant In My Heart (crossfade).mp3",
-       timeCategory: "afternoon"
-
-  
-},
 
 
 {
@@ -19210,15 +19214,6 @@ year: 2023
 
 
 
-{
-     name: " Free Yourself",
-    artist: "Jessie Ware  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
-        timeCategory: "evening",
-year:2023
-},
-
 
 {
      name: " We Connect  ",
@@ -20589,7 +20584,15 @@ isNew: true
 },
 
 
-
+{
+    name: "Turn The Music Up!",
+    artist: "Players Association ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
+    timeCategory: "evening",
+    quickFade: true,
+    volumeBoost: 2.55
+    },
 
 
 
@@ -24463,6 +24466,15 @@ volumeBoost: 1.0
 
 
 
+{
+    name: "  Giant In My Heart",
+    artist: "Kiesza ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://jazzmusic05.netlify.app/Kiesza - Giant In My Heart (crossfade).mp3",
+ timeCategory: " evening-late",
+ volumeBoost: 1.5
+  
+},
 
 
 
@@ -24933,6 +24945,16 @@ year: 2026
 
 
 
+{
+    name: " Straight Ahead ",
+    artist: "Kool & Gang ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://jazzmusic05.netlify.app/Kool & The Gang - Straight Ahead.mp3",
+            timeCategory: "evening-late",
+   year:1984,
+ quickFade: true
+ 
+},
 
 
 
@@ -25905,15 +25927,6 @@ volumeBoost: 2.00,
 
 
 
- {
-     name: "The Crown",
-    artist: "Gary Byrd   ",
-    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "https://danceoldies10.netlify.app/Gary Byrd - The Crown.mp3",
- volumeBoost: 3.0,
- timeCategory: "evening-late"
-
-},
 
 
 
@@ -26598,15 +26611,6 @@ volumeBoost: 0.15
 },
 
 
- {
-     name: "Giant In My Heart ",
-    artist: "Kiesza  ",
-    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "https://danceoldies10.netlify.app/Kiesza - Giant In My Heart.mp3",
- 
-     timeCategory: "evening-late"
-
-},
 
 {
      name: " The Art Of ",
@@ -27989,7 +27993,7 @@ year:2023
     artist: "Bad",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bad Michael Jackson.mp3",
-       timeCategory: "eigties"
+       timeCategory: "eighties"
 }, 
 
 
@@ -30179,7 +30183,8 @@ year: 2021
     artist: "Tanner Adell ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
-        timeCategory: "f afternoon"
+        timeCategory: "f afternoon",
+     year: 2026
 },
 
 
@@ -30189,7 +30194,8 @@ year: 2021
     artist: "Rose Gray",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
-        timeCategory: "f afternoon"
+        timeCategory: "f afternoon",
+     year: 2026
 },
  
 
@@ -30203,7 +30209,14 @@ year: 2021
  timeCategory: "f afternoon"
 },
 
-
+{
+    name: " All In Mix",
+    artist: "KC Sunshine Band ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/KC - All In Mix.mp3",
+year: 1975,
+    timeCategory: "f afternoon"
+}, 
 
 {
     name: " Happy Ending",
@@ -30372,8 +30385,8 @@ timeCategory: "f afternoon"
     artist: "Ava Max ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Ava Max - What s Happening.mp3",
- timeCategory: "f afternoon"
-
+ timeCategory: "f afternoon",
+year: 2020
 },
 
 
@@ -30470,7 +30483,7 @@ timeCategory: "f afternoon"
     artist: "Rose Royce ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Rose Royce - Carwash Crossfade.mp3",
-year: 2023,
+year: 1976,
     timeCategory: "f afternoon"
 }, 
 
@@ -30489,10 +30502,11 @@ year:2004
 
 {
     name: " Saturday Love ",
-    artist: "Cherellecrossfade nasty girl ",
+    artist: "Vanity Six ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Cherelle - Saturday Love crossfade nasty girl.mp3",
-         timeCategory: "f afternoon"
+         timeCategory: "f afternoon",
+year: 1982
 },
 
 
@@ -30519,7 +30533,8 @@ year:2004
     artist: "Bebe Rexha",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bebe Rexha & Alok - Deep In Your Love.mp3",
-         timeCategory: "f afternoon"
+         timeCategory: "f afternoon",
+ year: 2024
 }, 
 
 
@@ -30545,7 +30560,8 @@ year:2004
     artist: "Snap",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Snap- Exterminate (maxi).mp3",
-         timeCategory: "f afternoon"
+         timeCategory: "f afternoon",
+volumeBoost: 1.50
 }, 
 
 
@@ -31086,15 +31102,6 @@ volumeBoost:1.30
 
 
 
- {
-     name: "The Crown",
-    artist: "Gary Byrd   ",
-    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "https://danceoldies10.netlify.app/Gary Byrd - The Crown.mp3",
-  volumeBoost: 3.0,
-timeCategory: "f afternoon"
-
-},
 
 
 
@@ -31710,7 +31717,8 @@ timeCategory: "f evening"
     artist: "Tanner Adell ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
-        timeCategory: "f evening"
+        timeCategory: "f evening",
+ year: 2026
 },
 
 
@@ -31720,7 +31728,8 @@ timeCategory: "f evening"
     artist: "Rose Gray",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
-        timeCategory: "f evening"
+        timeCategory: "f evening",
+     year: 2026
 },
 
 
@@ -32312,7 +32321,16 @@ year: 2022
 },
 
 
-
+{
+    name: " Straight Ahead ",
+    artist: "Kool & Gang ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://jazzmusic05.netlify.app/Kool & The Gang - Straight Ahead.mp3",
+       timeCategory: "f evening",
+   year:1984,
+ quickFade: true
+ 
+},
 
 
 
@@ -32607,7 +32625,7 @@ timeCategory: "f evening"
     path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
     timeCategory: "f evening",
     quickFade: true,
-    volumeBoost: 1.55
+    volumeBoost: 2.55
     },
 
 
@@ -33462,19 +33480,13 @@ year: 2004
     artist: "Vanity Six",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Vanity Six - Nasty Girl (maxi).mp3",
-     timeCategory: "f evening-late"
+     timeCategory: "f evening-late",
+year: 1982
 }, 
 
 
 
 
-{
-    name: " Nasty Girl (maxi)",
-    artist: "Vanity Six",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Vanity Six - Nasty Girl (maxi).mp3",
-     timeCategory: "f evening-late"
-}, 
 
 
 
