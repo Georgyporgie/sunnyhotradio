@@ -86,7 +86,7 @@ src:url(arialbi.ttf);
     position: relative;
     overflow: hidden;
 
-    z-index: -200;
+    z-index: 0;
 
     padding: 12px 15px;
 
@@ -244,7 +244,7 @@ text-shadow:
 }
  
 .seek_slider {
-  width: 60%; color: #060000; z-index:0;
+  width: 60%; color: #060000;
 }
  
 .volume_slider {
@@ -255,7 +255,7 @@ text-shadow:
 .total-duration {
     position: relative;
     overflow: hidden;
-z-index: -600;
+z-index:0;
     font-family: 'Orbitron', sans-serif;
     font-variant-numeric: tabular-nums;
 color: #ff4040;
