@@ -15,8 +15,7 @@ body {
   flex-direction: column;
   justify-content: center;
   margin-top: -90px;
-    position: relative;
-    z-index: 500;
+
 
   /* EXTREME DRAMA START */
   transform: scale(0.2) translateY(200px) rotateX(35deg);
@@ -672,7 +671,7 @@ color: black;background-color: #FFCC99;border-radius:5px;
 .topnav {
   overflow: hidden;
    background: linear-gradient(45deg,#000000,#333);
-  position: relative;  margin: -9px -9px -9px -9px;  border: solid 1px   #C62828;
+  margin: -9px -9px -9px -9px;  border: solid 1px   #C62828;
 
 
 }
@@ -951,9 +950,8 @@ z-index: -400;  margin: -15px auto auto auto ; background:linear-gradient(45deg,
 .new {  color: #009999; font-size: 15px; font-family: Arial ,Helvetica,sans-serif; font-style: italic;
 }
 
-   .arrow {   background: linear-gradient(90deg,transparent,#FFFACD,transparent);  margin-left: -10px; margin-right: -10px; border: solid 1px #D61F26; z-index: 0; position: relative;
+   .arrow {   background: linear-gradient(180deg,transparent,#FFFACD,transparent);  margin-left: -10px; margin-right: -10px; z-index: 0;position: relative;
 }
-
 
 
 .high  {  text-decoration: overline  underline ; color: #990066;
