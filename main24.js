@@ -36137,4 +36137,4 @@ function toggleUpcomingTracks() {
 
 
 document.getElementById("volume-value").textContent =
-    "VOL " + volume_slider.value + "%";
+    "vol " + volume_slider.value + "%";
