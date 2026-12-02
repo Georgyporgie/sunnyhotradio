@@ -508,21 +508,15 @@ scheduleMidnightReset();
       <div class="total-duration"><strong>00:00</strong></div>
     </div>
  
-<!-- Define the section for displaying the volume slider -->
-<div class="slider_container">
-  <i class="fa fa-volume-down"></i>
-
-<input type="range"
-       min="1"
-       max="100"
-       value="99"
-       class="volume_slider"
-       oninput="setVolume()">
-
-  <span id="volume-value">99%</span>
-
-  <img id="medio">
+    <!-- Define the section for displaying the volume slider-->
+    <div class="slider_container">
+      <i class="fa fa-volume-down"></i>
+      <input type="range" min="1" max="100"
+        value="99" class="volume_slider" onchange="setVolume()">
+ 
+     <img id= "medio">
 </div>
+  
 <br>
 <br>
 
