@@ -245,7 +245,8 @@ text-shadow:
 }
  
 .seek_slider {
-  width: 60%; color: #060000;
+  width: 60%; color: #060000;    pointer-events: none;
+    cursor: default;
 }
  
 
@@ -2274,4 +2275,20 @@ position: relative;
 
 .slider_container    {  color: black;
 
+}
+
+
+
+#volume-value {
+    margin-left: 10px;
+    min-width: 45px;
+
+    font-family: 'Orbitron', sans-serif;
+    color: #ff4040;
+
+    text-shadow:
+        0 0 5px #ff0000,
+        0 0 10px #ff0000;
+
+    font-weight: bold;
 }

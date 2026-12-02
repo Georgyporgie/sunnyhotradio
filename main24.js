@@ -35785,9 +35785,10 @@ function seekTo() {
 }
 
 function setVolume() {
-  curr_track.volume = volume_slider.value / 100;
-updateSpectrumVolume();
-
+    curr_track.volume = volume_slider.value / 100;
+    document.getElementById("volume-value").textContent =
+        volume_slider.value + "%";
+    updateSpectrumVolume();
 }
 
 
@@ -36132,3 +36133,8 @@ function toggleUpcomingTracks() {
         ? "block"
         : "none";
 }
+
+
+
+document.getElementById("volume-value").textContent =
+    "VOL " + volume_slider.value + "%";
