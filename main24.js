@@ -1795,7 +1795,7 @@ timeCategory: "ballads",
     path: "https://jazzmusic05.netlify.app/Ray Parker jr - A woman needs love.mp3",
           timeCategory: "ballads",
     quickFade: true,
-    volumeBoost: 2.5
+  volumeBoost: 3.0
 
 },
 
@@ -4362,7 +4362,7 @@ volumeBoost: 0.65,
     path: "https://jazzmusic05.netlify.app/Change - A lovers Holiday.mp3",
     year: 1979,
    timeCategory: "seventies",
-volumeBoost: 2.0
+volumeBoost: 2.5
   
 },
 
@@ -5731,7 +5731,7 @@ timeCategory: "eighties"
     path: "https://jazzmusic05.netlify.app/Ray Parker jr - A woman needs love.mp3",
         timeCategory: "eighties",
     quickFade: true,
-      volumeBoost: 2.5
+   volumeBoost: 3.0
 
 },
 
@@ -14745,7 +14745,7 @@ timeCategory: "afternoon"
     path: "https://jazzmusic05.netlify.app/Ray Parker jr - A woman needs love.mp3",
         timeCategory: "afternoon",
     quickFade: true,
-  volumeBoost: 2.5
+  volumeBoost: 3.0
 
 },
 
@@ -17909,7 +17909,7 @@ year: 2024
    quickFade: true,
    year:2024,
    isLoud: true,          
-    loudnessValue: 0.75
+    loudnessValue: 0.65
 },
 
 {
@@ -21183,7 +21183,7 @@ quickFade: true
     path: "https://jazzmusic05.netlify.app/Change - A lovers Holiday.mp3",
     year: 1979,
    timeCategory: "evening",
-volumeBoost: 2.0
+volumeBoost: 2.5
   
 },
 
@@ -28145,15 +28145,7 @@ year:2017
 },
 
 
-{
-     name: "  Houdini (maxi)",
-    artist: "Dua Lipa  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic07.netlify.app/Dua Lipa - Houdin1 (maxi).mp3",
-  timeCategory: "evening-late",
-  isLoud: true,          
-  loudnessValue: 0.80
-},
+
 
 
 
@@ -33707,16 +33699,6 @@ volumeBoost: 0.90
 
 
 
-{
-    name: "Autonomy",
-    artist: "Bob Harsher ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Bob Harsher - Autonomy.mp3",
-      timeCategory: "f evening-late",
-  year: 2022
-
-},
-
 
 
 
@@ -34625,7 +34607,7 @@ volumeBoost: 1.0
 year:2024,
 quickFade: true,
 isLoud: true,          
- loudnessValue: 0.70
+    loudnessValue: 0.65
 },
 
 
@@ -35165,7 +35147,7 @@ const isNonMusic = [
     "intro",
     "discjockeys",
     "sunny ship",
-    "broadcast amsterdam",
+    "Broadcast amsterdam2",
     "audio",
     "just for",
     "female dj1best",
@@ -35932,7 +35914,8 @@ const jingleFolders = [
   "discjockeys",
   "effects",
   "games",
-"audio"
+"audio",
+"Broadcast Amsterdam2"
 ];
 
 
@@ -36035,7 +36018,7 @@ function renderLiveLog(currentTrack) {
     ${
       currentTrack.path &&
       !badPaths.some(b => currentTrack.path.toLowerCase().includes(b)) &&
-      !currentTrack.path.toLowerCase().includes("broadcast amsterdam") &&
+      !currentTrack.path.toLowerCase().includes("Broadcast amsterdam2") &&
       !currentTrack.path.toLowerCase().includes("sunny")
         ? `<span id="vinyl-icon"></span>`
         : ""
@@ -36117,8 +36100,8 @@ function showNextTracks() {
         path.includes("Soulshow intro") ||
         path.includes("Soulshow intro2") ||
         path.includes("soulshow tune01") ||
-       path.includes("reklame")
-  
+       path.includes("reklame")||
+  path.includes("Broadcast Amsterdam2")
   );
 })
         .slice(0, 5)
