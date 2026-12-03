@@ -20373,6 +20373,142 @@ isLoud: true,
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+    name: "   Golden",
+    artist: "Cannons",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Cannons - Golden.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+
+{
+    name: "  The Music s No Good (new)",
+    artist: "Cher",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Cher - The Music s No Good (new).mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+
+{
+    name: "   Tell Me",
+    artist: "Clementine Douglas",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Clementine Douglas  Tell Me.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+{
+    name: "  Feedback",
+    artist: "Janet Jackson ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Janet Jackson - Feedback.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+
+{
+    name: " With You",
+    artist: "Kiesza  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Kiesza - With You.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+{
+    name: " Lottery ",
+    artist: "Latto ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Latto - Lottery.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+{
+    name: "  Ms Jackson  ",
+    artist: "Outkast",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Outkast - Ms Jackson.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+{
+    name: "   Blurred Lines ",
+    artist: "Pharelll ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Pharelll - Blurred Lines.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+{
+    name: "  Thorn ",
+    artist: "The Knocks and Dragonette  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/The Knocks and Dragonette - Thorn.mp3",
+year: 2023,
+    timeCategory: "evening"
+}, 
+
+
+
+
+
+
 {
     name: " Miss You much",
     artist: "Janet Jackson ",
@@ -31466,6 +31602,98 @@ year: 2023
 
 
 
+{
+    name: "   Golden",
+    artist: "Cannons",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Cannons - Golden.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+
+{
+    name: "  The Music s No Good (new)",
+    artist: "Cher",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Cher - The Music s No Good (new).mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+
+{
+    name: "   Tell Me",
+    artist: "Clementine Douglas",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Clementine Douglas  Tell Me.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+{
+    name: "  Feedback",
+    artist: "Janet Jackson ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Janet Jackson - Feedback.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+
+{
+    name: " With You",
+    artist: "Kiesza  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Kiesza - With You.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+{
+    name: " Lottery ",
+    artist: "Latto ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Latto - Lottery.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+{
+    name: "  Ms Jackson  ",
+    artist: "Outkast",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Outkast - Ms Jackson.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+{
+    name: "   Blurred Lines ",
+    artist: "Pharelll ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Pharelll - Blurred Lines.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
+
+{
+    name: "  Thorn ",
+    artist: "The Knocks and Dragonette  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/The Knocks and Dragonette - Thorn.mp3",
+year: 2023,
+    timeCategory: "f evening"
+}, 
+
 
 
 
@@ -35706,7 +35934,6 @@ function updateSpectrumVolume() {
             `scaleY(${Math.max(curr_track.volume, 0.1)})`;
     });
 }
-
 
 function seekUpdate() {
   let seekPosition = 0;
