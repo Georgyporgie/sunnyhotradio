@@ -4680,10 +4680,30 @@ part: 1
 
 
 
+{
+     name: "Relight My Fire",
+    artist: "Dan Hartman",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemusic04.netlify.app/Dan Hartman Relight My Fire.mp3",
+    timeCategory: "soulshow",
+volumeBoost: 4.0,
+part: 2
+},
 
 
 
 
+{
+    name: "Sweet Lucy",
+    artist: "Raoul de Souza ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
+   timeCategory: "soulshow",
+volumeBoost: 3.30,
+ part: 3
+
+
+},
 
 
 {
@@ -4701,65 +4721,7 @@ part: 4
 
 
 
-{
-    name: "Ain't We Funkin' Now",
-    artist: "Brothers Johnson",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies02.netlify.app/Brothers Johnson - Ain't We Funkin' Now!!2.mp3",
-         timeCategory: "soulshow",
-part: 5
 
-},
-
-
-{
-     name: " One nation Under A Groove  ",
-    artist: " Funkadelic ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies09.netlify.app/One nation under a groove -  Funkadelic.mp3",
-    timeCategory: "soulshow",
-part: 6
-
-
-},
-
-{
-    name: "Celebration  ",
-    artist: "Kool & Gang ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://jazzmusic05.netlify.app/Kool & Gang - Celebration.mp3",
-        timeCategory: "soulshow",
-    quickFade: true,
- part: 7
-},
-
-
-
-
-
-{
-    name: " I Want Your Love",
-    artist: "Chic",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Chic - I Want Your Love (soulshow).mp3",
-   timeCategory: "soulshow",
- part: 8
-},
-
-
-
-
-{
-    name: "Sweet Lucy",
-    artist: "Raoul de Souza ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
-   timeCategory: "soulshow",
-volumeBoost: 0.30,
- part: 9
-
-
-},
 
 {
     name: "Tighten Up ",
@@ -4767,7 +4729,7 @@ volumeBoost: 0.30,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Archie Bell - Tighten Up.mp3",
    timeCategory: "soulshow",
- part: 10
+ part: 5
 },
 
 
@@ -4778,33 +4740,9 @@ volumeBoost: 0.30,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Dr John - Right Place Wrong Time.mp3",
    timeCategory: "soulshow",
- part: 11
+ part: 6
 },
 
-
-{
-    name: "Do It Again ",
-    artist: "Staple Singers ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Staple Singers - Do It Again.mp3",
-   timeCategory: "soulshow",
- part: 12,
-
-year: 1975
-},
-
-
-
-
-{
-    name: " Get On Up (maxi) ",
-    artist: " Jazzy Dee",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://jazzmusic05.netlify.app/Jazzy Dee - Get On Up (maxi).mp3",
-        timeCategory: "soulshow",
-    quickFade: true,
-  part: 13
-},
 
 {
     name: " Make Luv",
@@ -4813,7 +4751,7 @@ year: 1975
     path: "https://sunnydance25.netlify.app/Room 5 - Make Luv feat. Oliver Cheatham.mp3",
 
          timeCategory: "soulshow",
-part:14
+part:7
 }, 
 
 
@@ -4823,7 +4761,7 @@ part:14
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/Kool & The Gang - Megamix soulshow!.mp3",
     timeCategory: "soulshow",
- part: 15
+ part:8
 
 },
 
@@ -4837,7 +4775,7 @@ part:14
     path: "https://sunnydance25.netlify.app/KC - All In Mix.mp3",
 year: 1975,
     timeCategory: " soulshow",
-part:16
+part:9
 }, 
 
 {
@@ -4848,7 +4786,7 @@ part:16
         timeCategory: "soulshow",
      quickFade: true,
     volumeBoost:2.50,
-part: 16
+part: 10
 },
 
 {
@@ -4859,7 +4797,7 @@ part: 16
          timeCategory: "soulshow",
  quickFade: true,
     volumeBoost: 0.45,
-part:17
+part:11
 },
 
 
@@ -4872,7 +4810,7 @@ part:17
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow tussen2.mp3",
     timeCategory: "soulshow",
-part:18
+part:12
 },
 
 
@@ -4882,7 +4820,7 @@ part:18
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/George mcGray - Rock Me Baby.mp3",
     timeCategory: "soulshow",
-part: 19
+part: 13
 },
 
 
@@ -4892,55 +4830,11 @@ part: 19
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3",
     timeCategory: "soulshow",
-part: 20
+part: 14
 },
 
 
 
-
-{
-     name: "Fantasy (maxi)",
-    artist: "EWF ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic04.netlify.app/EWF Fantasy.mp3",
-    timeCategory: "soulshow",
-volumeBoost: 1.5,
-part:21
-
-},
-
-
-{
-    name: " It's All The Way Live (1978)",
-    artist: "Lakeside ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies04.netlify.app/Lakeside - It's All The Way Live.mp3",
-         timeCategory: "soulshow",
-volumeBoost: 0.35,
-part: 22
-},
-
-{
-     name: "Intro",
-    artist: "Soulshow  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3",
-    timeCategory: "soulshow",
-part: 23
-
-},
-
-{
-    name: " What You Waiting For  ",
-    artist: "Stargard",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies08.netlify.app/Stargard - What you waiting for.mp3",
-timeCategory: "soulshow",
-    eq: { bass: 2, mid: 2, treble: +1 } ,
-volumeBoost: 0.75,
- playcount: 0,
-part: 24
-},
 
 {
      name: "Intro",
@@ -4948,7 +4842,7 @@ part: 24
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/soulshow tune01.mp3",
     timeCategory: "soulshow",
-part: 25
+part: 15
 
 },
 
@@ -4960,7 +4854,7 @@ part: 25
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Word up cameo.mp3",
         timeCategory: "soulshow",
-part: 26
+part: 16
 },
 
 {
@@ -4972,7 +4866,7 @@ part: 26
  quickFade: true,
   volumeBoost: 0.45,
     playcount: 0,
-part: 27
+part: 17
 
 },
 
@@ -4984,7 +4878,7 @@ part: 27
     path: "https://danceoldies10.netlify.app/Brass Construction - Movin'.mp3",
  
  timeCategory: "soulshow",
-part: 28
+part: 18
 },
 
 
@@ -5005,7 +4899,7 @@ part: 28
   
  timeCategory: "soulshow",
 volumeBoost: 0.20,
-part: 29
+part: 19
 
 },
 {
@@ -5014,7 +4908,7 @@ part: 29
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3",
     timeCategory: "soulshow",
-part: 18
+part: 20
 },
 
 
@@ -5024,7 +4918,7 @@ part: 18
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow intro.mp3",
     timeCategory: "soulshow",
-part: 30
+part: 21
 },
 
 
@@ -5037,7 +4931,7 @@ part: 30
            timeCategory: "soulshow",
 quickFade: true,
 volumeBoost: 0.40,
-part: 21
+part: 2
 },
 
 
@@ -5061,8 +4955,8 @@ part: 22
     path: "https://danceoldies08.netlify.app/Dazz Band Let It All Blow.mp3",
     playcount: 0,
 timeCategory: "soulshow",
-  volumeBoost: 0.40
-
+  volumeBoost: 0.40,
+part: 23
 },
 
 
@@ -5533,9 +5427,9 @@ year: 1982,
     artist: "Rose Royce ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Rose Royce - RR Express (maxi).mp3",
-   volumeBoost: 3.0,
- timeCategory: "eighties"
-
+   volumeBoost: 3.5,
+ timeCategory: "eighties",
+     quickFade: true
 },
 
 
@@ -31808,7 +31702,15 @@ timeCategory: "f evening"
 
 
 
+{
+     name: "Relight My Fire",
+    artist: "Dan Hartman",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemusic04.netlify.app/Dan Hartman Relight My Fire.mp3",
+ timeCategory: "f evening",
+volumeBoost: 4.0
 
+},
 
 
 
@@ -33141,9 +33043,8 @@ year: 2025
     artist: "Rose Royce ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Rose Royce - RR Express (maxi).mp3",
- 
-  volumeBoost: 3.0,
-
+     quickFade: true,
+   volumeBoost: 3.5,
  timeCategory: "f evening-late"
 
 },
@@ -35785,12 +35686,17 @@ function seekTo() {
 }
 
 function setVolume() {
+
     curr_track.volume = volume_slider.value / 100;
+
     document.getElementById("volume-value").textContent =
-        volume_slider.value + "%";
+        "VOL " + volume_slider.value + "%";
+
+    document.getElementById("muteBtn").textContent =
+        volume_slider.value == 0 ? "🔇" : "🔊";
+
     updateSpectrumVolume();
 }
-
 
 function updateSpectrumVolume() {
     const bars = document.querySelectorAll('.spectrum span');
@@ -36138,3 +36044,36 @@ function toggleUpcomingTracks() {
 
 document.getElementById("volume-value").textContent =
     "vol " + volume_slider.value + "%";
+
+
+
+
+let previousVolume = 99;
+
+function toggleMute() {
+
+    if (curr_track.volume > 0) {
+
+        previousVolume = volume_slider.value;
+
+        curr_track.volume = 0;
+        volume_slider.value = 0;
+
+        document.getElementById("volume-value").textContent =
+            "VOL 0%";
+
+        document.getElementById("muteBtn").textContent = "🔇";
+
+    } else {
+
+        volume_slider.value = previousVolume;
+        curr_track.volume = previousVolume / 100;
+
+        document.getElementById("volume-value").textContent =
+            " " + previousVolume + "%";
+
+        document.getElementById("muteBtn").textContent = "🔊";
+    }
+
+    updateSpectrumVolume();
+}
