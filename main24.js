@@ -8873,7 +8873,10 @@ timeCategory: "morning"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Switch Disco - React.mp3",
       year: 2025,
+isLoud: true,          
+  loudnessValue: 0.70,
 timeCategory: "morning"
+
 },
 
 {
@@ -20481,7 +20484,9 @@ year: 2023,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Outkast - Ms Jackson.mp3",
 year: 2023,
-    timeCategory: "evening"
+    timeCategory: "evening",
+    isLoud: true,
+    loudnessValue: 0.80
 }, 
 
 
@@ -20621,7 +20626,7 @@ isNew: true
     path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
     timeCategory: "evening",
     quickFade: true,
-    volumeBoost: 2.55
+    volumeBoost: 3.55
     },
 
 
@@ -31671,7 +31676,9 @@ year: 2023,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Outkast - Ms Jackson.mp3",
 year: 2023,
-    timeCategory: "f evening"
+    timeCategory: "f evening",
+    isLoud: true,
+    loudnessValue: 0.80
 }, 
 
 
@@ -32747,7 +32754,7 @@ timeCategory: "f evening"
     path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
     timeCategory: "f evening",
     quickFade: true,
-    volumeBoost: 2.55
+    volumeBoost: 3.55
     },
 
 
@@ -36089,13 +36096,12 @@ function stripAllParentheses(text) {
 
 
 
-
-
 function renderLiveLog(currentTrack) {
+
   // --- BADGE REMOVED COMPLETELY ---
   const formatBadge = () => "";
 
-  // --- MOOD TAGS STILL WORK ---
+  // --- MOOD TAGS ---
   const formatMood = (track) => {
     if (!track.mood) return "";
     return `<span class="mood mood-${track.mood}">${track.mood}</span>`;
@@ -36103,20 +36109,21 @@ function renderLiveLog(currentTrack) {
 
   // --- FILTERING RULES ---
   const excludedTypes = ["classic", "new", "12inch", "maxi"];
+
   const badPaths = [
     "jingle",
     "discjockeys",
     "sunny ship",
     "audio",
     "news",
-    "intro",
-    "sunny"
+    "intro"
   ];
 
   const history = playedTracks
     .slice(0, -1)
     .filter(t => {
-      const p = t.path?.toLowerCase() || "";
+      const p = (t.path || "").toLowerCase();
+
       return (
         !badPaths.some(b => p.includes(b)) &&
         !excludedTypes.includes(t.type)
@@ -36125,14 +36132,21 @@ function renderLiveLog(currentTrack) {
     .reverse()
     .slice(0, 10);
 
+  // --- SHOW VINYL? ---
+  const path = (currentTrack.path || "").toLowerCase();
+
+  const showVinyl =
+    path &&
+    !badPaths.some(b => path.includes(b));
+
   // --- NOW PLAYING ---
   const nowPlayingHTML = `
-    <span style="color:#FFC857;
-  text-shadow:
-    0 0 6px rgba(255,200,87,.35),
-    0 0 12px rgba(255,200,87,.15);
-">
-
+    <span style="
+      color:#FFC857;
+      text-shadow:
+        0 0 6px rgba(255,200,87,.35),
+        0 0 12px rgba(255,200,87,.15);
+    ">
       ${emphasizeKeywords(currentTrack.name)}
     </span>
 
@@ -36149,14 +36163,7 @@ function renderLiveLog(currentTrack) {
 
     <br>
 
-    ${
-      currentTrack.path &&
-      !badPaths.some(b => currentTrack.path.toLowerCase().includes(b)) &&
-      !currentTrack.path.toLowerCase().includes("Broadcast amsterdam2") &&
-      !currentTrack.path.toLowerCase().includes("sunny")
-        ? `<span id="vinyl-icon"></span>`
-        : ""
-    }
+    ${showVinyl ? `<span id="vinyl-icon"></span>` : ""}
   `;
 
   document.getElementById("now-playing-log").innerHTML = nowPlayingHTML;
@@ -36167,11 +36174,11 @@ function renderLiveLog(currentTrack) {
       ? `
         <br>
 
-<strong style="color:#B71C1C; font-style:italic;">
-  played before:
-</strong>
+        <strong style="color:#B71C1C; font-style:italic;">
+          played before:
+        </strong>
 
-        <br>
+        <br><br>
 
         ${history
           .map(t => `
