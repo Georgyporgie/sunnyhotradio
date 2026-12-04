@@ -5200,15 +5200,6 @@ volumeBoost:1.0
   
 },
 
-{
-    name: "Tell Me If You Still Care ",
-    artist: "Sos Band  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies05.netlify.app/SSos Band -Tell Me If You Still Care.mp3",
-  playcount: 0,
-timeCategory: "soulshow",
-  volumeBoost: 0.20
-},
 
 
 
@@ -15543,6 +15534,14 @@ year:2006
 
 
 
+{
+    name: "Nobody is There (new)",
+    artist: "Bebe Rexha ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Bebe Rexha - Nobody is There (new).mp3",
+year: 2026,
+    timeCategory: " afternoon"
+}, 
 
 
 
@@ -30065,7 +30064,7 @@ year: 2025
     artist: "Bebe Rexha ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bebe Rexha - Nobody is There (new).mp3",
-year: 2023,
+year: 2026,
     timeCategory: " f afternoon"
 }, 
 
@@ -30529,7 +30528,7 @@ year:2004
 
 {
     name: " Saturday Love ",
-    artist: "Vanity Six ",
+    artist: "Cherelle ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Cherelle - Saturday Love crossfade nasty girl.mp3",
          timeCategory: "f afternoon",
@@ -30545,13 +30544,7 @@ year: 1982
          timeCategory: "f afternoon"
 }, 
 
-{
-    name: " One In A Million",
-    artist: "Bebe Rexha",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Bebe Rexha - One In A Million.mp3",
-         timeCategory: "f afternoon"
-}, 
+
 
 
 
@@ -31735,7 +31728,8 @@ timeCategory: "f evening"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bebe Rexha - One In A Million insomnia.mp3",
 year: 2023,
-    timeCategory: "f evening"
+    timeCategory: "f evening",
+volumeBoost: 1.50
 }, 
 
 
@@ -31782,15 +31776,7 @@ year: 2026
   year:2022
 },
 
-{
-    name: "Tell Me If You Still Care ",
-    artist: "Sos Band  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies05.netlify.app/SSos Band -Tell Me If You Still Care.mp3",
-  playcount: 0,
-timeCategory: "f evening",
-  volumeBoost: 0.20
-},
+
 
 {
     name: " Won't Forget You",
@@ -36130,7 +36116,7 @@ function renderLiveLog(currentTrack) {
       );
     })
     .reverse()
-    .slice(0, 10);
+    .slice(0, 5);
 
   // --- SHOW VINYL? ---
   const path = (currentTrack.path || "").toLowerCase();
