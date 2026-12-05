@@ -895,7 +895,45 @@ z-index: 200;
 .history-item:last-child {
   border-bottom: none;
 }
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 
+  padding: 8px 12px;
+  margin-bottom: 8px;
+
+  background: rgba(255,255,255,0.04);
+  border-left: 3px solid #D61F26;
+  border-radius: 10px;
+
+  transition: all .25s ease;
+}
+
+.history-item:hover {
+  background: rgba(214,31,38,0.12);
+  transform: translateX(4px);
+}
+
+.history-number {
+  color: #D61F26;
+  font-weight: bold;
+  min-width: 20px;
+}
+
+.history-title {
+  color: #FFC857;
+  font-weight: 600;
+}
+
+.history-by {
+  color: #AFAFAF;
+  font-size: 0.9em;
+}
+
+.history-artist {
+  color: #FFD56A;
+}
 
 .badge, .mood {
   background: goldenrod;
@@ -1851,15 +1889,19 @@ p  {  font-size: 25px; color: black; font-family: Arial ,Helvetica,sans-serif; t
   text-align: center;
 }
 
-#played-before-log,
-#played-before-log * {
-  all: unset;
+#played-before-log strong {
   display: block;
-  color: #2B2B2E;
-  font-family: inherit;
-  font-size: inherit;
-  text-shadow: inherit;
+  text-align: center;
+
+  color: #D61F26;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+
+  margin: 12px 0;
 }
+
 .on-air-banner {
   display: inline-block;
   padding: 4px 12px;
@@ -1872,7 +1914,7 @@ background: #FF2A2A;
   letter-spacing: 1px;
   animation: pulse 1.4s infinite ease-in-out;
   box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
-z-index:-200;
+z-index:1;
   /* Lightbulb glow */
   color: #fff8cc; /* warm lightbulb white-yellow */
   text-shadow:
@@ -2313,4 +2355,11 @@ position: relative; z-index: -400;
     color: #ffffff;
     box-shadow:
         0 0 15px rgba(255,0,0,.8);
+}
+
+.history-time {
+  color: #999;
+  font-size: 0.85em;
+  min-width: 48px;
+  font-family: monospace;
 }
