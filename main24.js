@@ -3094,7 +3094,8 @@ volumeBoost: 1.5
     path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy(strict).mp3",
        quickFade: true,
  timeCategory: "seventies",
-volumeBoost: 0.30
+volumeBoost: 3.30,
+year: 1977
 },
 
 
@@ -4700,7 +4701,8 @@ part: 2
     path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
    timeCategory: "soulshow",
 volumeBoost: 3.30,
- part: 3
+ year: 1977,
+part: 3
 
 
 },
@@ -5604,7 +5606,7 @@ quickFade: true
     artist: " Steve Arrington",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Steve Arrington - Feel So Real (strictlyi).mp3",
-    volumeBoost:1.00,
+    volumeBoost:3.00,
 timeCategory: "eighties"
 
 },
@@ -16195,7 +16197,7 @@ isNew: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Steve Arrington - Feel So Real (maxi).mp3",
     timeCategory: "afternoon",
-       volumeBoost:1.00
+       volumeBoost:3.00
 },
 
 
@@ -29934,8 +29936,8 @@ playcount: 0
 
 
 {
-    name: "Rick Astley ",
-    artist: " Never Gonna Give",
+    name: "Never Gonna Give ",
+    artist: "Rick Astley ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Rick Astley - Never Gonna Give.mp3",
         timeCategory: "f afternoon",
@@ -30148,7 +30150,7 @@ volumeBoost: 2.5
     artist: " Steve Arrington",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Steve Arrington - Feel So Real (maxi).mp3",
-        volumeBoost:1.00,
+        volumeBoost:3.00,
 timeCategory: "f afternoon"
 
 },
@@ -30685,7 +30687,8 @@ year:2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
 timeCategory: "f afternoon",
-volumeBoost: 0.30
+volumeBoost: 3.30,
+year: 1977
 },
 
 
@@ -35551,18 +35554,18 @@ function updateUI(track) {
 
 
 function random_bg_color() {
-  const palette = [
-    "rgb(255, 140, 80)",
-    "rgb(255, 110, 60)",
-    "rgb(200, 60, 120)",
-    "rgb(180, 40, 100)",
-    "rgb(140, 80, 180)",
-    "rgb(120, 60, 160)",
-    "rgb(80, 120, 200)",
-    "rgb(60, 100, 180)",
-    "rgb(150, 90, 200)",
-    "rgb(130, 70, 180)"
-  ];
+const palette = [
+  "#0ea5e9", // bright blue
+  "#06b6d4", // cyan
+  "#14b8a6", // teal
+  "#3b82f6", // electric blue
+  "#6366f1", // indigo
+  "#8b5cf6", // violet
+  "#22c55e", // green
+  "#10b981", // emerald
+  "#38bdf8", // light blue
+  "#a855f7"  // purple
+];
 
   const color = palette[Math.floor(Math.random() * palette.length)];
   document.body.style.background = color;
@@ -36093,7 +36096,19 @@ function renderLiveLog(currentTrack) {
     return `<span class="mood mood-${track.mood}">${track.mood}</span>`;
   };
 
-  // --- FILTERING RULES ---
+ 
+const formatTime = (date) => {
+  return new Date(date).toLocaleTimeString([], {
+    hour: "2-digit",
+    minute: "2-digit"
+  });
+};
+
+
+
+
+
+ // --- FILTERING RULES ---
   const excludedTypes = ["classic", "new", "12inch", "maxi"];
 
   const badPaths = [
@@ -36161,31 +36176,38 @@ function renderLiveLog(currentTrack) {
         <br>
 
         <strong style="color:#B71C1C; font-style:italic;">
-          played before:
+        📻   LAST 5 TRACKS
         </strong>
 
         <br><br>
 
         ${history
-          .map(t => `
-            <div class="history-item" style="margin-bottom:10px;">
+          .map((t, index) => `
+<div class="history-item">
 
-              <span style="color:#FFC857;">
-                ${emphasizeKeywords(stripAllParentheses(t.name))}
-              </span>
+  <span class="history-time">
+    ${formatTime(t.timestamp)}
+  </span>
 
-              <span style="color:#AFAFAF;">
-                by
-              </span>
+  <span class="history-number">
+    ${index + 1}
+  </span>
 
-              <span style="color:#FFD56A;">
-                ${emphasizeKeywords(stripAllParentheses(t.artist))}
-              </span>
+  <span class="history-title">
+    
 
-              ${formatBadge(t)}
-              ${formatMood(t)}
 
-            </div>
+${emphasizeKeywords(stripAllParentheses(t.name))}
+  </span>
+
+  <span class="history-by">by</span>
+
+  <span class="history-artist">
+    ${emphasizeKeywords(stripAllParentheses(t.artist))}
+  </span>
+
+  ${formatMood(t)}
+</div>
           `)
           .join("")}
       `
