@@ -36087,7 +36087,7 @@ function renderLiveLog(currentTrack) {
       );
     })
     .reverse()
-    .slice(0, 5);
+    .slice(0, 10);
 
   // --- SHOW VINYL? ---
   const path = (currentTrack.path || "").toLowerCase();
@@ -36205,7 +36205,7 @@ function showNextTracks() {
                 path.includes("Broadcast Amsterdam2")
             );
         })
-        .slice(0, 10)
+        .slice(0, 5)
         .forEach((track, i) => {
             html += `<div>${i + 1}. ${track.artist} - ${track.name}</div>`;
         });
