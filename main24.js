@@ -36132,7 +36132,7 @@ function renderLiveLog(currentTrack) {
         <br>
 
         <strong style="color:#B71C1C; font-style:italic;">
-        📻 LAST 5 TRACKS
+        📻 LAST 10 TRACKS
         </strong>
 
         <br><br>
