@@ -36046,8 +36046,6 @@ function stripAllParentheses(text) {
 
 
 
-
-
 function renderLiveLog(currentTrack) {
 
   // --- BADGE REMOVED COMPLETELY ---
@@ -36059,19 +36057,14 @@ function renderLiveLog(currentTrack) {
     return `<span class="mood mood-${track.mood}">${track.mood}</span>`;
   };
 
- 
-const formatTime = (date) => {
-  return new Date(date).toLocaleTimeString([], {
-    hour: "2-digit",
-    minute: "2-digit"
-  });
-};
+  const formatTime = (date) => {
+    return new Date(date).toLocaleTimeString([], {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+  };
 
-
-
-
-
- // --- FILTERING RULES ---
+  // --- FILTERING RULES ---
   const excludedTypes = ["classic", "new", "12inch", "maxi"];
 
   const badPaths = [
@@ -36139,7 +36132,7 @@ const formatTime = (date) => {
         <br>
 
         <strong style="color:#B71C1C; font-style:italic;">
-        📻   LAST 5 TRACKS
+        📻 LAST 5 TRACKS
         </strong>
 
         <br><br>
@@ -36157,8 +36150,6 @@ const formatTime = (date) => {
   </span>
 
   <span class="history-title">
-    
-
 
 ${emphasizeKeywords(stripAllParentheses(t.name))}
   </span>
@@ -36179,8 +36170,6 @@ ${emphasizeKeywords(stripAllParentheses(t.name))}
   document.getElementById("played-before-log").innerHTML = historyHTML;
 }
 
-
-z
 function countUniqueTracks(list) {
   return new Set(list.map(t => t.path)).size;
 }
@@ -36189,69 +36178,62 @@ const trackAmount = countUniqueTracks(trackList);
 
 console.log("Unique tracks:", trackAmount);
 
-
 function showNextTracks() {
 
     let html = "";
 
     scheduledMp3Files
         .slice(track_index + 1)
-.filter(track => {
-    if (!track.path) {
-        console.error("Missing path:", track);
-        return false;
-    }
+        .filter(track => {
 
-    const path = track.path.toLowerCase();
+            if (!track.path) {
+                console.error("Missing path:", track);
+                return false;
+            }
 
-    return !(
-        path.includes("jingles") ||
-        path.includes("discjockeys") ||
-        path.includes("sunny ship") ||
-        path.includes("Soulshow tussen") ||
-        path.includes("Soulshow intro") ||
-        path.includes("Soulshow intro2") ||
-        path.includes("soulshow tune01") ||
-       path.includes("reklame")||
-  path.includes("Broadcast Amsterdam2")
-  );
-})
-        .slice(0, 10)
+            const path = track.path.toLowerCase();
+
+            return !(
+                path.includes("jingles") ||
+                path.includes("discjockeys") ||
+                path.includes("sunny ship") ||
+                path.includes("Soulshow tussen") ||
+                path.includes("Soulshow intro") ||
+                path.includes("Soulshow intro2") ||
+                path.includes("soulshow tune01") ||
+                path.includes("reklame") ||
+                path.includes("Broadcast Amsterdam2")
+            );
+        })
+        .slice(0, 5)
         .forEach((track, i) => {
             html += `<div>${i + 1}. ${track.artist} - ${track.name}</div>`;
         });
 
     const container = document.getElementById("upcomingTracks");
+
     container.innerHTML = html;
 
     // detective test
     container.style.display = "none";
 }
 
-
-
-
-
-
 let upcomingVisible = false;
 
 function toggleUpcomingTracks() {
+
     const container = document.getElementById("upcomingTracks");
 
     upcomingVisible = !upcomingVisible;
 
-    container.style.display = upcomingVisible
-        ? "block"
-        : "none";
+    container.style.display =
+        upcomingVisible
+            ? "block"
+            : "none";
 }
-
-
 
 document.getElementById("volume-value").textContent =
     "vol " + volume_slider.value + "%";
-
-
-
 
 let previousVolume = 99;
 
@@ -36267,7 +36249,8 @@ function toggleMute() {
         document.getElementById("volume-value").textContent =
             "VOL 0%";
 
-        document.getElementById("muteBtn").textContent = "🔇";
+        document.getElementById("muteBtn").textContent =
+            "🔇";
 
     } else {
 
@@ -36277,7 +36260,8 @@ function toggleMute() {
         document.getElementById("volume-value").textContent =
             " " + previousVolume + "%";
 
-        document.getElementById("muteBtn").textContent = "🔊";
+        document.getElementById("muteBtn").textContent =
+            "🔊";
     }
 
     updateSpectrumVolume();
