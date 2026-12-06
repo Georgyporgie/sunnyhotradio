@@ -20479,16 +20479,6 @@ year: 2023,
 }, 
 
 
-{
-    name: "  Ms Jackson  ",
-    artist: "Outkast",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Outkast - Ms Jackson.mp3",
-year: 2023,
-    timeCategory: "evening",
-    isLoud: true,
-    loudnessValue: 0.80
-}, 
 
 
 {
@@ -20812,7 +20802,7 @@ year: 2005
     path: "https://sunny-dancemusic02.netlify.app/Minelli x Inna - Discoteka.mp3",
     timeCategory: "evening",
     isLoud: true,
-    loudnessValue: 0.80
+    loudnessValue: 0.70
 
 },
 
@@ -31061,16 +31051,6 @@ year: 1999
 
 
 
-{
-     name: "  More! More! More",
-    artist: " Becky Hill",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Becky Hill - More! More! More!.mp3",
-     year: 2026,
-      timeCategory: "f afternoon"
-
-},
-
 
 
 
@@ -31666,16 +31646,7 @@ year: 2023,
 }, 
 
 
-{
-    name: "  Ms Jackson  ",
-    artist: "Outkast",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Outkast - Ms Jackson.mp3",
-year: 2023,
-    timeCategory: "f evening",
-    isLoud: true,
-    loudnessValue: 0.80
-}, 
+
 
 
 {
@@ -32610,7 +32581,7 @@ timeCategory: "f evening"
     path: "https://sunny-dancemusic02.netlify.app/Minelli x Inna - Discoteka.mp3",
     timeCategory: "f evening",
     isLoud: true,
-    loudnessValue: 0.80
+    loudnessValue: 0.70
 
 },
 
@@ -33860,14 +33831,6 @@ volumeBoost: 0.90
 
 
 
-{
-     name: "  More! More! More",
-    artist: " Becky Hill",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Becky Hill - More! More! More!.mp3",
-       year: 2026,   
- timeCategory: "f evening-late"
-},
 
 
 
@@ -36217,7 +36180,7 @@ ${emphasizeKeywords(stripAllParentheses(t.name))}
 }
 
 
-
+z
 function countUniqueTracks(list) {
   return new Set(list.map(t => t.path)).size;
 }
@@ -36253,7 +36216,7 @@ function showNextTracks() {
   path.includes("Broadcast Amsterdam2")
   );
 })
-        .slice(0, 5)
+        .slice(0, 10)
         .forEach((track, i) => {
             html += `<div>${i + 1}. ${track.artist} - ${track.name}</div>`;
         });
