@@ -36205,7 +36205,7 @@ function showNextTracks() {
                 path.includes("Broadcast Amsterdam2")
             );
         })
-        .slice(0, 5)
+        .slice(0, 10)
         .forEach((track, i) => {
             html += `<div>${i + 1}. ${track.artist} - ${track.name}</div>`;
         });
