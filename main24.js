@@ -36087,7 +36087,7 @@ function renderLiveLog(currentTrack) {
       );
     })
     .reverse()
-    .slice(0, 40);
+    .slice(0, 440);
 
   // --- SHOW VINYL? ---
   const path = (currentTrack.path || "").toLowerCase();
