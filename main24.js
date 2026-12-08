@@ -640,42 +640,6 @@ part:8
 
 
 {
-    name: "   Blurred Lines ",
-    artist: "Pharelll ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Pharelll - Blurred Lines.mp3",
-year: 2013,
-    timeCategory: "millintens"
-}, 
-
-
-
-
-{
-    name: "  Feedback",
-    artist: "Janet Jackson ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Janet Jackson - Feedback.mp3",
-year: 2009,
-    timeCategory: "millintens"
-}, 
-
-
-
-
-{
-    name: "   Case Of The Ex",
-    artist: "Muya",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Muya - Case Of The Ex.mp3",
-year: 2000,
-    timeCategory: "millintens"
-}, 
-
-
-
-
-{
     name: "Just For You",
     artist: "Sunny Ship",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
@@ -3263,7 +3227,7 @@ year: 1977
    year: 1978,
 timeCategory: "seventies",
  quickFade: true,
-volumeBoost:1.10
+volumeBoost:0.10
 },
 
 
@@ -5090,7 +5054,7 @@ quickFade: true
     path: "https://sunnyhotradio.com/muziek/oldies07/Cameo - Ugly Ego.mp3",
    timeCategory: "soulshow",
  quickFade: true,
-volumeBoost:1.10,
+volumeBoost:0.10,
 part: 4
 
 },
@@ -20252,16 +20216,6 @@ loudnessValue: 0.80
 
 
 {
-    name: "   Case Of The Ex",
-    artist: "Muya",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Muya - Case Of The Ex.mp3",
-year: 2000,
-    timeCategory: "evening"
-}, 
-
-
-{
     name: "Just For You",
     artist: "Sunny Ship☀️",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
@@ -20499,7 +20453,7 @@ year: 2023,
     artist: "Janet Jackson ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Janet Jackson - Feedback.mp3",
-year: 2009,
+year: 2023,
     timeCategory: "evening"
 }, 
 
@@ -20532,7 +20486,7 @@ year: 2023,
     artist: "Pharelll ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Pharelll - Blurred Lines.mp3",
-year: 2013,
+year: 2023,
     timeCategory: "evening"
 }, 
 
@@ -26085,8 +26039,7 @@ quickFade: true
     artist: "Kid Frost",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/oldies07/Kid Frost - La Raza 1.mp3",
-       timeCategory: "evening-late",
-volumeBoost: 2.00,
+       timeCategory: "evening-late"
 },
 
 
@@ -31652,16 +31605,6 @@ year: 2023,
 
 
 
-
-
-{
-    name: "   Case Of The Ex",
-    artist: "Muya",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Muya - Case Of The Ex.mp3",
-year:2000,
-    timeCategory: "f evening"
-}, 
 {
     name: "   Tell Me",
     artist: "Clementine Douglas",
@@ -31677,7 +31620,7 @@ year: 2023,
     artist: "Janet Jackson ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Janet Jackson - Feedback.mp3",
-year: 2009,
+year: 2023,
     timeCategory: "f evening"
 }, 
 
@@ -31711,7 +31654,7 @@ year: 2023,
     artist: "Pharelll ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Pharelll - Blurred Lines.mp3",
-year: 2013,
+year: 2023,
     timeCategory: "f evening"
 }, 
 
@@ -36144,7 +36087,7 @@ function renderLiveLog(currentTrack) {
       );
     })
     .reverse()
-    .slice(0, 50);
+    .slice(0, 40);
 
   // --- SHOW VINYL? ---
   const path = (currentTrack.path || "").toLowerCase();
