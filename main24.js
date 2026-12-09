@@ -1477,9 +1477,28 @@ year:2017
 
 
 
+ {
+     name: " Sound Of A Woman ",
+    artist: "Kiesza ",
+    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+    path: "https://danceoldies10.netlify.app/Kiesza - Sound Of A Woman.mp3",
+ year: 2014,
+timeCategory: "millintens"
+
+},
 
 
 
+
+{
+    name: "Show It To Me",
+    artist: "Nightclub ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunny-dancemusic02.netlify.app/Nightclub - Show it to me.mp3",
+    timeCategory: "millintens",
+year: 2016
+
+},
 
 {
      name: "  Happy",
@@ -1492,7 +1511,15 @@ volumeBoost:1.30,
 },
 
 
-
+ {
+     name: "Giant In My Heart ",
+    artist: "Kiesza  ",
+    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+    path: "https://danceoldies10.netlify.app/Kiesza - Giant In My Heart.mp3",
+ volumeBoost: 1.5,
+   timeCategory: "millintens",
+year: 2014
+},
 
 
 
@@ -16748,8 +16775,8 @@ year: 1982
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Kiesza - Giant In My Heart.mp3",
  volumeBoost: 1.5,
-    timeCategory: "afternoon"
-
+    timeCategory: "afternoon",
+year: 2014
 },
 
 
@@ -16758,7 +16785,7 @@ year: 1982
     artist: "Kiesza ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Kiesza - Sound Of A Woman.mp3",
- 
+ year: 2014,
  timeCategory: "afternoon"
 
 },
@@ -17239,7 +17266,9 @@ year:2020
     artist: "Nightclub ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic02.netlify.app/Nightclub - Show it to me.mp3",
-     timeCategory: "afternoon"
+     timeCategory: "afternoon",
+year: 2016
+
 },
 
 
@@ -24498,8 +24527,8 @@ volumeBoost: 1.0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Kiesza - Giant In My Heart (crossfade).mp3",
  timeCategory: " evening-late",
- volumeBoost: 1.5
-  
+ volumeBoost: 1.5,
+  year: 2014
 },
 
 
@@ -31861,7 +31890,7 @@ isNew: true
     artist: "Kiesza ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Kiesza - Sound Of A Woman.mp3",
- 
+ year: 2014,
 timeCategory: "f evening"
 
 },
@@ -36076,18 +36105,18 @@ function renderLiveLog(currentTrack) {
     "intro"
   ];
 
-  const history = playedTracks
-    .slice(0, -1)
-    .filter(t => {
-      const p = (t.path || "").toLowerCase();
+const history = playedTracks
+  .slice(0, -1)
+  .filter(track => {
+    const path = (track.path || "").toLowerCase();
 
-      return (
-        !badPaths.some(b => p.includes(b)) &&
-        !excludedTypes.includes(t.type)
-      );
-    })
-    .reverse()
-    .slice(0, 440);
+    return (
+      !badPaths.some(bad => path.includes(bad)) &&
+      !excludedTypes.includes(track.type)
+    );
+  })
+  .reverse()
+  .slice(0, 440);
 
   // --- SHOW VINYL? ---
   const path = (currentTrack.path || "").toLowerCase();
