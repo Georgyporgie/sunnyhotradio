@@ -4719,60 +4719,6 @@ part: 2
 },
 
 
-
-
-{
-    name: "Sweet Lucy",
-    artist: "Raoul de Souza ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
-   timeCategory: "soulshow",
-volumeBoost: 3.30,
- year: 1977,
-part: 3
-
-
-},
-
-
-{
-     name: " A Love Supreme",
-    artist: "Will Downing ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Will Downing  - A Love Supreme.mp3",
-           timeCategory: "soulshow",
-year: 1988,
-part: 4
-},
-
-
-
-
-
-
-
-
-{
-    name: "Tighten Up ",
-    artist: "Archie Bell ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Archie Bell - Tighten Up.mp3",
-   timeCategory: "soulshow",
- part: 5
-},
-
-
-
-{
-    name: "Right Place Wrong Time ",
-    artist: "Dr John",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Dr John - Right Place Wrong Time.mp3",
-   timeCategory: "soulshow",
- part: 6
-},
-
-
 {
     name: " Make Luv",
     artist: "Room 5  feat. Oliver Cheatham ",
@@ -4780,7 +4726,7 @@ part: 4
     path: "https://sunnydance25.netlify.app/Room 5 - Make Luv feat. Oliver Cheatham.mp3",
 
          timeCategory: "soulshow",
-part:7
+part:3
 }, 
 
 
@@ -4790,7 +4736,7 @@ part:7
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/Kool & The Gang - Megamix soulshow!.mp3",
     timeCategory: "soulshow",
- part:8
+ part:4
 
 },
 
@@ -4804,29 +4750,20 @@ part:7
     path: "https://sunnydance25.netlify.app/KC - All In Mix.mp3",
 year: 1975,
     timeCategory: " soulshow",
-part:9
+part:5
 }, 
 
 {
-     name: " Instant Replay",
-    artist: "Dan Hartman",
+    name: "Sweet Lucy",
+    artist: "Raoul de Souza ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://soulfullforever.netlify.app/Dan Hartman - Instant replay.mp3",
-        timeCategory: "soulshow",
-     quickFade: true,
-    volumeBoost:2.50,
-part: 10
-},
+    path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
+   timeCategory: "soulshow",
+volumeBoost: 3.30,
+ year: 1977,
+part: 6
 
-{
-     name: "Starlette (instrumental)",
-    artist: "BB & Q Band ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies08.netlify.app/BB & Q Band - Starlette (instrumental).mp3",
-         timeCategory: "soulshow",
- quickFade: true,
-    volumeBoost: 0.45,
-part:11
+
 },
 
 
@@ -4839,7 +4776,7 @@ part:11
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow tussen2.mp3",
     timeCategory: "soulshow",
-part:12
+part:7
 },
 
 
@@ -4849,7 +4786,7 @@ part:12
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/George mcGray - Rock Me Baby.mp3",
     timeCategory: "soulshow",
-part: 13
+part: 8
 },
 
 
@@ -4859,7 +4796,7 @@ part: 13
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3",
     timeCategory: "soulshow",
-part: 14
+part: 9
 },
 
 
@@ -4871,7 +4808,7 @@ part: 14
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/soulshow tune01.mp3",
     timeCategory: "soulshow",
-part: 15
+part: 10
 
 },
 
@@ -4883,8 +4820,50 @@ part: 15
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Word up cameo.mp3",
         timeCategory: "soulshow",
-part: 16
+part: 11
 },
+
+
+
+{
+    name: "Let No Man Put Asunder  ",
+    artist: "First Choice   ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://jazzmusic05.netlify.app/First Choice  -Let No Man Put Asunder.mp3",
+        timeCategory: "soulshow",
+    quickFade: true,
+ part: 12
+},
+
+
+{
+    name: "I Want Your Love",
+    artist: "Chic ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://danceoldies10.netlify.app/Chic - I Want Your Love ((strictly).mp3",
+       timeCategory: "soulshow",
+part: 13
+  
+},
+
+
+{
+    name: " Bounce Skate Roll (12inch) ",
+    artist: "Vaughan  Mason & Crew",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydanceoldies02.netlify.app/Vaughan  Mason & Crew - Bounce skate roll.mp3",
+  playcount: 0,
+timeCategory: "soulshow",
+  volumeBoost: 0.35,
+part: 14
+
+},
+
+
+
+
+
+
 
 {
     name: "Radiation Level (12inch)",
@@ -4895,7 +4874,7 @@ part: 16
  quickFade: true,
   volumeBoost: 0.45,
     playcount: 0,
-part: 17
+part: 15
 
 },
 
@@ -4907,7 +4886,7 @@ part: 17
     path: "https://danceoldies10.netlify.app/Brass Construction - Movin'.mp3",
  
  timeCategory: "soulshow",
-part: 18
+part: 16
 },
 
 
@@ -4928,7 +4907,7 @@ part: 18
   
  timeCategory: "soulshow",
 volumeBoost: 0.20,
-part: 19
+part: 17
 
 },
 {
@@ -4937,7 +4916,7 @@ part: 19
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3",
     timeCategory: "soulshow",
-part: 20
+part: 18
 },
 
 
@@ -4947,7 +4926,7 @@ part: 20
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Soulshow intro.mp3",
     timeCategory: "soulshow",
-part: 21
+part: 19
 },
 
 
@@ -4960,7 +4939,7 @@ part: 21
            timeCategory: "soulshow",
 quickFade: true,
 volumeBoost: 0.40,
-part: 2
+part: 20
 },
 
 
@@ -4971,7 +4950,7 @@ part: 2
     path: "https://sunnydanceoldies01.netlify.app/Prince - I wanna be your lover.mp3",
   volumeBoost: 1.35,
   timeCategory: "soulshow",
-part: 22
+part: 21
 },
 
 
@@ -5099,42 +5078,6 @@ volumeBoost:2.5,
 part: 5
   
 },
-{
-    name: "Let No Man Put Asunder  ",
-    artist: "First Choice   ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://jazzmusic05.netlify.app/First Choice  -Let No Man Put Asunder.mp3",
-        timeCategory: "soulshow",
-    quickFade: true
- 
-},
-
-
-{
-    name: "I Want Your Love",
-    artist: "Chic ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies10.netlify.app/Chic - I Want Your Love ((strictly).mp3",
-       timeCategory: "soulshow",
-part: 6
-  
-},
-
-
-{
-    name: " Bounce Skate Roll (12inch) ",
-    artist: "Vaughan  Mason & Crew",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies02.netlify.app/Vaughan  Mason & Crew - Bounce skate roll.mp3",
-  playcount: 0,
-timeCategory: "soulshow",
-  volumeBoost: 0.35,
-part: 7
-
-},
-
-
-
 
 
 
@@ -5196,6 +5139,69 @@ part: 7
    timeCategory: "soulshow",
   volumeBoost: 0.60
 },
+
+{
+     name: " A Love Supreme",
+    artist: "Will Downing ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemuziek01.netlify.app/Will Downing  - A Love Supreme.mp3",
+           timeCategory: "soulshow",
+year: 1988,
+part: 4
+},
+
+
+
+
+
+
+
+
+{
+    name: "Tighten Up ",
+    artist: "Archie Bell ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemuziek01.netlify.app/Archie Bell - Tighten Up.mp3",
+   timeCategory: "soulshow",
+ part: 5
+},
+
+
+
+{
+    name: "Right Place Wrong Time ",
+    artist: "Dr John",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemuziek01.netlify.app/Dr John - Right Place Wrong Time.mp3",
+   timeCategory: "soulshow",
+ part: 6
+},
+
+
+
+
+{
+     name: " Instant Replay",
+    artist: "Dan Hartman",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://soulfullforever.netlify.app/Dan Hartman - Instant replay.mp3",
+        timeCategory: "soulshow",
+     quickFade: true,
+    volumeBoost:2.50,
+part: 10
+},
+
+{
+     name: "Starlette (instrumental)",
+    artist: "BB & Q Band ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydanceoldies08.netlify.app/BB & Q Band - Starlette (instrumental).mp3",
+         timeCategory: "soulshow",
+ quickFade: true,
+    volumeBoost: 0.45,
+part:11
+},
+
 
 
 {
