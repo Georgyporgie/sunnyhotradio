@@ -7227,7 +7227,7 @@ volumeBoost: 0.20
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/Lipps Inc - Rock It (12inch).mp3",
     timeCategory: "eighties",
- volumeBoost: 2.00
+ volumeBoost: 4.00
 },
 
 {
@@ -7236,7 +7236,7 @@ volumeBoost: 0.20
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "audio/Sos Band - Take Your Time.mp3",
     timeCategory: "eighties",
-   volumeBoost: 1.7,
+   volumeBoost: 2.7,
    quickFade: true,
 year: 1980
 
@@ -19229,7 +19229,7 @@ timeCategory: "evening"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/Lipps Inc - Rock It (12inch).mp3",
     timeCategory: "evening",
- volumeBoost: 2.00
+ volumeBoost: 4.00
 },
 
 

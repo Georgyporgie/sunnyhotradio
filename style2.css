@@ -2218,12 +2218,21 @@ background: #FF2A2A;
 
 #upcomingTracks {
 
-    background: rgba(0,0,0,0.75);
-    color: white;
+     background: linear-gradient(
+        180deg,
+        rgba(35,0,0,0.92),
+        rgba(15,15,15,0.92)
+    );
+    color: white; border: solid black 4px;
     padding: 12px;
     border-radius: 10px;
     margin-top: 10px;
     max-width: 500px;
+    box-shadow:
+        0 0 15px rgba(255,140,0,0.25),
+        0 0 30px rgba(255,80,0,0.15);
+
+
 }
 
 .upcoming-track {
@@ -2232,7 +2241,10 @@ background: #FF2A2A;
 
 }
 
-
+.upcoming-track:hover {
+    background: rgba(255,180,80,0.10);
+    color: #ffd27a;
+}
 
 .album-player{
     width:250px;
