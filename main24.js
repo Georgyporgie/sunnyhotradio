@@ -20652,7 +20652,7 @@ isNew: true
     path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
     timeCategory: "evening",
     quickFade: true,
-    volumeBoost: 3.55
+    volumeBoost: 4.55
     },
 
 
@@ -32749,7 +32749,7 @@ timeCategory: "f evening"
     path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
     timeCategory: "f evening",
     quickFade: true,
-    volumeBoost: 3.55
+    volumeBoost: 4.55
     },
 
 
@@ -36213,6 +36213,43 @@ const trackAmount = countUniqueTracks(trackList);
 
 console.log("Unique tracks:", trackAmount);
 
+// =====================================================
+// SHARED FILTER
+// =====================================================
+
+function isExcludedTrack(track) {
+    const path = (track.path || "").toLowerCase();
+
+    const excludedTypes = [
+        "classic",
+        "new",
+        "12inch",
+        "maxi"
+    ];
+
+    return (
+        path.includes("jingle") ||
+        path.includes("jingles") ||
+        path.includes("discjockeys") ||
+        path.includes("disc-jockeys") ||
+        path.includes("sunny ship") ||
+        path.includes("audio") ||
+        path.includes("news") ||
+        path.includes("intro") ||
+        path.includes("soulshow tussen") ||
+        path.includes("soulshow intro") ||
+        path.includes("soulshow intro2") ||
+        path.includes("soulshow tune01") ||
+        path.includes("reklame") ||
+        path.includes("broadcast amsterdam2") ||
+        excludedTypes.includes(track.type)
+    );
+}
+
+// =====================================================
+// UPCOMING TRACKS
+// =====================================================
+
 function showNextTracks() {
 
     let html = "";
@@ -36220,29 +36257,20 @@ function showNextTracks() {
     scheduledMp3Files
         .slice(track_index + 1)
         .filter(track => {
-
             if (!track.path) {
                 console.error("Missing path:", track);
                 return false;
             }
 
-            const path = track.path.toLowerCase();
-
-            return !(
-                path.includes("jingles") ||
-                path.includes("discjockeys") ||
-                path.includes("sunny ship") ||
-                path.includes("Soulshow tussen") ||
-                path.includes("Soulshow intro") ||
-                path.includes("Soulshow intro2") ||
-                path.includes("soulshow tune01") ||
-                path.includes("reklame") ||
-                path.includes("Broadcast Amsterdam2")
-            );
+            return !isExcludedTrack(track);
         })
         .slice(0, 5)
         .forEach((track, i) => {
-            html += `<div>${i + 1}. ${track.artist} - ${track.name}</div>`;
+            html += `
+                <div>
+                    ${i + 1}. ${track.artist} - ${track.name}
+                </div>
+            `;
         });
 
     const container = document.getElementById("upcomingTracks");
