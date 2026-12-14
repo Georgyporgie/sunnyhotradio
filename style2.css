@@ -282,9 +282,6 @@ color: #ff4040;
         0 0 10px #ff0000,
         0 0 20px rgba(255, 0, 0, 0.4);
 
-    box-shadow:
-        inset 0 0 10px rgba(255, 0, 0, 0.25),
-        0 0 15px rgba(255, 0, 0, 0.4);
 
     transition: all 0.3s ease;
     animation: radioGlow 3s infinite alternate;
@@ -428,7 +425,7 @@ font-weight: italic; display: block; margin: auto auto auto auto;
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 100;
+    z-index: -400;
     margin: auto;
     position: relative;
 
@@ -2326,13 +2323,11 @@ position: relative;
     min-width: 45px;
 position: relative; z-index: -400;
     font-family: 'Orbitron', sans-serif;
-    color: #ff4040;
+    color: gray;
 
-    text-shadow:
-        0 0 5px    #D61F26,
-        0 0 10px    #D61F26;
 
-    font-weight: bold;
+
+  
 }
 
 

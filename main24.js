@@ -14209,15 +14209,6 @@ year: 1981
 
 
 
-{
-     name: "  Happy",
-    artist: " Pharell Williams",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Pharell Williams - Happy.mp3",
-           timeCategory: "afternoon",
-volumeBoost:1.30,
-   year: 2013
-},
 
 
 
@@ -17137,7 +17128,15 @@ year: 2023
 
 
 
-
+{
+    name: " Satisfy (new)",
+    artist: "Calvin Harris ",
+   image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunny-dancemusic03.netlify.app/Calvin Harris - Satisfy (new).mp3",
+            timeCategory: "afternoon",
+volumeBoost: 0.10,
+year: 2026
+},
 
 
 
@@ -18004,7 +18003,8 @@ quickFade: true
     artist: "Jessie J",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Jessie J - Believe In Magic.mp3",
-    timeCategory: "afternoon"
+    timeCategory: "afternoon",
+year: 2025
 },
 
 
@@ -19372,13 +19372,6 @@ year: 2020
 
 
 
-{
-     name: "Believe In Magic ",
-    artist: "Jessie J",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Jessie J - Believe In Magic.mp3",
-    timeCategory: "evening"
-},
 
 
 
@@ -25008,7 +25001,7 @@ year: 2026
 
 {
     name: " Straight Ahead ",
-    artist: "Kool & Gang ",
+    artist: "Kool & The Gang ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Kool & The Gang - Straight Ahead.mp3",
             timeCategory: "evening-late",
@@ -29204,16 +29197,7 @@ timeCategory: " evening-late"
 
 
 
-{
-     name: " Chained To The Rhythm  ",
-    artist: "Katy Perry ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Katy Perry - Chained To The Rhythm.mp3",
-    timeCategory: " evening-late",
-     quickFade: true,
-    volumeBoost: 0.40,
- year: 2017
-},
+
 
 
 
@@ -29720,16 +29704,7 @@ timeCategory: "evening-late"
 //f afternoon
 
 
-{
-     name: " Chained To The Rhythm  ",
-    artist: "Katy Perry ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Katy Perry - Chained To The Rhythm.mp3",
-    timeCategory: "f afternoon",
-     quickFade: true,
-    volumeBoost: 0.55,
- year: 2017
-},
+
 
 
 
@@ -29810,19 +29785,6 @@ volumeBoost: 0.65
 
 
 
-
-
-
-{
-    name: " Rhythm Of The Night",
-    artist: "Corona ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://jazzmusic05.netlify.app/Corona - Rhythm Of The Night.mp3",
-       year: 1994,
-timeCategory: "f afternoon"
-
-  
-},
 
 {
     name: " Satisfy (new)",
@@ -30169,16 +30131,6 @@ volumeBoost: 2.5
 
 
 
-  
-{
-    name: "   Feel So Real (maxi)",
-    artist: " Steve Arrington",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies10.netlify.app/Steve Arrington - Feel So Real (maxi).mp3",
-        volumeBoost:3.00,
-timeCategory: "f afternoon"
-
-},
 
 {
     name: " Get Together",
@@ -30620,14 +30572,6 @@ volumeBoost: 1.50
        timeCategory: "f afternoon"
 },
 
-{
-    name: "   Gettin' Jiggy Wit It",
-    artist: "Will Smith  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Will Smith - Gettin'Jiggy Wit It.mp3",
-       timeCategory: "f afternoon",
- year: 1997
-},
 
 {
     name: "Sunglasses At Night",
@@ -31106,16 +31050,6 @@ year: 1999
 
 
 
-
-{
-     name: "  Happy",
-    artist: " Pharell Williams",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Pharell Williams - Happy.mp3",
-           timeCategory: "f afternoon",
-           year: 2013,
-volumeBoost:1.30
-},
 
 
 
@@ -31718,15 +31652,6 @@ timeCategory: "f evening"
 },
 
 
-{
-     name: "Believe In Magic  ",
-    artist: "Jessie J",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Jessie J - Believe In Magic.mp3",
-   year: 2025,
- timeCategory: "f evening"
-    
-},
 
 
 
@@ -32407,14 +32332,7 @@ year: 2023,
 
 
 
-{
-    name: "The Fall",
-    artist: "Ship Wrek  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic04.netlify.app/Ship Wrek - The Fall.mp3",
-  timeCategory: "f evening",
-year: 2022
-},
+
 
 
 
@@ -32447,7 +32365,7 @@ year: 2022
 
 {
     name: " Straight Ahead ",
-    artist: "Kool & Gang ",
+    artist: "Kool & The Gang ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Kool & The Gang - Straight Ahead.mp3",
        timeCategory: "f evening",
@@ -33910,15 +33828,7 @@ volumeBoost: 0.90
 
 
 
-{
-    name: " Satisfy (new)",
-    artist: "Calvin Harris ",
-   image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Calvin Harris - Satisfy (new).mp3",
-            timeCategory: "f evening-late",
-volumeBoost: 0.10,
-year: 2026
-},
+
 
 
 {
@@ -34265,16 +34175,6 @@ year: 2020
 
 
 
-
-
-
-{
-    name: "   Ship wrek ",
-    artist: "MLA ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/MLA - Ship wrek.mp3",
-   timeCategory: "f evening-late"
-},
 
 
 
@@ -34660,7 +34560,17 @@ timeCategory: "f evening-late"
 
 
 
-
+{
+    name: "  Another Man (1984)",
+    artist: "Barbara Mason",
+   image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "muziek/oldies07/Barbara Mason - Another Man.mp3",
+timeCategory: "f evening-late",
+   quickFade: true,
+   volumeBoost: 0.65,
+   eq: { bass: 1, mid: 2, treble: 1 } ,
+year: 1984
+},
 
 
 
@@ -36079,8 +35989,6 @@ function stripAllParentheses(text) {
 
 
 
-
-
 function renderLiveLog(currentTrack) {
 
   // --- BADGE REMOVED COMPLETELY ---
@@ -36111,22 +36019,33 @@ function renderLiveLog(currentTrack) {
     "intro"
   ];
 
-const history = playedTracks
-  .slice(0, -1)
-  .filter(track => {
-    const path = (track.path || "").toLowerCase();
-
-    return (
-      !badPaths.some(bad => path.includes(bad)) &&
-      !excludedTypes.includes(track.type)
-    );
-  })
-  .reverse()
-  .slice(0, 440);
-
-  // --- SHOW VINYL? ---
+  // --- CURRENT TRACK PATH ---
   const path = (currentTrack.path || "").toLowerCase();
 
+  // --- SHOW RECORD ONLY FOR JINGLES / NEWS / INTROS ---
+  const isJingle = badPaths.some(b => path.includes(b));
+
+  const record = document.getElementById("record");
+
+  if (record) {
+    record.style.display = isJingle ? "block" : "none";
+  }
+
+  // --- HISTORY ---
+  const history = playedTracks
+    .slice(0, -1)
+    .filter(track => {
+      const path = (track.path || "").toLowerCase();
+
+      return (
+        !badPaths.some(bad => path.includes(bad)) &&
+        !excludedTypes.includes(track.type)
+      );
+    })
+    .reverse()
+    .slice(0, 440);
+
+  // --- SHOW VINYL ICON IN NOW PLAYING? ---
   const showVinyl =
     path &&
     !badPaths.some(b => path.includes(b));
@@ -36185,8 +36104,7 @@ const history = playedTracks
   </span>
 
   <span class="history-title">
-
-${emphasizeKeywords(stripAllParentheses(t.name))}
+    ${emphasizeKeywords(stripAllParentheses(t.name))}
   </span>
 
   <span class="history-by">by</span>
@@ -36196,6 +36114,7 @@ ${emphasizeKeywords(stripAllParentheses(t.name))}
   </span>
 
   ${formatMood(t)}
+
 </div>
           `)
           .join("")}
@@ -36204,6 +36123,7 @@ ${emphasizeKeywords(stripAllParentheses(t.name))}
 
   document.getElementById("played-before-log").innerHTML = historyHTML;
 }
+
 
 function countUniqueTracks(list) {
   return new Set(list.map(t => t.path)).size;
@@ -36310,7 +36230,7 @@ function toggleMute() {
         volume_slider.value = 0;
 
         document.getElementById("volume-value").textContent =
-            "VOL 0%";
+            "vol 0%";
 
         document.getElementById("muteBtn").textContent =
             "🔇";
