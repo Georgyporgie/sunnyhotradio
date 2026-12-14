@@ -4977,6 +4977,19 @@ part: 23
 },
 
 {
+  
+    name: "Shine (1978)  ",
+    artist: "Bar-Kays ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://danceoldies10.netlify.app/Bar-Kays - Shine 1978.mp3",
+year: 1978,
+timeCategory: "soulshow",
+     quickFade: true,
+    volumeBoost: 0.25,
+   eq: { bass: 0, mid: 2, treble: +1 } 
+},
+
+{
      name: "Intro",
     artist: "Soulshow  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
@@ -34408,7 +34421,6 @@ year: 2020
     artist: "Armin Van Buuren ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Armin Van Buuren - On An On.mp3",
-year: 1980,
   timeCategory: "f evening-late"
 }, 
 
@@ -34418,19 +34430,25 @@ year: 1980,
     artist: "SG Lewis",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
-year: 1980,
   timeCategory: "f evening-late"
 }, 
 
 
 
+{
+    name: "    Something (2001)",
+    artist: "Lasgo",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://dancemusic06.netlify.app/Lasgo - Something (2001).mp3",
+    timeCategory: "f evening-late",
+   year:2001
+},
 
 {
     name: "  Maniac",
     artist: "Sound of Legend ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Sound of Legend - Maniac.mp3",
-year: 1980,
   timeCategory: "f evening-late"
 }, 
 
@@ -35953,7 +35971,8 @@ const jingleFolders = [
   "effects",
   "games",
 "audio",
-"Broadcast Amsterdam2"
+"broadcast amsterdam2",
+"dj sapphire"
 ];
 
 
@@ -36016,8 +36035,10 @@ function renderLiveLog(currentTrack) {
     "sunny ship",
     "audio",
     "news",
-    "intro"
-  ];
+    "intro",
+   "reklame",
+"dj sapphire"
+];
 
   // --- CURRENT TRACK PATH ---
   const path = (currentTrack.path || "").toLowerCase();
