@@ -2362,3 +2362,9 @@ position: relative; z-index: -400;
   min-width: 48px;
   font-family: monospace;
 }
+
+
+
+#now em {
+  letter-spacing: 2px;
+}

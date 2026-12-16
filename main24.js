@@ -14754,7 +14754,17 @@ timeCategory: "afternoon"
 },
 
 
-
+{
+    name: "Dirty Cash",
+    artist: "Adventures Of Stevie V  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://danceoldies08.netlify.app/Adventures Of Stevie V - Dirty Cash.mp3",
+      timeCategory: "afternoon",
+     quickFade: true,
+  year:1989,
+volumeBoost:2.8
+  
+},
 
 
 {
@@ -17274,6 +17284,20 @@ year:2020
 
 
 
+
+
+
+
+{
+    name: "We Got Our Own Thang",
+    artist: "Heavy D & The Boyz ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://danceoldies08.netlify.app/Heavy D & The Boyz - We Got Our Own Thang.mp3",
+      timeCategory: " afternoon",
+    quickFade: true,
+    playcount: 0,
+    volumeBoost: 0.55
+},
 
 
 
@@ -24698,17 +24722,6 @@ year: 2004
 
 
 
-{
-    name: "  Slow Song",
-    artist: "The Knocks",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnylounge01.netlify.app/The Knocks - Slow Song.mp3",
-    timeCategory: "evening-late"
-
-},
-
-
-
 
 
 
@@ -29799,61 +29812,6 @@ volumeBoost: 0.65
 
 
 
-{
-    name: " Satisfy (new)",
-    artist: "Calvin Harris ",
-   image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Calvin Harris - Satisfy (new).mp3",
-            timeCategory: "f afternoon",
-volumeBoost: 0.10,
-year: 2026
-},
-
-
-
-{
-    name: "  Rhythm Is A Dancer",
-    artist: "Snap ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://jazzmusic05.netlify.app/Snap - Rhythm Is A Dancer.mp3",
-       year: 1997,
-   timeCategory: "f afternoon"
-
-  
-},
-
-
-{
-    name: "Dirty Cash",
-    artist: "Adventures Of Stevie V  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies08.netlify.app/Adventures Of Stevie V - Dirty Cash.mp3",
-      timeCategory: "f afternoon",
-     quickFade: true,
-  year:1989,
-volumeBoost:2.8
-  
-},
-
-{
-    name: "  Slow Song",
-    artist: "The Knocks",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnylounge01.netlify.app/The Knocks - Slow Song.mp3",
-    timeCategory: "f afternoon",
-year:2022
-},
-
-{
-    name: "We Got Our Own Thang",
-    artist: "Heavy D & The Boyz ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies08.netlify.app/Heavy D & The Boyz - We Got Our Own Thang.mp3",
-      timeCategory: "f afternoon",
-    quickFade: true,
-    playcount: 0,
-    volumeBoost: 0.55
-},
 
 
 
@@ -29950,12 +29908,13 @@ playcount: 0
 
 
 
-{
-    name: "Damiano David & Tyla  ",
-    artist: "  Talk To Me ",
+{    
+ name: "Damiano David & Tyla  ",
+   artist: "  Talk To Me ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Damiano David & Tyla - Talk To Me.mp3",
        timeCategory: "f afternoon"
+
 },
 
 
@@ -29963,8 +29922,8 @@ playcount: 0
 
 
 {
-     name: " Alarmschijf",
-    artist: "Sunny ",
+     name: "Ocean  ",
+    artist: "Calvin Harris ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Calvin Harris -  Ocean1.mp3",
  timeCategory: "f afternoon"
@@ -29982,6 +29941,15 @@ playcount: 0
     year: 1979,
 timeCategory: "f afternoon"
 },
+
+
+
+
+//hier gebleven
+
+
+
+
 
 
 {
@@ -33911,16 +33879,6 @@ volumeBoost: 2.3
 
 
 
-{
-    name: "  Slow Song",
-    artist: "The Knocks",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnylounge01.netlify.app/The Knocks - Slow Song.mp3",
-    timeCategory: "f evening-late",
-year:2022
-},
-
-
 
 
 
@@ -36043,7 +36001,21 @@ function renderLiveLog(currentTrack) {
   // --- CURRENT TRACK PATH ---
   const path = (currentTrack.path || "").toLowerCase();
 
-  // --- SHOW RECORD ONLY FOR JINGLES / NEWS / INTROS ---
+ 
+const hideCurrentTrack =
+  badPaths.some(b => path.includes(b));
+
+const nowLabel = document.getElementById("now");
+
+if (nowLabel) {
+  nowLabel.innerHTML = hideCurrentTrack
+    ? "<span style='color:#D61F26;letter-spacing:4px;text-transform:uppercase;font-weight:600;'>ON AIR</span>"
+    : "<span style='color:#D61F26;letter-spacing:4px;text-transform:uppercase;font-weight:600;'>CURRENT TRACK</span>";
+}
+
+
+
+ // --- SHOW RECORD ONLY FOR JINGLES / NEWS / INTROS ---
   const isJingle = badPaths.some(b => path.includes(b));
 
   const record = document.getElementById("record");
