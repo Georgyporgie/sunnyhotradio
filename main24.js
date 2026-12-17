@@ -10,6 +10,8 @@ let now_playing = document.querySelector(".now-playing");
 
 
 
+
+
 let track_name = document.querySelector(".track-name");
 let track_artist = document.querySelector(".track-artist");
 
@@ -149,7 +151,7 @@ function buildPlaylist(tracks) {
   // All categories that should be ordered by part
   const orderedCategories = [
     "love",
-    "soulshow",
+    "how",
     "special-cast",
     "special-mix",
     "special",
@@ -4718,6 +4720,22 @@ volumeBoost: 4.0,
 part: 2
 },
 
+ 
+
+
+
+{
+    name: "    Case Of The Ex",
+    artist: "Muya",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Muya - Case Of The Ex.mp3",
+    timeCategory: "soulshow",
+part:3
+
+
+}, 
+
+
 
 {
     name: " Make Luv",
@@ -4726,68 +4744,46 @@ part: 2
     path: "https://sunnydance25.netlify.app/Room 5 - Make Luv feat. Oliver Cheatham.mp3",
 
          timeCategory: "soulshow",
-part:3
-}, 
-
+part:4
+},
 
 {
-     name: " Megamix Kool",
-    artist: "Kool & The Gang  ",
+    name: "    Put a little love on Me",
+    artist: "Delegation",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies09.netlify.app/Kool & The Gang - Megamix soulshow!.mp3",
+    path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
     timeCategory: "soulshow",
- part:4
-
-},
-
-
-
-
-{
-    name: " All In Mix",
-    artist: "KC Sunshine Band ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/KC - All In Mix.mp3",
-year: 1975,
-    timeCategory: " soulshow",
 part:5
+
+
 }, 
 
-{
-    name: "Sweet Lucy",
-    artist: "Raoul de Souza ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
-   timeCategory: "soulshow",
-volumeBoost: 3.30,
- year: 1977,
-part: 6
-
-
-},
-
-
 
 
 
 {
-     name: "Intro",
-    artist: "Soulshow  ",
+    name: "    Youre The One For Me",
+    artist: "D Train -",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic04.netlify.app/Soulshow tussen2.mp3",
+    path: "https://sunnydance25.netlify.app/D Train - Youre The One For Me(strictly.mp3",
+    timeCategory: "soulshow",
+part:6
+
+
+}, 
+
+
+{
+    name: "    Move",
+    artist: "Adam Port",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Adam Port - Move.mp3",
     timeCategory: "soulshow",
 part:7
-},
 
 
-{
-     name: "Rock Me Baby",
-    artist: "George mcGray ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic04.netlify.app/George mcGray - Rock Me Baby.mp3",
-    timeCategory: "soulshow",
-part: 8
-},
+}, 
+
 
 
 {
