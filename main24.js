@@ -35961,7 +35961,7 @@ function setVolume() {
     curr_track.muted = radioMuted;
 
     document.getElementById("volume-value").textContent =
-        "VOL " + volume + "%";
+        "vol" + volume + "%";
 
     document.getElementById("muteBtn").textContent =
         radioMuted ? "🔇" : "🔊";
@@ -36391,7 +36391,7 @@ function toggleMute() {
         volume_slider.value = 0;
 
         document.getElementById("volume-value").textContent =
-            "VOL 0%";
+            "vol 0%";
 
         document.getElementById("muteBtn").textContent =
             "🔇";
@@ -36405,7 +36405,7 @@ function toggleMute() {
         curr_track.volume = previousVolume / 100;
 
         document.getElementById("volume-value").textContent =
-            "VOL " + previousVolume + "%";
+            "vol " + previousVolume + "%";
 
         document.getElementById("muteBtn").textContent =
             "🔊";
