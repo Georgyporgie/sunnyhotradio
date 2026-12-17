@@ -10,8 +10,6 @@ let now_playing = document.querySelector(".now-playing");
 
 
 
-
-
 let track_name = document.querySelector(".track-name");
 let track_artist = document.querySelector(".track-artist");
 
@@ -151,7 +149,7 @@ function buildPlaylist(tracks) {
   // All categories that should be ordered by part
   const orderedCategories = [
     "love",
-    "how",
+    "soulshow",
     "special-cast",
     "special-mix",
     "special",
@@ -445,7 +443,7 @@ volumeBoost: 2.5
     name: "Welcome!",
     artist: "Listen Live Sunny Danceradio☀️ ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "muziek/discjockeys/Female dj3.mp3",
+    path: "https://sunnyhotradio.com/muziek/discjockeys/Female dj3.mp3",
    timeCategory: " clubbers",
 volumeBoost: 1.0,
 part: 6
@@ -476,7 +474,7 @@ volumeBoost: 2.5
     name: "Welcome!",
     artist: "Listen Live Sunny Danceradio☀️ ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "muziek/discjockeys/Female dj4.mp3",
+    path: "https://sunnyhotradio.com/muziek/discjockeys/Female dj4.mp3",
    timeCategory: "clubbers",
 volumeBoost: 1.0,
 part: 9
@@ -628,14 +626,14 @@ part:8
      name: "Welcome!",
     artist: "Listen Live Sunny Danceradio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/sunny dance jingle.mp3",
+    path: "https://sunnyhotradio.com/muziek/jingles/sunny dance jingle.mp3",
         timeCategory: "millintens"
 },
 {
      name: "Welcome!",
     artist: "Listen Live Sunny Dance radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/Sunny radio jingle.mp3",
+    path: "https://sunnyhotradio.com/muziek/jingles/Sunny radio jingle.mp3",
     timeCategory: "millintens"
 },
 
@@ -645,7 +643,7 @@ part:8
     name: "Just For You",
     artist: "Sunny Ship",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/discjockeys/40 in jingle.mp3",
+    path: "https://sunnyhotradio.com/muziek/discjockeys/40 in jingle.mp3",
      timeCategory: "millintens"
 },
 
@@ -662,7 +660,7 @@ year: 2000
      name: "Welcome!",
     artist: "Listen Live Sunny Dance Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/Sunny radio jingle3.mp3",
+    path: "https://sunnyhotradio.com/muziek/jingles/Sunny radio jingle3.mp3",
        timeCategory: "millintens"
 },
 
@@ -670,14 +668,14 @@ year: 2000
      name: "Welcome!",
     artist: "Listen Live Sunny Dance Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/Sunny radio jingle4.mp3",
+    path: "https://sunnyhotradio.com/muziek/jingles/Sunny radio jingle4.mp3",
         timeCategory: "millintens"
 },
 {
     name: "Welcome!",
     artist: "Listen Live Sunny Danceradio☀️ ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "muziek/discjockeys/Female dj3.mp3",
+    path: "https://sunnyhotradio.com/muziek/discjockeys/Female dj3.mp3",
    timeCategory: " millintens",
 volumeBoost: 1.0,
 part: 6
@@ -1272,7 +1270,7 @@ year: 2005
      name: " Lady",
     artist: "Modjo ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Modjo - Lady.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Modjo - Lady.mp3",
          timeCategory: "millintens",
   volumeBoost: 0.30,
 year: 2000
@@ -1315,7 +1313,7 @@ year: 2014
     name: "Just For You",
     artist: "Sunny Ship☀️",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/reklame/reklame1.mp3",
+    path: "https://sunnyhotradio.com/muziek/reklame/reklame1.mp3",
           timeCategory: "afternoon"
 },
 
@@ -1375,7 +1373,7 @@ year: 2004
     name: "Just For You",
     artist: "Sunny Ship☀️",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/reklame/reklame.mp3",
+    path: "https://sunnyhotradio.com/muziek/reklame/reklame.mp3",
           timeCategory: "millintens"
 },
 
@@ -1907,7 +1905,7 @@ volumeBoost: 2.5
     name: "Just For You",
     artist: "Sunny Ship☀️",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/reklame/reklame1.mp3",
+    path: "https://sunnyhotradio.com/muziek/reklame/reklame1.mp3",
          timeCategory: "ballads"
 },
 
@@ -2885,7 +2883,7 @@ part: 4
      name: " Sunny ",
     artist: "Jingle Time",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/sunny dance jingle.mp3",
+    path: "https://sunnyhotradio.com/muziek/jingles/sunny dance jingle.mp3",
     timeCategory: "jingle-time"
   
 },
@@ -3264,7 +3262,7 @@ volumeBoost:0.10
     name: "   Just A Touch (1979) ",
     artist: "Slave ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Slave - Just A Touch (1979).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Just A Touch (1979).mp3",
        timeCategory: "seventies",
 year: 1979,
 quickFade: true
@@ -3858,7 +3856,7 @@ volumeBoost: 0.40
     name: " Stellar Funk (1978)",
     artist: "Slave  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Slave - Stellar Funk (1978).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Stellar Funk (1978).mp3",
       volumeBoost: 1.50,
 year: 1978,
    timeCategory: "seventies",
@@ -4067,7 +4065,7 @@ volumeBoost: 1.30
     name: "Hot Hot (give it all you got)",
     artist: "Debby Jacobs",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Debby Jacobs - Hot Hot Give It All You Got.mp3",
+    path: "https://sunnyhotradio.com/audio/Debby Jacobs - Hot Hot Give It All You Got.mp3",
     timeCategory: "seventies"
 },
 
@@ -4078,7 +4076,7 @@ volumeBoost: 1.30
     name: "You Make Me Feel",
     artist: "Sylvester ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Sylvester You Make Me Feel.mp3",
+    path: "https://sunnyhotradio.com/audio/Sylvester You Make Me Feel.mp3",
     timeCategory: "seventies"
 },
 
@@ -4089,7 +4087,7 @@ volumeBoost: 1.30
     name: "Boogie Wonderland (maxi)",
     artist: "EWF ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/EWF - Boogie Wonderland (maxi).mp3",
+    path: "https://sunnyhotradio.com/audio/EWF - Boogie Wonderland (maxi).mp3",
     timeCategory: "seventies"
 },
 
@@ -4102,7 +4100,7 @@ volumeBoost: 1.30
     name: "Take That To The Bank",
     artist: "Shalamar  ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Shalamar - Take That To The Bank.mp3",
+    path: "https://sunnyhotradio.com/audio/Shalamar - Take That To The Bank.mp3",
     timeCategory: "seventies"
 },
 
@@ -4137,7 +4135,7 @@ volumeBoost: 1.50
     name: " Sexy Thing",
     artist: "Hot Chocolate ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Hot Chocolate - Sexy Thing.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Hot Chocolate - Sexy Thing.mp3",
      timeCategory: "seventies"
 },
 
@@ -4720,7 +4718,16 @@ volumeBoost: 4.0,
 part: 2
 },
 
- 
+
+{
+    name: " Make Luv",
+    artist: "Room 5  feat. Oliver Cheatham ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Room 5 - Make Luv feat. Oliver Cheatham.mp3",
+
+         timeCategory: "soulshow",
+part:3
+}, 
 
 
 
@@ -4730,22 +4737,13 @@ part: 2
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Muya - Case Of The Ex.mp3",
     timeCategory: "soulshow",
-part:3
+part:4
 
 
 }, 
 
 
 
-{
-    name: " Make Luv",
-    artist: "Room 5  feat. Oliver Cheatham ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Room 5 - Make Luv feat. Oliver Cheatham.mp3",
-
-         timeCategory: "soulshow",
-part:4
-},
 
 {
     name: "    Put a little love on Me",
@@ -4784,6 +4782,16 @@ part:7
 
 }, 
 
+
+
+{
+     name: "Rock Me Baby",
+    artist: "George mcGray ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydancemusic04.netlify.app/George mcGray - Rock Me Baby.mp3",
+    timeCategory: "soulshow",
+part: 8
+},
 
 
 {
@@ -5055,7 +5063,7 @@ timeCategory: "soulshow",
     name: " Stellar Funk (1978)",
     artist: "Slave  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Slave - Stellar Funk (1978).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Stellar Funk (1978).mp3",
       volumeBoost: 1.50,
 year: 1978,
    timeCategory: "soulshow",
@@ -5755,7 +5763,7 @@ timeCategory: "eighties",
     name: "  Beat Dis (1987) ",
     artist: "Bomb The Base  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Bomb The Base - Beat Dis.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Bomb The Base - Beat Dis.mp3",
     year: 1987,
 timeCategory: "eighties"
  
@@ -5933,7 +5941,7 @@ timeCategory: "eighties",
      name: "Number One (1985)",
     artist: "Princess  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Princess - Say I'm Your Number One.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Princess - Say I'm Your Number One.mp3",
      timeCategory: "eighties"
  },
 
@@ -5953,7 +5961,7 @@ timeCategory: "eighties",
      name: "     Me So Horny (1989)",
     artist: "2 Live Crew  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/2 Live Crew - Me So H.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/2 Live Crew - Me So H.mp3",
    year: 1989,
 timeCategory: "eighties",
   volumeBoost: 0.50
@@ -6220,7 +6228,7 @@ timeCategory: "eighties",
     name: "Just For You",
     artist: "Sunny Ship☀️",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/nos journaal 11.mp3",
+    path: "https://sunnyhotradio.com/muziek/jingles/nos journaal 11.mp3",
     timeCategory: "eighties"
 
 
@@ -6281,7 +6289,7 @@ volumeBoost: 0.40
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies02.netlify.app/Herb  Alpert - Diamonds.mp3",
           timeCategory: "eighties",
-volumeBoost: 1.30
+volumeBoost: 3.30
 },
 
 
@@ -6333,7 +6341,7 @@ year: 1982,
     name: " In The Forest (1980)",
     artist: " Baby O  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Baby O - In The Forest.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Baby O - In The Forest.mp3",
         timeCategory: "eighties",
 volumeBoost: 0.35
 
@@ -6463,7 +6471,7 @@ isLoud: true,
     name: "  Another Man (1984)",
     artist: "Barbara Mason",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Barbara Mason - Another Man.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Barbara Mason - Another Man.mp3",
    timeCategory: "eighties",
    quickFade: true,
    volumeBoost: 0.65,
@@ -6477,7 +6485,7 @@ year: 1984
     name:  "Do You wanna Funk",
     artist: "Sylvester",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Sylvester- Do You wanna Funk.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Sylvester- Do You wanna Funk.mp3",
      timeCategory: "eighties"
  },
 
@@ -6593,7 +6601,7 @@ playcount: 0
     name: " In My House (1984)",
     artist: "Mary Jane Girls  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Mary Jane Girls - In My House.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Mary Jane Girls - In My House.mp3",
      timeCategory: "eighties",
 volumeBoost:  0.20,
 year: 1984
@@ -6751,7 +6759,7 @@ year: 1990
      name: "    Paris Latino",
     artist: "Bandolero ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Bandolero - Paris Latino.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Bandolero - Paris Latino.mp3",
     timeCategory: "eighties",
   volumeBoost: 0.20,
 year: 1983
@@ -6762,7 +6770,7 @@ year: 1983
      name: "    Street Dance ",
     artist: "Break Machine",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Break Machine - Street Dance.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Break Machine - Street Dance.mp3",
     timeCategory: "eighties",
   volumeBoost: 0.20
 },
@@ -7243,7 +7251,7 @@ volumeBoost: 0.20
     name: "Take Your Time",
     artist: "Sos Band ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Sos Band - Take Your Time.mp3",
+    path: "https://sunnyhotradio.com/audio/Sos Band - Take Your Time.mp3",
     timeCategory: "eighties",
    volumeBoost: 2.7,
    quickFade: true,
@@ -7628,7 +7636,7 @@ year: 1990
     name: " It's Like That (1997)",
     artist: "RUN DMC ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/RUN DMC - It's Like That.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/RUN DMC - It's Like That.mp3",
    playcount: 0,
 timeCategory: "nineties",
   volumeBoost: 0.40,
@@ -7936,7 +7944,7 @@ year:1994
     name: "What Is Love",
     artist: "Deeelite ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Deeelite - What Is Love.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Deeelite - What Is Love.mp3",
      timeCategory: "nineties",
 volumeBoost: 0.35
 },
@@ -8133,7 +8141,7 @@ volumeBoost: 1.50
     name: "   Always There (1991)",
     artist: "Incognito",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Incognito - Always There.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Incognito - Always There.mp3",
     timeCategory: "nineties",
 volumeBoost: 0.50,
   eq: { bass: 1, mid: 1, treble: +1 } 
@@ -9119,7 +9127,7 @@ timeCategory: "morning"
      name: "Welcome!",
     artist: "Listen Live Sunny Danceradio☀️ ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/voiceover/Latest Hits Of Dance Area22222.mp3",
+    path: "https://sunnyhotradio.com/muziek/voiceover/Latest Hits Of Dance Area22222.mp3",
   playcount: 0,
 timeCategory: "morning"
 },
@@ -9426,7 +9434,7 @@ timeCategory: "morning",
      name: "   Number One (1985)",
     artist: "Princess  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Princess - Say I'm Your Number One.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Princess - Say I'm Your Number One.mp3",
      timeCategory: "morning",
  year: 1985
 },
@@ -9758,7 +9766,7 @@ year: 2023,
      name: "     Me So Horny (1989)",
     artist: "2 Live Crew  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/2 Live Crew - Me So H.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/2 Live Crew - Me So H.mp3",
 year: 1989,
 timeCategory: "morning",
   volumeBoost: 0.50
@@ -10173,7 +10181,7 @@ timeCategory: "morning",
     name: "  Playgirl (1979)  ",
     artist: "La Velle ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/La Velle - Playgirl.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/La Velle - Playgirl.mp3",
     playcount: 0,
 timeCategory: "morning",
   volumeBoost: 0.75,
@@ -10282,7 +10290,7 @@ timeCategory: "morning",
     name: " It's Like That (1997)",
     artist: "RUN DMC ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/RUN DMC - It's Like That.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/RUN DMC - It's Like That.mp3",
    playcount: 0,
 timeCategory: "morning",
   volumeBoost: 0.40,
@@ -10383,7 +10391,7 @@ timeCategory: "morning",
     name: "  Beat Dis (1987) ",
     artist: "Bomb The Base  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Bomb The Base - Beat Dis.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Bomb The Base - Beat Dis.mp3",
   year: 1987,
 timeCategory: "morning"
  
@@ -11423,7 +11431,7 @@ playcount: 0
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies02.netlify.app/Herb  Alpert - Diamonds.mp3",
           timeCategory: "morning",
-volumeBoost: 1.30
+volumeBoost: 3.30
 },
 
 
@@ -11818,7 +11826,7 @@ volumeBoost: 0.75
     name: " In The Forest (1980)",
     artist: " Baby O  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Baby O - In The Forest.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Baby O - In The Forest.mp3",
         timeCategory: "morning",
 volumeBoost: 0.55
 
@@ -12688,7 +12696,7 @@ volumeBoost: 0.45
     name: "   Just A Touch (1979) ",
     artist: "Slave ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Slave - Just A Touch (1979).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Just A Touch (1979).mp3",
        timeCategory: "morning",
 quickFade: true,
   year: 1979
@@ -14478,7 +14486,7 @@ timeCategory: "afternoon"
      name: "Todays News☀️",
        artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "afternoon",
 playcount: 0
    
@@ -14493,7 +14501,7 @@ playcount: 0
      name: "  Lost In The View (new)",
        artist: "Elderbrook",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Elderbrook - Lost In The View (new).mp3",
+    path: "https://sunnyhotradio.com/audio/Elderbrook - Lost In The View (new).mp3",
     timeCategory: "afternoon",
 playcount: 0
    
@@ -14509,7 +14517,7 @@ playcount: 0
      name: "  Tarantino (new)",
        artist: "Lisa ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Lisa - Tarantino (new).mp3",
+    path: "https://sunnyhotradio.com/audio/Lisa - Tarantino (new).mp3",
     timeCategory: "afternoon",
 playcount: 0
    
@@ -14568,7 +14576,7 @@ timeCategory: "afternoon"
     name: " Stellar Funk (1978)",
     artist: "Slave  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Slave - Stellar Funk (1978).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Stellar Funk (1978).mp3",
       volumeBoost:1.50,
 year: 1978,
    timeCategory: "afternoon",
@@ -17910,7 +17918,7 @@ year: 2024
      name: "Todays News☀️",
         artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "afternoon"
 
    
@@ -18097,7 +18105,7 @@ volumeBoost:1.30
      name: "Todays News☀️",
         artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "afternoon"
 
    
@@ -18814,7 +18822,7 @@ year: 2023
     name: "     Trick Me ",
     artist: "Kelis ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Kelis - Trick Me.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Kelis - Trick Me.mp3",
       timeCategory: "evening",
      year: 2017
 },
@@ -21171,7 +21179,7 @@ isLoud: true,
     name: " Sexy Thing",
     artist: "Hot Chocolate ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Hot Chocolate - Sexy Thing.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Hot Chocolate - Sexy Thing.mp3",
      timeCategory: "evening"
 },
 
@@ -21713,7 +21721,7 @@ year: 1977,
      name: " Lady",
     artist: "Modjo ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Modjo - Lady.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Modjo - Lady.mp3",
      timeCategory: "evening",
   volumeBoost: 0.30,
 year: 2000
@@ -21800,7 +21808,7 @@ timeCategory: "evening"
      name: "Todays News☀️",
     artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "evening",
 playcount: 0
    
@@ -21871,7 +21879,7 @@ timeCategory: "evening"
      name: "    Paris Latino",
     artist: "Bandolero ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Bandolero - Paris Latino.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Bandolero - Paris Latino.mp3",
     timeCategory: "evening",
   volumeBoost: 0.20,
 year: 1983
@@ -21882,7 +21890,7 @@ year: 1983
      name: "    Street Dance ",
     artist: "Break Machine",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Break Machine - Street Dance.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Break Machine - Street Dance.mp3",
     timeCategory: "evening",
   volumeBoost: 0.20
 },
@@ -21932,7 +21940,7 @@ year: 1983
     name: "Todays News☀️",
     artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "evening",
 playcount: 0
    
@@ -21987,7 +21995,7 @@ playcount: 0
      name: "Todays News☀️",
        artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "evening"
 
    
@@ -22146,7 +22154,7 @@ loudnessValue: 0.70,
     name: "Todays News☀️",
     artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "evening"
 
    
@@ -24429,7 +24437,7 @@ volumeBoost:0.30
      name: " Lady",
     artist: "Modjo ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Modjo - Lady.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Modjo - Lady.mp3",
  timeCategory: "evening-late",
 volumeBoost: 0.25,
 quickFade: true,
@@ -24608,7 +24616,7 @@ volumeBoost: 1.0
      name: "Todays News☀️",
      artist: "Bram Radio",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Broadcast Amsterdam2.mp3",
+    path: "https://sunnyhotradio.com/audio/Broadcast Amsterdam2.mp3",
     timeCategory: "evening-late",
 playcount: 0
    
@@ -25439,7 +25447,7 @@ year: 1984
     name: "    Dance (Do What You Wanna Do) ",
     artist: " The Sun  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Sun - Dance (Do What You Wanna Do).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Sun - Dance (Do What You Wanna Do).mp3",
  timeCategory: "evening-late",
    isLoud: true,          
   loudnessValue: 0.72,    
@@ -26412,8 +26420,15 @@ volumeBoost: 2.5
 
 
 
+{
+     name: " Megamix Kool",
+    artist: "Kool & The Gang  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydanceoldies09.netlify.app/Kool & The Gang - Megamix soulshow!.mp3",
+ timeCategory: "evening-late"
 
 
+},
 
 
 {
@@ -26494,7 +26509,7 @@ volumeBoost: 0.30
     name: "   Ugly Ego (classic)",
     artist: "Cameo  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Cameo - Ugly Ego.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Cameo - Ugly Ego.mp3",
    timeCategory: "evening-late",
     year: 1978,
 quickFade: true,
@@ -26522,7 +26537,7 @@ volumeBoost:0.10
     name: "   Murder On The Dancefloor  ",
     artist: "Sophie Bextor ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Sophie Ellis-Bextor - Murder On The Dancefloor.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Sophie Ellis-Bextor - Murder On The Dancefloor.mp3",
    timeCategory: "evening-late"
 },
 
@@ -26532,7 +26547,7 @@ volumeBoost:0.10
      name: " Still",
     artist: "Dr Dre feat. Snoop Dogg  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Dr Dre feat. Snoop Dogg - Still.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Dr Dre feat. Snoop Dogg - Still.mp3",
       year: 1999,
 timeCategory: "evening-late"
 },
@@ -29817,7 +29832,7 @@ volumeBoost: 0.65
      name: "  Lost In The View (new)",
        artist: "Elderbrook",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Elderbrook - Lost In The View (new).mp3",
+    path: "https://sunnyhotradio.com/audio/Elderbrook - Lost In The View (new).mp3",
     timeCategory: "f afternoon",
 playcount: 0
    
@@ -29833,7 +29848,7 @@ playcount: 0
      name: "  Tarantino (new)",
        artist: "Lisa ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Lisa - Tarantino (new).mp3",
+    path: "https://sunnyhotradio.com/audio/Lisa - Tarantino (new).mp3",
     timeCategory: "f afternoon",
 playcount: 0
    
@@ -32685,7 +32700,7 @@ timeCategory: "f evening"
     name: " Stop To Love (instrumental)",
     artist: "Luther Vandross ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Luther Vandross - Stop To Love (instrumental).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Luther Vandross - Stop To Love (instrumental).mp3",
    timeCategory: "f evening",
      quickFade: true,
  year: 1986
@@ -33197,7 +33212,7 @@ year: 2025
     name: "You Make Me Feel",
     artist: "Sylvester ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "audio/Sylvester You Make Me Feel.mp3",
+    path: "https://sunnyhotradio.com/audio/Sylvester You Make Me Feel.mp3",
  timeCategory: "f evening-late",
 volumeBoost: 1.7
 },
@@ -33596,7 +33611,7 @@ year: 1982
     name: "  Megamix",
     artist: "Janet Jackson   ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Janet Jackson - Megamix2 (Luke).mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Janet Jackson - Megamix2 (Luke).mp3",
  timeCategory: "f evening-late"
 },
 
@@ -34257,6 +34272,53 @@ year: 2020
 
 
 
+{
+    name: "    Case Of The Ex",
+    artist: "Muya",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Muya - Case Of The Ex.mp3",
+  timeCategory: "f evening-late"
+
+
+}, 
+
+
+
+
+{
+    name: "    Put a little love on Me",
+    artist: "Delegation",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
+  timeCategory: "f evening-late"
+
+
+}, 
+
+
+
+
+{
+    name: "    Youre The One For Me",
+    artist: "D Train -",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/D Train - Youre The One For Me(strictly.mp3",
+  timeCategory: "f evening-late"
+
+
+}, 
+
+
+{
+    name: "    Move",
+    artist: "Adam Port",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Adam Port - Move.mp3",
+  timeCategory: "f evening-late"
+
+
+}, 
+
 
 
 
@@ -34536,7 +34598,7 @@ timeCategory: "f evening-late"
     name: "  Another Man (1984)",
     artist: "Barbara Mason",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/oldies07/Barbara Mason - Another Man.mp3",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Barbara Mason - Another Man.mp3",
 timeCategory: "f evening-late",
    quickFade: true,
    volumeBoost: 0.65,
@@ -35128,6 +35190,12 @@ function cleanURL(url) {
 
 let playedTracks = [];
 
+
+// 📻 Live radio effect: only on the first track
+let firstLiveTrack = true;
+
+
+
 function loadTrack(index) {
   const track = scheduledMp3Files[index];
 
@@ -35183,9 +35251,20 @@ if (lower.includes("female dj1best")) {
 
   console.log("🎧 Loading track:", cleanURL(track.path));
 
-  const audio = new Audio(cleanURL(track.path));
-  curr_track = audio;
-  currentTrackIndex = index;
+const audio = new Audio(cleanURL(track.path));
+
+// 🔇 Restore remembered mute state
+audio.muted = radioMuted;
+
+curr_track = audio;
+currentTrackIndex = index;
+
+
+
+
+
+
+
 updateUI(track);
 const base = Number(getTimeBasedVolume());
 const boost = Number(track.volumeBoost || 0);
@@ -35196,6 +35275,7 @@ const finalVolume = Math.max(
   Math.min(1, (base + boost) * loudness)
 );
 audio.volume = finalVolume;
+
 
   // -----------------------------
   // METADATA + FADE SCHEDULING
@@ -35223,12 +35303,28 @@ audio.volume = finalVolume;
       console.log("🚫 No fade scheduled");
     }
 
-    if (fadeStart > 0) {
-      console.log(
-        `⏳ Fade starts at ${Math.round(fadeStart / 1000)}s for ${fadeTime / 1000}s`
-      );
-      setTimeout(() => fadeOut(audio, fadeTime), fadeStart);
-    }
+  if (fadeStart > 0) {
+
+    audio.addEventListener("playing", () => {
+
+        const remainingFadeTime =
+            fadeStart - (audio.currentTime * 1000);
+
+        if (remainingFadeTime > 0) {
+
+            console.log(
+                `⏳ Fade scheduled in ${Math.round(remainingFadeTime / 1000)}s`
+            );
+
+            setTimeout(() => {
+                if (curr_track === audio && !audio.paused) {
+                    fadeOut(audio, fadeTime);
+                }
+            }, remainingFadeTime);
+        }
+
+    }, { once: true });
+}
   });
 
   // -----------------------------
@@ -35639,21 +35735,74 @@ function formatTrackLabel(track) {
 }
 
 
-
-
-// 🔹 Play a track
+// 📻 PLAY TRACK WITH LIVE RADIO START
 function playTrack() {
-  if (!curr_track) {
-    console.error("Error: `curr_track` is undefined!");
-    return;
-  }
 
-  curr_track.play();
- isPlaying = true;
+    if (!curr_track) {
+        console.error("Error: curr_track is undefined!");
+        return;
+    }
 
-  // … your existing UI logic …
-  showNextTracks();   // <-- add here
+    const audio = curr_track;
 
+    // ⭐ ONLY THE FIRST TRACK ⭐
+    if (firstLiveTrack) {
+
+        firstLiveTrack = false;
+
+        const startLiveBroadcast = () => {
+
+            if (
+                !Number.isFinite(audio.duration) ||
+                audio.duration <= 0
+            ) {
+                audio.play().catch(console.error);
+                return;
+            }
+
+            // Random position between 35% and 60%
+            const percentage =
+                0.35 + Math.random() * 0.25;
+
+            const startPosition =
+                audio.duration * percentage;
+
+            console.log(
+                "📻 LIVE RADIO! Joining at:",
+                Math.round(startPosition),
+                "seconds"
+            );
+
+            audio.addEventListener("seeked", () => {
+                if (curr_track === audio) {
+                    audio.play().catch(console.error);
+                }
+            }, { once: true });
+
+            audio.currentTime = startPosition;
+        };
+
+        if (audio.readyState >= 1) {
+            startLiveBroadcast();
+        } else {
+            audio.addEventListener(
+                "loadedmetadata",
+                startLiveBroadcast,
+                { once: true }
+            );
+        }
+
+    } else {
+
+        // 🎶 All following tracks play normally
+        audio.play().catch(console.error);
+
+    }
+
+    isPlaying = true;
+
+    // Your existing UI logic stays here
+    showNextTracks();
 }
 
 
@@ -35759,18 +35908,24 @@ function attachTrackEvents(curr_track, index) {
 
 
 function nextTrack() {
+    console.log(
+        "🎵 NEXT TRACK",
+        track_index,
+        Date.now()
+    );
 
-  console.log(
-    "🎵 NEXT TRACK",
-    track_index,
-    Date.now()
-  );
+    track_index = (track_index + 1) % scheduledMp3Files.length;
 
-  track_index = (track_index + 1) % scheduledMp3Files.length;
-  loadTrack(track_index);
-  playTrack();
-updateSpectrumVolume();
+    loadTrack(track_index);
+
+    // 🔇 Preserve mute between tracks
+    curr_track.muted = radioMuted;
+
+    playTrack();
+
+    updateSpectrumVolume();
 }
+
 
 
 
@@ -35789,15 +35944,27 @@ function seekTo() {
   curr_track.currentTime = seekto;
 }
 
-function setVolume() {
 
-    curr_track.volume = volume_slider.value / 100;
+
+
+let radioMuted = false;
+function setVolume() {
+    const volume = Number(volume_slider.value);
+
+    // Remember mute status
+    radioMuted = (volume === 0);
+
+    // Set volume
+    curr_track.volume = volume / 100;
+
+    // Apply remembered mute status
+    curr_track.muted = radioMuted;
 
     document.getElementById("volume-value").textContent =
-        "VOL " + volume_slider.value + "%";
+        "VOL " + volume + "%";
 
     document.getElementById("muteBtn").textContent =
-        volume_slider.value == 0 ? "🔇" : "🔊";
+        radioMuted ? "🔇" : "🔊";
 
     updateSpectrumVolume();
 }
@@ -36211,26 +36378,34 @@ let previousVolume = 99;
 
 function toggleMute() {
 
-    if (curr_track.volume > 0) {
+    // Toggle remembered mute state
+    radioMuted = !radioMuted;
 
-        previousVolume = volume_slider.value;
+    if (radioMuted) {
 
-        curr_track.volume = 0;
+        // Remember previous volume
+        previousVolume = Number(volume_slider.value) || previousVolume;
+
+        // Mute current track
+        curr_track.muted = true;
         volume_slider.value = 0;
 
         document.getElementById("volume-value").textContent =
-            "vol 0%";
+            "VOL 0%";
 
         document.getElementById("muteBtn").textContent =
             "🔇";
 
     } else {
 
+        // Restore previous volume
         volume_slider.value = previousVolume;
+
+        curr_track.muted = false;
         curr_track.volume = previousVolume / 100;
 
         document.getElementById("volume-value").textContent =
-            " " + previousVolume + "%";
+            "VOL " + previousVolume + "%";
 
         document.getElementById("muteBtn").textContent =
             "🔊";

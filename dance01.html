@@ -548,6 +548,13 @@ scheduleMidnightReset();
 <br>
 <br>
 
+<br>
+<br>
+<div class="radio-frame">
+
+  <div class="live-indicator">
+   ● SUNNY HOTRADIO • LIVE • STEREO
+  </div>
 
   <div class="spectrum">
     <span></span><span></span><span></span><span></span>
@@ -556,6 +563,21 @@ scheduleMidnightReset();
     <span></span><span></span><span></span><span></span>
   </div>
 
+  <div class="freq-labels">
+    <span>88</span>
+    <span>90</span>
+    <span>92</span>
+    <span>94</span>
+    <span>96</span>
+    <span>98</span>
+    <span>100</span>
+    <span>102</span>
+    <span>104</span>
+    <span>106</span>
+    <span>108</span>
+  </div>
+
+</div>
 <br>
 
 
@@ -565,7 +587,10 @@ scheduleMidnightReset();
 <br>
 <br>
 
+<br>
 
+<br>
+<br>
 <img id= "astro">
 <br>
 
@@ -1242,16 +1267,64 @@ document.addEventListener("DOMContentLoaded", () => {
   const day   = now.getDay();    // 0 = Sunday, 6 = Saturday
   const hour  = now.getHours();  // 0–23
 
-  // Weekday as before
-  const weekdayAudioFiles = {
-    hourlySou:        "audio/its%20now.mp3",
-    quarterHourSou:   "muziek/effects/blast.mp3",
+const weekdayAudioFiles = {
+
+  // MONDAY
+  1: {
+    hourlySou: "audio/its%20now.mp3",
+    quarterHourSou: "muziek/effects/blast.mp3",
     twentyFiveMinuteSou: "muziek/voiceover/AI voice - From The Heart Of Amsterdam3.mp3",
     thirtySevenMinuteSou: "muziek/voiceover/Live%20from%20amsterdam2.mp3",
     fortyEightMinuteSou: "muziek/effects/Best%20Music.mp3"
-  
-};
+  },
 
+  // TUESDAY
+  2: {
+    hourlySou: "audio/its%20now.mp3",
+    quarterHourSou: "muziek/effects/blast.mp3",
+    twentyFiveMinuteSou: "muziek/voiceover/Live%20from%20amsterdam2.mp3",
+    thirtySevenMinuteSou: "muziek/effects/Best%20Music.mp3",
+    fortyEightMinuteSou: "muziek/voiceover/AI voice - From The Heart Of Amsterdam3.mp3"
+  },
+
+  // WEDNESDAY
+  3: {
+    hourlySou: "audio/its%20now.mp3",
+    quarterHourSou: "muziek/effects/blast.mp3",
+    twentyFiveMinuteSou: "muziek/voiceover/AI voice - From The Heart Of Amsterdam3.mp3",
+    thirtySevenMinuteSou: "muziek/voiceover/Live%20from%20amsterdam2.mp3",
+    fortyEightMinuteSou: "muziek/effects/Best%20Music.mp3"
+  },
+
+  // THURSDAY
+  4: {
+ hourlySou: "audio/its%20now.mp3",
+    quarterHourSou: "muziek/effects/blast.mp3",
+    twentyFiveMinuteSou: "muziek/voiceover/Live%20from%20amsterdam2.mp3",
+    thirtySevenMinuteSou: "muziek/effects/Best%20Music.mp3",
+    fortyEightMinuteSou: "muziek/voiceover/AI voice - From The Heart Of Amsterdam3.mp3"
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+};
   // Saturday splits
   const saturdayMorningAudioFiles = {
     hourlySou:        "audio/its%20now.mp3",
@@ -1330,8 +1403,9 @@ const showAudioFiles = {
     hourlySou: "audio/its%20now.mp3",
     quarterHourSou: "muziek/effects/blast.mp3",
     thirtySevenMinuteSou: "muziek/voiceover/Live%20from%20amsterdam2.mp3",
-    fortyMinuteSou: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3",
-    fortyFiveMinuteSou: "https://sunnydancemusic04.netlify.app/Soulshow intro2.mp3"
+fortyMinuteSou: "https://sunnydancemusic04.netlify.app/Soulshow%20intro2.mp3",
+fortyFiveMinuteSou: "https://sunnydancemusic04.netlify.app/Soulshow%20intro2.mp3"
+
   },
 
   millintens: {
@@ -1437,10 +1511,14 @@ nouveau: {
       console.log("Using Sunday evening sounds.");
     }
   }
-  else {
-    audioFiles = weekdayAudioFiles;
-    console.log("Using weekday sounds.");
-  }
+else {
+  // Select audio files for the current weekday
+  // Monday = 1, Tuesday = 2, Wednesday = 3, Thursday = 4
+
+  audioFiles = weekdayAudioFiles[day] || weekdayAudioFiles[1];
+
+  console.log("✅ Using audio files for weekday:", day);
+}
 
 
 

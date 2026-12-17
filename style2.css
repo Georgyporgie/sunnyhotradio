@@ -1184,7 +1184,7 @@ margin-top: -112px;   margin-right:7px; height: 45px; width: 50px;
 
 
 
-#dion  {     width: 35px;  height: 30px;filter: brightness(100%) saturate(100%) contrast(100%) opacity(65%); transform: rotate(-5deg); z-index: -1200; margin: -45px auto 20px  auto; display: block; 
+#dion  {     width: 35px;  height: 30px;filter: brightness(100%) saturate(100%) contrast(100%) opacity(60%); transform: rotate(-5deg); z-index: -1200; margin: -45px auto 20px  auto; display: block; 
 }
 
 
@@ -2258,63 +2258,7 @@ background: #FF2A2A;
     box-shadow:0 0 25px rgba(0,255,255,.5);
 }
 
-.spectrum{
-    height:80px;
-    display:flex;
-    justify-content:center;
-    align-items:flex-end;
-    gap:4px; 
-z-index: -200;
-position: relative;
- opacity: 0.8;
 
-}
-
-.spectrum span{
-    width:10px;
-    height:20px;
-    border-radius:10px;
-    background:linear-gradient(
-        to top,
-        #00ffff,
-        #4d7cff,
-        #ff00ff
-    );
-
-    box-shadow:
-      0 0 10px #00ffff,
-      0 0 20px #4d7cff,
-      0 0 30px #ff00ff;
-
- animation:dance 1.2s infinite ease-in-out;;
-}
-
-.spectrum span:nth-child(1){animation-delay:-0.2s;}
-.spectrum span:nth-child(2){animation-delay:-1.4s;}
-.spectrum span:nth-child(3){animation-delay:-0.6s;}
-.spectrum span:nth-child(4){animation-delay:-2.1s;}
-.spectrum span:nth-child(5){animation-delay:-0.4s;}
-.spectrum span:nth-child(6){animation-delay:-1.7s;}
-.spectrum span:nth-child(7){animation-delay:-0.9s;}
-.spectrum span:nth-child(8){animation-delay:-2.4s;}
-.spectrum span:nth-child(9){animation-delay:-0.3s;}
-.spectrum span:nth-child(10){animation-delay:-1.5s;}
-.spectrum span:nth-child(11){animation-delay:-0.8s;}
-.spectrum span:nth-child(12){animation-delay:-2.0s;}
-.spectrum span:nth-child(13){animation-delay:-1.0s;}
-.spectrum span:nth-child(14){animation-delay:-2.6s;}
-.spectrum span:nth-child(15){animation-delay:-0.5s;}
-.spectrum span:nth-child(16){animation-delay:-1.8s;}
-
-
-@keyframes dance{
-    0%,100%{ height:15px; }
-    50%{ height:100px; }
-}
-
-.slider_container    {  color: black;
-
-}
 
 
 
@@ -2367,4 +2311,111 @@ position: relative; z-index: -400;
 
 #now em {
   letter-spacing: 2px;
+}
+
+
+.spectrum{
+    height:80px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    gap:4px; 
+z-index: -200;
+position: relative;
+ opacity: 0.8;
+
+}
+
+.spectrum span{
+    width:10px;
+    height:20px;
+    border-radius:10px;
+
+    background:linear-gradient(
+        to top,
+        #00c853,
+        #ffd600,
+        #ff1744
+    );
+
+    box-shadow:
+      0 0 6px #00c853,
+      0 0 12px #ffd600,
+      0 0 18px #ff1744;
+
+    animation:dance 1.2s infinite ease-in-out;
+}
+
+.spectrum span:nth-child(1){animation-delay:-0.2s;}
+.spectrum span:nth-child(2){animation-delay:-1.4s;}
+.spectrum span:nth-child(3){animation-delay:-0.6s;}
+.spectrum span:nth-child(4){animation-delay:-2.1s;}
+.spectrum span:nth-child(5){animation-delay:-0.4s;}
+.spectrum span:nth-child(6){animation-delay:-1.7s;}
+.spectrum span:nth-child(7){animation-delay:-0.9s;}
+.spectrum span:nth-child(8){animation-delay:-2.4s;}
+.spectrum span:nth-child(9){animation-delay:-0.3s;}
+.spectrum span:nth-child(10){animation-delay:-1.5s;}
+.spectrum span:nth-child(11){animation-delay:-0.8s;}
+.spectrum span:nth-child(12){animation-delay:-2.0s;}
+.spectrum span:nth-child(13){animation-delay:-1.0s;}
+.spectrum span:nth-child(14){animation-delay:-2.6s;}
+.spectrum span:nth-child(15){animation-delay:-0.5s;}
+.spectrum span:nth-child(16){animation-delay:-1.8s;}
+
+
+@keyframes dance{
+    0%,100%{ height:15px; }
+    50%{ height:80px; }
+}
+
+.slider_container    {  color: black;
+
+}
+.radio-title{
+  color:#ff3333;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:3px;
+  text-align:center;
+  margin-bottom:6px
+}
+
+.live-indicator{
+  text-align:center;
+  color:#ff3333;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:8px;
+  text-shadow:0 0 6px rgba(255,50,50,.8);
+}
+
+.freq-labels{
+  display:flex;
+  justify-content:space-between;
+  margin-top:8px;
+  color:#ffd700;
+  font-size:9px;
+  font-weight:bold;
+  letter-spacing:1px;
+  text-shadow:0 0 4px rgba(255,215,0,.6);
+}
+
+@keyframes tunedGlow{
+    50%{
+        text-shadow:
+          0 0 5px #ff4444,
+          0 0 10px #ff4444,
+          0 0 20px #ff4444;
+    }
+}
+
+
+.freq-labels span:nth-child(6){
+  color:#ff4444;
+  text-shadow:
+    0 0 5px #ff4444,
+    0 0 10px #ff4444,
+    0 0 20px #ff4444;
 }
