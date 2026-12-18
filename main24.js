@@ -13170,7 +13170,8 @@ year: 1982,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
         timeCategory: "afternoon",
- year: 2026
+   dateAdded: "2026-25-10",
+year: 2026
 },
 
 
@@ -13181,7 +13182,8 @@ year: 1982,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
         timeCategory: "afternoon",
-     year: 2026
+      dateAdded: "2026-25-10",
+  year: 2026
 },
 
 {
@@ -13361,7 +13363,8 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Rose Gray - Blink Twice (new).mp3",
       timeCategory: "afternoon",
-    year: 2026
+     dateAdded: "2026-25-10",
+year: 2026
   
 },
 
@@ -13372,9 +13375,15 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/The Womack Sisters - If I let You (new).mp3",
       timeCategory: "afternoon",
+ dateAdded: "2026-25-10",
 year: 2026
   
 },
+
+
+
+
+
 {
     name: " Blue",
     artist: "Miley Cyrus & Bebe Rexha  ",
@@ -18230,7 +18239,8 @@ year: 2023,
     artist: "Dua Lipa",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic07.netlify.app/Dua Lipa - End Of An Era.mp3",
-    timeCategory: "evening"
+    timeCategory: "evening",
+year: 2024
 },
 
 
@@ -18281,7 +18291,9 @@ year: 2023,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/The weeknd - Blinding Lights.mp3", 
     timeCategory: "evening",
-  quickFade: true
+  quickFade: true,
+year: 2020
+
 },
 
 
@@ -20565,7 +20577,7 @@ year: 2023,
     artist: "The Knocks and Dragonette  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/The Knocks and Dragonette - Thorn.mp3",
-year: 2023,
+year: 2025,
     timeCategory: "evening"
 }, 
 
@@ -23826,7 +23838,7 @@ year: 2008
 
 {
      name: "Polarised",
-    artist: "Cosmos Midnight",
+    artist: "Cosmos Midnight  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Cosmos Midnight - Polarised.mp3",
     timeCategory: "evening"
@@ -26055,15 +26067,17 @@ year: 1980,
 
 
 
- {
-     name: "  Patient Zero (new) ",
-    artist: "Taylor Swift ",
-    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
- 
-timeCategory: "evening-late"
+{
+  name: "Patient Zero (new)",
+  artist: "Taylor Swift",
+  image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+  path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
 
+  dateAdded: "2026-10-08",
+
+  timeCategory: "f evening-late"
 },
+
 
 
 
@@ -28739,10 +28753,9 @@ volumeBoost: 1.50
  
 
 
-
 {
-     name: "Welcome!",
-    artist: "Listen Live Sunny Danceradio☀️",
+     name: "Polarised",
+    artist: "Cosmos Midnight  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Cosmos Midnight - Polarised.mp3",
     timeCategory: "evening-late"
@@ -29883,8 +29896,8 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Rose Gray - Blink Twice (new).mp3",
     timeCategory: "f afternoon",
-   year: 2026
-  
+   year: 2026,
+     dateAdded: "2026-25-10"
 },
 
 
@@ -31301,8 +31314,8 @@ isNew: true
 
 
 {
-     name: "Welcome!",
-    artist: "Listen Live Sunny Danceradio☀️",
+     name: "Polarised",
+    artist: "Cosmos Midnight  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Cosmos Midnight - Polarised.mp3",
     timeCategory: "f afternoon"
@@ -31329,6 +31342,7 @@ isNew: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/The Womack Sisters - If I let You (new).mp3",
       timeCategory: "f evening",
+ dateAdded: "2026-25-10",
 year: 2026
 
   
@@ -31625,7 +31639,7 @@ year: 2023,
     artist: "The Knocks and Dragonette  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/The Knocks and Dragonette - Thorn.mp3",
-year: 2023,
+year: 2025,
     timeCategory: "f evening"
 }, 
 
@@ -31972,16 +31986,6 @@ year:2022
 },
 
 
-{
-    name: "  Fall In Love With Me (1982) ",
-      artist: " Earth Wind & Fire ",
-    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-    path: "https://jazzmusic04.netlify.app/EARTH WIND & FIRE - Fall In Love With Me (1982).mp3",
-    timeCategory: "f evening",
-    volumeBoost: 2.50,
-year: 1982,
-quickFade:true
-},
 
 
 
@@ -32124,7 +32128,8 @@ volumeBoost: 2.5
     artist: "The Weeknd  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/The weeknd - Blinding Lights.mp3", 
-  timeCategory: "f evening"
+  timeCategory: "f evening",
+year: 2020
 },
 
 
@@ -32175,6 +32180,7 @@ timeCategory: "f evening"
     path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You (new).mp3",
             timeCategory: "f evening",
 volumeBoost: 0.10
+
 },
 
 

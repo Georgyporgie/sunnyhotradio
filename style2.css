@@ -1025,37 +1025,56 @@ animation: blinker 1s step-start infinite;
 color: #0033FF; /* Navy Blue: #000080 */  z-index: 200; text-align: center; font-family: myEvent; padding: 25px 15px 25px 15px; font-size: 30px;  border: solid 3px #C62828; border-radius: 5px;
 }
 
-#now  {
-  display: inline-block;
+#now {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
   padding: 4px 12px;
-   margin-top: 6px;
- animation:
-    neonPulse 1.6s infinite ease-in-out,
-    floaty 3.4s ease-in-out infinite;
-background: #8E1212;
-z-index: -900;
+  margin-top: 6px;
+
+  /* Let the background shine through */
+  background: transparent;
+
   font-weight: bold;
   font-size: 11px;
-  font-style:italic;
-
+  font-style: italic;
   letter-spacing: 1px;
-  animation: pulse 1.4s infinite ease-in-out;
-  box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
 
-  /* Lightbulb glow */
-  color: #fff8cc; /* warm lightbulb white-yellow */
+  /* Beautiful warm lightbulb glow */
+  color: #fff8cc;
+
   text-shadow:
     0 0 3px #fff7cc,
     0 0 6px #ffef99,
     0 0 10px #ffe066,
     0 0 14px #ffdb4d,
     0 0 18px #ffd633;
+
+  /* Preserve the floating broadcast effect */
+  animation:
+    neonPulse 1.6s infinite ease-in-out,
+    floaty 3.4s ease-in-out infinite;
 }
 
-@keyframes pulse {
-  0%   { opacity: 1;   box-shadow: 0 0 10px rgba(255, 0, 0, 0.7); }
-  50%  { opacity: 0.6; box-shadow: 0 0 4px rgba(255, 0, 0, 0.3); }
-  100% { opacity: 1;   box-shadow: 0 0 10px rgba(255, 0, 0, 0.7); }
+/* LONG STRAIGHT BROADCAST LINES */
+
+#now::before,
+#now::after {
+  content: "";
+  display: block;
+
+  width: clamp(25px, 10vw, 120px);
+  height: 1px;
+  flex-shrink: 0;
+
+  background: #ff3030;
+
+  box-shadow:
+    0 0 4px #ff2020,
+    0 0 8px rgba(255, 0, 0, 0.7),
+    0 0 14px rgba(255, 0, 0, 0.4);
 }
 
 
