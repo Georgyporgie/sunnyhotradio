@@ -1605,7 +1605,7 @@ part: 4
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/specialmix01.mp3",
    timeCategory: "acid",
-volumeBoost: 2.0,
+volumeBoost: 4.0,
 
 part: 1
 
@@ -1620,7 +1620,7 @@ part: 1
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/specialmix02.mp3",
    timeCategory: "acid",
-volumeBoost: 2.0,
+volumeBoost: 4.0,
 part: 2
 
 },
@@ -1633,7 +1633,7 @@ part: 2
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/specialmix03.mp3",
    timeCategory: "acid",
-volumeBoost: 2.0,
+volumeBoost: 4.0,
 part: 3
 
 },
@@ -1650,7 +1650,7 @@ part: 3
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/specialmix04.mp3",
    timeCategory: "acid",
-volumeBoost: 2.0,
+volumeBoost: 4.0,
 part: 4
 
 },
@@ -17827,6 +17827,7 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me.mp3",
           volumeBoost:0.30,  
 timeCategory: "afternoon",
+ dateAdded: "2026-25-11",
 year:2026
 
 },
@@ -26067,16 +26068,7 @@ year: 1980,
 
 
 
-{
-  name: "Patient Zero (new)",
-  artist: "Taylor Swift",
-  image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-  path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
 
-  dateAdded: "2026-10-08",
-
-  timeCategory: "f evening-late"
-},
 
 
 
@@ -27571,6 +27563,49 @@ quickFade: true,
 
 
 
+
+{
+    name: "  Fineshyt",
+    artist: "Amaarrae",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Amaarrae- Fineshyt.mp3",
+  timeCategory: "evening-late"
+}, 
+
+
+
+{
+    name: "Darlin' Think About You",
+    artist: "Delegation ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Delegation - Darlin' Think About You.mp3",
+  timeCategory: "evening-late"
+}, 
+
+
+
+
+
+{
+    name: "  Not Giving up on us (new)",
+    artist: "Martin Garrix",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Martin Garrix - Not Giving up on us (new).mp3",
+  timeCategory: "evening-late",
+  dateAdded: "2026-10-08"
+
+}, 
+
+
+
+
+{
+    name: " Borderline",
+    artist: "Tove Lo ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Tove Lo - Borderline.mp3",
+  timeCategory: "evening-late"
+}, 
 
 
 
@@ -30059,7 +30094,8 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bebe Rexha - Nobody is There (new).mp3",
 year: 2026,
-    timeCategory: " f afternoon"
+    timeCategory: " f afternoon",
+ dateAdded: "2026-10-08"
 }, 
 
 
@@ -30194,7 +30230,8 @@ year: 2021
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
         timeCategory: "f afternoon",
-     year: 2026
+        dateAdded: "2026-25-10",
+year: 2026
 },
 
 
@@ -30638,6 +30675,7 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me.mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
+ dateAdded: "2026-25-11",
 year:2026
 
 },
@@ -30937,14 +30975,6 @@ isNew: true
   
 
 
-
-{
-     name: " Don t You Want Me",
-    artist: "Human League  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies09.netlify.app/Human League - Don t You Want Me.mp3",
-    timeCategory: "f afternoon"
-},
 
 
 
@@ -31765,7 +31795,8 @@ timeCategory: "f evening"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
         timeCategory: "f evening",
- year: 2026
+    dateAdded: "2026-25-10",
+year: 2026
 },
 
 
@@ -33708,7 +33739,16 @@ volumeBoost: 0.90
 
 
 
+{
+  name: "Patient Zero (new)",
+  artist: "Taylor Swift",
+  image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+  path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
 
+  dateAdded: "2026-10-08",
+
+  timeCategory: "f evening-late"
+},
 
 
  
@@ -33861,6 +33901,49 @@ volumeBoost: 2.3
     
 },
 
+
+{
+    name: "  Fineshyt",
+    artist: "Amaarrae",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Amaarrae- Fineshyt.mp3",
+  timeCategory: "f evening-late"
+}, 
+
+
+
+{
+    name: "Darlin' Think About You",
+    artist: "Delegation ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Delegation - Darlin' Think About You.mp3",
+  timeCategory: "f evening-late"
+}, 
+
+
+
+
+
+{
+    name: "  Not Giving up on us (new)",
+    artist: "Martin Garrix",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Martin Garrix - Not Giving up on us (new).mp3",
+  timeCategory: "f evening-late",
+  dateAdded: "2026-10-08"
+
+}, 
+
+
+
+
+{
+    name: " Borderline",
+    artist: "Tove Lo ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Tove Lo - Borderline.mp3",
+  timeCategory: "f evening-late"
+}, 
 
 
 
