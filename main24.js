@@ -14536,8 +14536,8 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/audio/Elderbrook - Lost In The View (new).mp3",
     timeCategory: "afternoon",
-playcount: 0
-   
+     isNew: true,
+    newJingle: "track2"
 
 
 },
@@ -19240,8 +19240,9 @@ year: 2023
     path: "https://dancemusic09.netlify.app/Snoop Dogg - We Connect (new).mp3",
     timeCategory: "evening",
   volumeBoost: 0.05,
-  year: 2026
-
+  year: 2026,
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -34107,8 +34108,9 @@ volumeBoost: 2.3
     path: "https://dancemusic09.netlify.app/Snoop Dogg - We Connect (new).mp3",
     timeCategory: "f evening-late",
   volumeBoost: 0.25,
-    year: 2026
-
+    year: 2026,
+isNew: true,
+    newJingle: "track2"
 },
 
 
