@@ -750,7 +750,12 @@ year: 2001
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Armin Van Buuren - This Is What It Feels Like (2013).mp3",
        timeCategory: "millintens",
-  year: 2013
+  year: 2013,
+  isNew: true,
+
+    newJingle: "track3"
+
+
 },
 
 
@@ -1774,8 +1779,8 @@ year: 1980,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Snoop Dogg - Angels Cry (new).mp3",
    timeCategory: "ballads",
- year: 2026,
-isNew: true
+ year: 2026
+
 },
 
 
@@ -13090,7 +13095,7 @@ timeCategory: "afternoon"
     artist: "Shaggy ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://dancemusic08.netlify.app/Shaggy - Looking Lovely (new).mp3",
-  isNew: true,
+
 year: 2026,
  timeCategory: "afternoon"
 
@@ -13170,8 +13175,11 @@ year: 1982,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
         timeCategory: "afternoon",
-   dateAdded: "2026-25-10",
-year: 2026
+    dateAdded: "2026-25-10",
+  isNew: true,
+
+    newJingle: "track1"
+
 },
 
 
@@ -13182,9 +13190,13 @@ year: 2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
         timeCategory: "afternoon",
-      dateAdded: "2026-25-10",
-  year: 2026
+          dateAdded: "2026-25-10",
+  isNew: true,
+year: 2026,
+    newJingle: "track1"
+
 },
+ 
 
 {
     name: " Poker Face",
@@ -13246,7 +13258,8 @@ year:2023
     path: "https://danceoldies10.netlify.app/Ariana Grande - Midnight Drif (new).mp3",
   timeCategory: "afternoon",
   isNew: true,
-year: 2026
+year: 2026,
+    newJingle: "track2"
 },
 
 
@@ -13364,21 +13377,26 @@ year: 2025
     path: "https://jazzmusic05.netlify.app/Rose Gray - Blink Twice (new).mp3",
       timeCategory: "afternoon",
      dateAdded: "2026-25-10",
-year: 2026
-  
+year: 2026,
+    isNew: true,
+
+    newJingle: "track1"
 },
 
 { 
 
     name: "  If I let You (new)",
-    artist: "The Womack Sisters  ",
+    artist: "The Womack Sisters ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/The Womack Sisters - If I let You (new).mp3",
       timeCategory: "afternoon",
  dateAdded: "2026-25-10",
-year: 2026
+year: 2026,
+ isNew: true,
+  newJingle: "track1"
   
 },
+
 
 
 
@@ -14211,15 +14229,21 @@ year: 1981
     path: "muziek/reklame/reklame.mp3",
           timeCategory: "afternoon"
 },
+
 {
-     name: " Is It Over Now  (new)",
+     name: " Is It Over Now ",
     artist: " Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now (new).mp3",
-    year: 2026,
-       timeCategory: "afternoon"
+       year: 2026,
+    timeCategory: "afternoon",
+  isNew: true,
+
+    newJingle: "track1"
+
 
 },
+
 
 
 
@@ -16112,7 +16136,7 @@ quickFade: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Madonna - I Feel So Free (new).mp3",
     timeCategory: "afternoon",
- 
+     newJingle: "track2",
 year: 2026,
 isNew: true
 },
@@ -16125,7 +16149,10 @@ isNew: true
     path: "https://dancemusic09.netlify.app/Zerb & Rita Ora - If Its Not Love.mp3",
     timeCategory: "afternoon",
  year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
+
+
 },
 
 
@@ -16147,7 +16174,8 @@ volumeBoost: 1.5
     path: "https://dancemusic09.netlify.app/Lady Gaga - RunWay (new).mp3",
     timeCategory: "afternoon",
  year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
 },
 
 {
@@ -16157,7 +16185,8 @@ isNew: true
     path: "https://dancemusic09.netlify.app/Cannons - Carousel (new).mp3",
    timeCategory: "afternoon",
  year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -17419,6 +17448,7 @@ volumeBoost: 070
     path: "https://danceoldies10.netlify.app/Kiesza - When I'm Dancing (new).mp3",
       timeCategory: "afternoon",
  year: 2026,
+    newJingle: "track2",
 isNew: true
 },
 
@@ -17688,8 +17718,8 @@ year:2024
     path: "https://dancemusic09.netlify.app/Bob Sinclar & Kiesza - I Can t Wait.mp3",
        timeCategory: "afternoon",
  year: 2026,
-isNew: true
-  
+isNew: true,
+      newJingle: "track1"
 },
 
 
@@ -18943,7 +18973,8 @@ year: 2021
     path: "https://dancemusic09.netlify.app/Swae Lee - Mural (new).mp3",
    timeCategory: "evening",
  year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -19209,8 +19240,8 @@ year: 2023
     path: "https://dancemusic09.netlify.app/Snoop Dogg - We Connect (new).mp3",
     timeCategory: "evening",
   volumeBoost: 0.05,
-  year: 2026,
-isNew: true
+  year: 2026
+
 },
 
 
@@ -20665,7 +20696,8 @@ year: 2025,
     path: "https://dancemusic09.netlify.app/Cannons - Light As A Feather (new).mp3",
            timeCategory: " evening",
  year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -20688,7 +20720,8 @@ year:2007
     path: "https://dancemusic09.netlify.app/Cannons - Carousel (new).mp3",
            timeCategory: " evening",
  year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -23092,7 +23125,7 @@ volumeBoost:  3.0
     artist: "The Chainsmokers ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/The Chainsmokers - Echo (new).mp3",
- 
+     newJingle: "track1",
   timeCategory: "evening",
  year: 2026,
 isNew: true
@@ -23416,8 +23449,9 @@ volumeBoost: 1.0,
     artist: "Lady Gaga ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Lady Gaga - RunWay (new).mp3",
-   timeCategory: "evening"
-
+   timeCategory: "evening",
+isNew: true,
+    newJingle: "track2"
 },
 
  
@@ -29932,7 +29966,11 @@ playcount: 0
     path: "https://jazzmusic05.netlify.app/Rose Gray - Blink Twice (new).mp3",
     timeCategory: "f afternoon",
    year: 2026,
-     dateAdded: "2026-25-10"
+     dateAdded: "2026-25-10",
+    isNew: true,
+
+    newJingle: "track1"
+
 },
 
 
@@ -30231,6 +30269,9 @@ year: 2021
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
         timeCategory: "f afternoon",
         dateAdded: "2026-25-10",
+  isNew: true,
+
+    newJingle: "track1",
 year: 2026
 },
 
@@ -30242,7 +30283,11 @@ year: 2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
         timeCategory: "f afternoon",
-     year: 2026
+          dateAdded: "2026-25-10",
+  isNew: true,
+year: 2026,
+    newJingle: "track1"
+
 },
  
 
@@ -30374,7 +30419,11 @@ timeCategory: "f afternoon"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Armin Van Buuren - This Is What It Feels Like (2013).mp3",
        timeCategory: "f afternoon",
-  year: 2013
+  year: 2013,
+  isNew: true,
+    newJingle: "track3"
+
+
 },
 
 
@@ -30881,7 +30930,8 @@ year: 2026
     path: "https://dancemusic09.netlify.app/Cannons - Carousel (new).mp3",
     timeCategory: "f afternoon",
   year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
 },
 
 {
@@ -30911,7 +30961,9 @@ isNew: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Lady Gaga - RunWay (new).mp3",
     timeCategory: "f afternoon",
- year: 2026
+ isNew: true,
+    newJingle: "track1",
+year: 2026
 
 },
 
@@ -31071,12 +31123,17 @@ year: 1999
 
 
 {
-     name: " Is It Over Now (new)",
+     name: " Is It Over Now ",
     artist: " Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now (new).mp3",
        year: 2026,
-    timeCategory: "f afternoon"
+    timeCategory: "f afternoon",
+  isNew: true,
+
+    newJingle: "track1"
+
+
 },
 
 
@@ -31288,7 +31345,7 @@ year: 2024,
     artist: "The Chainsmokers ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/The Chainsmokers - Echo (new).mp3",
- 
+     newJingle: "track1",
 timeCategory: "f afternoon",
   year: 2026,
 isNew: true
@@ -31373,8 +31430,9 @@ isNew: true
     path: "https://jazzmusic05.netlify.app/The Womack Sisters - If I let You (new).mp3",
       timeCategory: "f evening",
  dateAdded: "2026-25-10",
-year: 2026
-
+year: 2026,
+ isNew: true,
+  newJingle: "track1"
   
 },
 
@@ -31796,7 +31854,10 @@ timeCategory: "f evening"
     path: "https://danceoldies10.netlify.app/Tanner Adell - Aphrodite (new).mp3",
         timeCategory: "f evening",
     dateAdded: "2026-25-10",
-year: 2026
+  isNew: true,
+
+    newJingle: "track1"
+
 },
 
 
@@ -31807,7 +31868,10 @@ year: 2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
         timeCategory: "f evening",
-     year: 2026
+     year: 2026,
+  isNew: true,
+
+    newJingle: "track1"
 },
 
 
@@ -31845,7 +31909,7 @@ year: 2026
     artist: "Kiesza ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Kiesza - When I'm Dancing (new).mp3",
- 
+     newJingle: "track2",
 timeCategory: "f evening",
  year: 2026, 
 isNew: true
@@ -32059,8 +32123,9 @@ year: 2002
     artist: "Lady Gaga ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Lady Gaga - RunWay (new).mp3",
-   timeCategory: "f evening"
-
+   timeCategory: "f evening",
+isNew: true,
+    newJingle: "track2"
 },
 
  
@@ -32133,7 +32198,8 @@ timeCategory: "f evening"
     timeCategory: "f evening",
   volumeBoost: 0.25,
    year: 2026, 
-isNew: true
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -32942,7 +33008,8 @@ timeCategory: "f evening"
     path: "https://dancemusic09.netlify.app/Cannons - Light As A Feather (new).mp3",
            timeCategory: "f evening",
   year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -33178,6 +33245,35 @@ year: 2025
 
 
 
+
+{
+    name: "Echo",
+    artist: "The Chainsmokers",
+    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+    path: "https://danceoldies10.netlify.app/The Chainsmokers - Echo (new).mp3",
+    timeCategory: "f evening-late",
+    year: 2026,
+    isNew: true,
+    newJingle: "track2"
+},
+
+
+
+
+
+
+{
+     name: "Welcome!",
+    artist: "Listen Live Sunny Danceradio☀️",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "muziek/jingles/Sunny radio jingle3.mp3",
+ timeCategory: "f evening-late"
+},
+
+
+
+
+
 {
     name: "  Expectations (new) ",
     artist: "Olivia Rodrigo ",
@@ -33309,7 +33405,7 @@ year: 2023,
     artist: "Shaggy ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://dancemusic08.netlify.app/Shaggy - Looking Lovely (new).mp3",
- 
+     newJingle: "track2",
  timeCategory: "f evening-late",
  year: 2026,
  isNew: true
@@ -33415,7 +33511,8 @@ timeCategory: "f evening-late"
     path: "https://dancemusic09.netlify.app/Madonna - I Feel So Free (new).mp3",
     timeCategory: "f evening-late",
   year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -33426,7 +33523,8 @@ isNew: true
     path: "https://dancemusic09.netlify.app/Zerb & Rita Ora - If Its Not Love.mp3",
     timeCategory: "f evening-late",
   year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -33440,8 +33538,8 @@ isNew: true
     path: "https://dancemusic09.netlify.app/Lady Gaga - RunWay (new).mp3",
     timeCategory: "f evening-late",
   year: 2026,
-isNew: true
-
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -33710,7 +33808,8 @@ year:2020
     path: "https://danceoldies10.netlify.app/Ariana Grande - Midnight Drif (new).mp3",
   timeCategory: "f evening-late",
   year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -33827,13 +33926,19 @@ volumeBoost: 0.90
 
 
 
+
 {
-     name: " Is It Over Now (new) ",
+     name: " Is It Over Now ",
     artist: " Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now (new).mp3",
-       year: 2026,   
- timeCategory: "f evening-late"
+       year: 2026,
+      timeCategory: "f evening-late",
+  isNew: true,
+
+    newJingle: "track1"
+
+
 },
 
 
@@ -34002,8 +34107,8 @@ volumeBoost: 2.3
     path: "https://dancemusic09.netlify.app/Snoop Dogg - We Connect (new).mp3",
     timeCategory: "f evening-late",
   volumeBoost: 0.25,
-    year: 2026,
-isNew: true
+    year: 2026
+
 },
 
 
@@ -34029,7 +34134,8 @@ isNew: true
  
  timeCategory: "f evening-late",
   year: 2026,
-isNew: true
+isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -34841,15 +34947,6 @@ quickFade: true
 
 
 
-
-
-
-
-
-
-
-
-
 ];
 
 
@@ -35271,7 +35368,12 @@ function cleanURL(url) {
 
 
 
-
+const newTrackJingles = {
+    track1: "muziek/jingles/New jingle.mp3",
+    track2: "muziek/jingles/New trac.mp3",
+    track3: "muziek/jingles/back in Time jingle.mp3",
+    track4: "muziek/jingles/time classic.mp3"
+};
 
 
 
@@ -35992,29 +36094,75 @@ function attachTrackEvents(curr_track, index) {
 
 
 
+let activeNewTrackJingle = null;
+let newTrackJingleRequest = 0;
+ 
+function playNewTrackJingle() {
+ 
+    const request = ++newTrackJingleRequest;
+    const track = scheduledMp3Files[track_index];
+ 
+    // Stop eventueel nog spelende jingle
+    if (activeNewTrackJingle) {
+        activeNewTrackJingle.pause();
+        activeNewTrackJingle = null;
+    }
+ 
+    // Geen nieuw nummer? Gewoon afspelen
+    if (!track?.isNew) {
+        playTrack();
+        return;
+    }
+ 
+    console.log("🎙️ NEW MUSIC JINGLE:", track.name);
+ 
+    const jingle = new Audio(newTrackJingles[track.newJingle]);
+    activeNewTrackJingle = jingle;
+ 
+    jingle.muted = radioMuted;
+ 
+    let finished = false;
+ 
+    function startMusic() {
+        if (finished || request !== newTrackJingleRequest) return;
+ 
+        finished = true;
+        activeNewTrackJingle = null;
+ 
+        playTrack();
+    }
+ 
+    jingle.addEventListener("ended", startMusic, { once: true });
+ 
+    jingle.addEventListener("error", startMusic, { once: true });
+ 
+    jingle.play().catch(startMusic);
+}
 
 
 
 
 function nextTrack() {
+ 
     console.log(
         "🎵 NEXT TRACK",
         track_index,
         Date.now()
     );
-
-    track_index = (track_index + 1) % scheduledMp3Files.length;
-
+ 
+    track_index =
+        (track_index + 1) % scheduledMp3Files.length;
+ 
     loadTrack(track_index);
-
+ 
     // 🔇 Preserve mute between tracks
     curr_track.muted = radioMuted;
-
-    playTrack();
-
+ 
+    // 🎙️ Check for NEW MUSIC jingle
+    playNewTrackJingle();
+ 
     updateSpectrumVolume();
 }
-
 
 
 
