@@ -20576,8 +20576,12 @@ year: 2023,
     artist: "Cher",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Cher - The Music s No Good (new).mp3",
-year: 2023,
-    timeCategory: "evening"
+year: 2026,
+    timeCategory: "evening",
+  isNew: true,
+
+    newJingle: "track1"
+
 }, 
 
 
@@ -24757,6 +24761,18 @@ volumeBoost: 0.25
 },
 
 
+{
+    name: "  The Music s No Good (new)",
+    artist: "Cher",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Cher - The Music s No Good (new).mp3",
+year: 2026,
+    timeCategory: "f evening-late",
+  isNew: true,
+
+    newJingle: "track1"
+}, 
+
  
 {
     name: "Just For You",
@@ -24797,7 +24813,9 @@ year: 2004
     path: "https://danceoldies06.netlify.app/S Express - Theme From S Express.mp3",
      timeCategory: "evening-late",
     volumeBoost: 0.45,
-    playcount: 0
+  isNew: true,
+
+    newJingle: "track3"
 },
 
 
@@ -24842,7 +24860,11 @@ year: 2004
     artist: "Candi Station ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/Candi Station - Young Hearts Run Free.mp3",
-      timeCategory: "evening-late"
+      timeCategory: "evening-late",
+  isNew: true,
+
+    newJingle: "track4"
+
 },
 
 {
@@ -31708,8 +31730,11 @@ year: 2023,
     artist: "Cher",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Cher - The Music s No Good (new).mp3",
-year: 2023,
-    timeCategory: "f evening"
+year: 2026,
+    timeCategory: "f evening",
+  isNew: true,
+
+    newJingle: "track1"
 }, 
 
 
