@@ -3248,7 +3248,8 @@ year: 1977
    isLoud: true,          
      loudnessValue: 0.82,    
      quickFade: true,
-        playcount: 0
+        isNew: true,
+    newJingle: "track3"
 },
 
 {
@@ -6960,7 +6961,9 @@ volumeBoost: 0.30,
     artist: "Yazoo ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Yazoo - Situation (1982).mp3",
- timeCategory: " eighties"
+ timeCategory: " eighties",
+  isNew: true,
+    newJingle: "track4"
 },
 
 {
@@ -7433,6 +7436,16 @@ year: 1981
 
 
 
+
+
+{
+    name: "  La Raza ",
+    artist: "Kid Frost",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Kid Frost - La Raza 1.mp3",
+   timeCategory: "nineties",
+year: 1990
+},
 
 
 
@@ -14552,7 +14565,9 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/audio/Lisa - Tarantino (new).mp3",
     timeCategory: "afternoon",
-playcount: 0
+  isNew: true,
+
+    newJingle: "track1"
    
 
 
@@ -15369,7 +15384,7 @@ year: 2007
 
 
 {
-    name: " I Dont Wanna Hurt You (new)",
+    name: " I Dont Wanna Hurt You ",
     artist: "Clean Bandit ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You (new).mp3",
@@ -15415,8 +15430,10 @@ volumeBoost: 0.10
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Everything But The Girl - Missing.mp3",
     timeCategory: "afternoon",
-    volumeBoost: 1.45,
-  year:1994
+    volumeBoost: 2.45,
+  year:1994,
+    newJingle: "track4",
+  isNew: true
 
 },
 
@@ -15626,7 +15643,11 @@ year:2006
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Bebe Rexha - Nobody is There (new).mp3",
 year: 2026,
-    timeCategory: " afternoon"
+    timeCategory: " afternoon",
+  isNew: true,
+
+    newJingle: "track2"
+
 }, 
 
 
@@ -15654,7 +15675,11 @@ year: 2026,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/Marlena Shaw - Woman Of The Ghetto.mp3",
        timeCategory: "afternoon",
-year: 1969
+year: 1969,
+  isNew: true,
+
+    newJingle: "track3"
+
 },
 
 
@@ -15757,8 +15782,10 @@ year: 1969
     path: "https://dancemusic09.netlify.app/Stardust - Music Sounds Better With You.mp3",
     timeCategory: "afternoon",
   volumeBoost: 2.0,
-quickFade: true
+quickFade: true,
+  isNew: true,
 
+    newJingle: "track4",
 },
 
 
@@ -16368,8 +16395,11 @@ volumeBoost: 2.0,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Leon Bridges - Talk It Over (new).mp3",
       timeCategory: "afternoon",
-year:2026
-  
+year:2026,
+
+  isNew: true,
+
+    newJingle: "track2"  
 },
 
 
@@ -24603,7 +24633,9 @@ volumeBoost: 1.0
     artist: "Yazoo ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Yazoo - Situation (1982).mp3",
- timeCategory: " evening-late"
+ timeCategory: " evening-late",
+  isNew: true,
+    newJingle: "track4"
 },
 
 
@@ -26138,7 +26170,8 @@ quickFade: true
     artist: "Kid Frost",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/oldies07/Kid Frost - La Raza 1.mp3",
-       timeCategory: "evening-late"
+       timeCategory: "evening-late",
+year: 1990
 },
 
 
@@ -29933,11 +29966,15 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/audio/Lisa - Tarantino (new).mp3",
     timeCategory: "f afternoon",
-playcount: 0
+  isNew: true,
+
+    newJingle: "track1"
    
 
 
 },
+
+
 
 
 
@@ -29953,10 +29990,15 @@ playcount: 0
     artist: "Leon Bridges ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Leon Bridges - Talk It Over (new).mp3",
-      timeCategory: "f afternoon"
+      timeCategory: "f afternoon",
+year:2026,
 
-  
+  isNew: true,
+
+    newJingle: "track2"  
 },
+  
+
 
 
 { 
@@ -30134,7 +30176,10 @@ year: 2025
     path: "https://sunnydance25.netlify.app/Bebe Rexha - Nobody is There (new).mp3",
 year: 2026,
     timeCategory: " f afternoon",
- dateAdded: "2026-10-08"
+  isNew: true,
+
+    newJingle: "track2"
+
 }, 
 
 
@@ -31817,6 +31862,14 @@ year: 2026
 
 
 
+{
+    name: "  La Raza ",
+    artist: "Kid Frost",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Kid Frost - La Raza 1.mp3",
+  timeCategory: "f evening",
+year: 1990
+},
 
 
 {
@@ -32272,7 +32325,7 @@ timeCategory: "f evening"
 
 
 {
-    name: " I Dont Wanna Hurt You (new)",
+    name: " I Dont Wanna Hurt You ",
     artist: "Clean Bandit ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You (new).mp3",
@@ -34120,8 +34173,10 @@ isNew: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Everything But The Girl - Missing.mp3",
     timeCategory: "f evening-late",
-  volumeBoost: 1.45,
-  year:1994
+  volumeBoost: 2.45,
+  year:1994,
+    newJingle: "track4",
+  isNew: true
 
 },
 
@@ -34906,8 +34961,10 @@ isLoud: true,
     path: "https://dancemusic09.netlify.app/Stardust - Music Sounds Better With You.mp3",
     timeCategory: "f evening-late",
   volumeBoost: 2.0,
-quickFade: true
+quickFade: true,
+  isNew: true,
 
+    newJingle: "track4",
 },
 
 
