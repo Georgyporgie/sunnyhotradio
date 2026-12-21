@@ -18295,6 +18295,15 @@ year: 2023,
 
 
 
+
+
+
+
+
+
+
+
+
 {
     name: "    End Of An Era  ",
     artist: "Dua Lipa",
@@ -18339,7 +18348,9 @@ year: 2024
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/MK, Burns - Better.mp3",
     timeCategory: "evening",
-    year: 2022
+     isNew: true,
+    newJingle: "track5",
+ year: 2022
 },
 
 
@@ -18446,6 +18457,9 @@ year: 2021
     path: "https://sunnydanceoldies02.netlify.app/The Knocks - Classic.mp3",
     timeCategory: "evening",
 volumeBoost: 0.50,
+  isNew: true,
+
+    newJingle: "track5",
 year:2016
 },
 
@@ -18501,7 +18515,10 @@ year: 2021
    timeCategory: "evening",
    playcount: 0,
    year:1996,
-   volumeBoost: 0.40
+   volumeBoost: 0.40,
+  isNew: true,
+
+    newJingle: "track5"
 },
 
 
@@ -18661,7 +18678,10 @@ year: 2020
     artist: "Tyla  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic07.netlify.app/Tyla - Truth Or Dare.mp3",
-   timeCategory: "evening"
+    isNew: true,
+
+    newJingle: "track5",
+ timeCategory: "evening"
 },
 
 
@@ -18987,7 +19007,10 @@ year: 2021
     artist: "Rose Gray  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Rose Gray - Promise Me.mp3",
-   timeCategory: "evening"
+    isNew: true,
+
+    newJingle: "track5",
+ timeCategory: "evening"
 },
 
 
@@ -19048,6 +19071,9 @@ timeCategory: "evening"
     timeCategory: "evening",
 isLoud: true,          
   loudnessValue: 0.80,
+  isNew: true,
+
+    newJingle: "track5",
 year: 2025
 },
 
@@ -19068,7 +19094,10 @@ year: 2025
     artist: "Bebe Rexha   ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Bebe Rexha - Looking now.mp3",
-  timeCategory: "evening"
+   isNew: true,
+
+    newJingle: "track5",
+ timeCategory: "evening"
 },
 
 
@@ -19206,6 +19235,9 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Everything But The Girl - Caution To The Wind.mp3",
   timeCategory: "evening",
+  isNew: true,
+
+    newJingle: "track5",
 year: 2023
 },
  
@@ -19395,7 +19427,10 @@ timeCategory: "evening"
     path: "https://danceoldies08.netlify.app/Rose Royce - Best Love (single).mp3",
          timeCategory: "evening",
   year:1982,
- volumeBoost:2.00
+   isNew: true,
+
+    newJingle: "track5",
+volumeBoost:2.00
 },
 
 
@@ -19431,7 +19466,10 @@ timeCategory: "evening"
     artist: "SG Lewis",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
-  timeCategory: "evening"
+   isNew: true,
+
+    newJingle: "track5",
+ timeCategory: "evening"
 }, 
 
 
@@ -19875,6 +19913,9 @@ year: 2023
     path: "https://sunnydanceoldies02.netlify.app/Freemasons - Love on my mind.mp3",
      timeCategory: "evening",
    year:2005,
+  isNew: true,
+
+    newJingle: "track5",
 volumeBoost: 0.10
 },
 
@@ -19993,7 +20034,10 @@ volumeBoost: 0.60
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Second City - I wanna feel.mp3",
       timeCategory: "evening",
-  volumeBoost: 0.10
+    isNew: true,
+
+    newJingle: "track5",
+volumeBoost: 0.10
 },
 
 
@@ -20273,6 +20317,9 @@ year: 2020
     path: "https://danceoldies06.netlify.app/Gino Soccio - Dancer (1979).mp3",
      timeCategory: "evening",
      year:1979,
+  isNew: true,
+
+    newJingle: "track5",
 volumeBoost: 0.70
 },
 
@@ -20386,7 +20433,10 @@ loudnessValue: 0.80
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/Cannons - Desire.mp3",
        timeCategory: "evening",
- year:2023,
+   isNew: true,
+
+    newJingle: "track5",
+year:2023,
  isLoud: true,          
   loudnessValue: 0.80, 
 quickFade: true
@@ -20456,8 +20506,11 @@ year: 2025
     path: "https://sunnydanceoldies08.netlify.app/Quazar - SevenStars (Dragonfighters).mp3",
       timeCategory: "evening",
    quickFade: true,
- eq: { bass: 1, mid: 2, treble: +1 } ,
-volumeBoost: 0.30
+   isNew: true,
+
+    newJingle: "track5",
+eq: { bass: 1, mid: 2, treble: +1 } ,
+volumeBoost: 3.30
 },
 
 
@@ -20767,7 +20820,10 @@ isNew: true,
     path: "https://sunnydanceoldies09.netlify.app/Players Association - Turn The Music Up!.mp3",
     timeCategory: "evening",
     quickFade: true,
-    volumeBoost: 4.55
+      isNew: true,
+
+    newJingle: "track5",
+volumeBoost: 4.55
     },
 
 
@@ -20918,6 +20974,9 @@ timeCategory: "evening"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies02.netlify.app/A Pain That I'm Used To (Jacques Lu Cont Remix).mp3",
    timeCategory: "evening",
+  isNew: true,
+
+    newJingle: "track5",
 quickFade: true,
   volumeBoost:2.0,
 year: 2005
@@ -21095,7 +21154,10 @@ volumeBoost: 2.0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies02.netlify.app/Gat Decor - Passion.mp3",
     timeCategory: "evening",
-     volumeBoost: 1.35,
+       isNew: true,
+
+    newJingle: "track5",
+volumeBoost: 2.35,
    year:1992
  
 },
@@ -21488,6 +21550,9 @@ volumeBoost: 2.5
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies06.netlify.app/Leila K - Open Sesame.mp3",
       timeCategory: "evening",
+  isNew: true,
+
+    newJingle: "track5",
 year: 1992
 },
 
@@ -21697,6 +21762,9 @@ timeCategory: "evening"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Gorillaz - Baby Queen.mp3",
     year: 2023,
+  isNew: true,
+
+    newJingle: "track5",
  timeCategory: "evening",
      isLoud: true,
 loudnessValue: 0.80
@@ -22297,7 +22365,10 @@ year: 2022
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies06.netlify.app/Alice D In Wonderland - Time Problem.mp3",
   timeCategory: "evening",
-     quickFade: true,
+       isNew: true,
+
+    newJingle: "track5",
+quickFade: true,
     volumeBoost: 0.55
 },
 
@@ -22348,7 +22419,10 @@ year: 2024
     artist: "Jam & Spoon  ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic02.netlify.app/Jam & Spoon - The Age of Love.mp3",
-   timeCategory: "evening",
+     isNew: true,
+
+    newJingle: "track5",
+timeCategory: "evening",
  volumeBoost: 0.45,
 
 },
@@ -22361,7 +22435,10 @@ year: 2024
     artist: "Peoples Choice",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies03.netlify.app/Peoples choice Do it anyway you wanna boosted.mp3",
-   timeCategory: "evening"
+     isNew: true,
+
+    newJingle: "track5",
+timeCategory: "evening"
 },
 
 
@@ -22654,8 +22731,11 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Crown Heights Affair - Dancin' (maxi).mp3",
      year: 1976,
-   timeCategory: "evening",
-volumeBoost: 2.0
+     isNew: true,
+
+    newJingle: "track5",
+timeCategory: "evening",
+volumeBoost: 4.0
   
 },
 
@@ -23473,7 +23553,10 @@ volumeBoost: 1.0,
     artist: "Jungle",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Jungle - Move Like You Do.mp3",
-   timeCategory: "evening"
+    isNew: true,
+
+    newJingle: "track5", 
+timeCategory: "evening"
 
 },
 
@@ -23508,7 +23591,9 @@ isNew: true,
     artist: "Jhene Aiko ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Jhene Aiko - So Good (new).mp3",
-   timeCategory: "evening"
+  isNew: true,
+    newJingle: "track2",
+ timeCategory: "evening"
 
 },
 
@@ -23556,7 +23641,9 @@ isNew: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Man Go Funk - Ghetto Feeling.mp3",
    year:2018,
- timeCategory: "evening"
+ isNew: true,
+    newJingle: "track5",
+timeCategory: "evening"
 },
  
 
@@ -23625,6 +23712,8 @@ isNew: true,
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Shannon - Let The Music Play.mp3",
         timeCategory: "evening",
+isNew: true,
+    newJingle: "track5",
 year:1983,
 volumeBoost: 0.15
 },
@@ -23787,7 +23876,9 @@ timeCategory: "evening"
   loudnessValue: 0.82,    
      year:1982,
 quickFade: true,
-timeCategory: "evening"
+timeCategory: "evening",
+isNew: true,
+    newJingle: "track5"
 },
 
 
@@ -35456,7 +35547,8 @@ const newTrackJingles = {
     track1: "muziek/jingles/New jingle.mp3",
     track2: "muziek/jingles/New trac.mp3",
     track3: "muziek/jingles/back in Time jingle.mp3",
-    track4: "muziek/jingles/time classic.mp3"
+    track4: "muziek/jingles/time classic.mp3",
+    track5: "muziek/jingles/still love this song.mp3"
 };
 
 
