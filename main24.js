@@ -16895,6 +16895,19 @@ year: 1982
 
 
 
+
+ {
+     name: "  Patient Zero (new) ",
+    artist: "Taylor Swift ",
+    image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
+    path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
+     isNew: true,
+    newJingle: "track2",
+   timeCategory: "afternoon"
+
+},
+
+
  {
      name: "Giant In My Heart ",
     artist: "Kiesza  ",
@@ -17881,6 +17894,8 @@ timeCategory: "afternoon"
     path: "https://sunny-dancemusic03.netlify.app/Babel - Loose My Mind (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "afternoon",
+    isNew: true,
+    newJingle: "track2",
 year:2026
 
 },
@@ -17895,7 +17910,10 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Becky Hill - Say Something (new).mp3",
      volumeBoost:0.70,  
    timeCategory: "afternoon",
-   year:2026
+   
+    isNew: true,
+    newJingle: "track2",
+year:2026
 
 },
 
@@ -17910,8 +17928,9 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Haute & Freddy - Touch Touch (new).mp3",
     volumeBoost:1.50,  
    timeCategory: "afternoon",
-   year:2026
-
+   year:2026,
+    isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -19502,7 +19521,7 @@ timeCategory: "evening"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
    isNew: true,
-
+quickFade: true,
     newJingle: "track5",
  timeCategory: "evening"
 }, 
@@ -30866,7 +30885,6 @@ volumeBoost: 1.50
          timeCategory: "f afternoon"
 }, 
 
-
 {
     name: " Loose My Mind (new)",
     artist: "Babel ",
@@ -30874,10 +30892,11 @@ volumeBoost: 1.50
     path: "https://sunny-dancemusic03.netlify.app/Babel - Loose My Mind (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
- year: 2026
+    isNew: true,
+    newJingle: "track2",
+year:2026
 
 },
-
 
 
  
@@ -30886,11 +30905,15 @@ timeCategory: "f afternoon",
     artist: "Becky Hill ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Becky Hill - Say Something (new).mp3",
-       volumeBoost:0.70,  
-timeCategory: "f afternoon",
+     volumeBoost:0.70,  
+   timeCategory: "f afternoon",
+   
+    isNew: true,
+    newJingle: "track2",
 year:2026
 
 },
+
 
 
 
@@ -30904,10 +30927,11 @@ year:2026
     artist: "Haute & Freddy ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Haute & Freddy - Touch Touch (new).mp3",
-        volumeBoost:1.00,  
+    volumeBoost:1.50,  
    timeCategory: "f afternoon",
-   year:2026
-
+   year:2026,
+    isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -33697,7 +33721,8 @@ year: 2006
     artist: "Taylor Swift ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
- 
+     isNew: true,
+    newJingle: "track2",
 timeCategory: "f evening-late"
 
 },
@@ -34849,7 +34874,9 @@ year: 2020
     artist: "SG Lewis",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
-  timeCategory: "f evening-late"
+  timeCategory: "f evening-late",
+quickFade: true
+
 }, 
 
 
