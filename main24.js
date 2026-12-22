@@ -1293,7 +1293,7 @@ year: 2000
   year: 2008
 },
 
-
+/*
 {
     name: " Summer",
     artist: "Calvin Harris  ",
@@ -1302,7 +1302,7 @@ year: 2000
           timeCategory: "millintens",
 year: 2014
 },
-
+*/
 
 {
     name: " Ghetto Feeling  ",
@@ -1319,7 +1319,7 @@ year: 2014
     artist: "Sunny Ship☀️",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/reklame/reklame1.mp3",
-          timeCategory: "afternoon"
+      timeCategory: "millintens"
 },
 
 
@@ -4122,7 +4122,7 @@ volumeBoost: 0.70,
 year:1979
 },
 
-
+/*
 {
     name: "Summer Madness (12inch)",
     artist: "Kool And The Gang",
@@ -4132,7 +4132,7 @@ year:1979
 volumeBoost: 1.50
 },
 
-
+*/
 
 
 
@@ -8989,7 +8989,8 @@ timeCategory: "morning"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Kylie Minogue - Miss a thing.mp3",
     timeCategory: "morning",
-   year: 2020
+  
+ year: 2020
 },
 
 
@@ -9210,7 +9211,9 @@ timeCategory: "morning",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/The Flirts - Passion.mp3",
 timeCategory: "morning",
-  volumeBoost: 0.90
+     isNew: true,
+    newJingle: "track3",
+ volumeBoost: 0.90
 },
 
 
@@ -9228,6 +9231,8 @@ timeCategory: "morning",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/Robin S - Love For Love.mp3",
      timeCategory: "morning",
+    isNew: true,
+    newJingle: "track4",
 quickFade: true,
     volumeBoost: 0.25,
     playcount: 0
@@ -9426,15 +9431,6 @@ timeCategory: "morning",
 
 
 
-{
-    name: "  You Lost Me Forever ",
-    artist: "Morgan Luna  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Morgan Luna - You Lost Me Forever (new).mp3",
- timeCategory: "morning",
-  year: 2026
-
-},
 
 
 
@@ -9487,6 +9483,8 @@ year:2021
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Rod Stewarrt - Da Ya Think I'm Sexy.mp3",
 year: 1978,
+    isNew: true,
+    newJingle: "track3",
 timeCategory: "morning",
  volumeBoost: 0.50
 },
@@ -9529,7 +9527,7 @@ timeCategory: "morning",
 
 },
 
-
+/*
 
 {
     name: "Dolce Vita (12inch)",
@@ -9540,7 +9538,7 @@ timeCategory: "morning",
 timeCategory: "morning",
   volumeBoost: 0.10
 },
-
+*/
 
 
 
@@ -9772,7 +9770,9 @@ year:2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Lola Young - One Thing.mp3",
 year: 2023,
-  timeCategory: "morning"
+   isNew: true,
+    newJingle: "track5",
+ timeCategory: "morning"
 }, 
 
 
@@ -9787,7 +9787,9 @@ year: 2023,
     path: "https://sunnyhotradio.com/muziek/oldies07/2 Live Crew - Me So H.mp3",
 year: 1989,
 timeCategory: "morning",
-  volumeBoost: 0.50
+    isNew: true,
+    newJingle: "track5",
+ volumeBoost: 0.50
 
 
 },
@@ -9905,9 +9907,11 @@ year: 2006
     artist: "Yarbrough & Peoples  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/Yarbrough & Peoples - Don't Stop The Music.mp3",
+   isNew: true,
+    newJingle: "track3",
 year: 1980,
 timeCategory: "morning",
-  volumeBoost: 0.90
+  volumeBoost: 3.90
 
 },
 
@@ -10203,7 +10207,8 @@ timeCategory: "morning",
     playcount: 0,
 timeCategory: "morning",
   volumeBoost: 0.75,
-  eq: { bass: 2, mid: 3, treble: +2 } 
+     isNew: true,
+    newJingle: "track3"
 },
 
 
@@ -10312,6 +10317,8 @@ timeCategory: "morning",
    playcount: 0,
 timeCategory: "morning",
   volumeBoost: 0.40,
+   isNew: true,
+    newJingle: "track6",
 year: 1997
 },
 
@@ -10350,7 +10357,8 @@ year: 2003
     artist: "Lime ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/Lime - Your Love.mp3",
-     playcount: 0,
+   isNew: true,
+    newJingle: "track3",
 timeCategory: "morning",
   volumeBoost: 0.60
 
@@ -10745,7 +10753,9 @@ timeCategory: "morning"
     artist: "Imagination ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies01.netlify.app/Imagination - Just an Illusion 1982.mp3",
-  volumeBoost: 0.25,
+     isNew: true,
+    newJingle: "track3",
+volumeBoost: 0.25,
       timeCategory: "morning"
 
 },
@@ -11734,7 +11744,9 @@ year:2013,
     artist: "Lakeside ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies04.netlify.app/Lakeside - It's All The Way Live.mp3",
-          timeCategory: "morning",
+           isNew: true,
+    newJingle: "track3",
+  timeCategory: "morning",
 volumeBoost: 0.95
 },
 
@@ -12291,8 +12303,10 @@ year:2020
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies01.netlify.app/Bruce Johnston- Pipeline.mp3",
  timeCategory: "morning",
+   isNew: true,
+    newJingle: "track3",
 year: 1977,
-volumeBoost: 0.5
+volumeBoost: 2.5
 },
 
 
@@ -12789,7 +12803,9 @@ quickFade: true,
     artist: "James Brown",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies02.netlify.app/James Brown - Funky president.mp3",
-        timeCategory: "morning",
+         isNew: true,
+    newJingle: "track3",  
+timeCategory: "morning",
   volumeBoost: 0.45,
 year: 1974
 },
@@ -13013,8 +13029,9 @@ year: 1974
     quickFade: true,
       isLoud: true,          
   loudnessValue: 0.80,
-year: 1981
-
+year: 1981,
+    isNew: true,
+    newJingle: "track6"
 
 },
 
@@ -13153,7 +13170,8 @@ quickFade: true
     timeCategory: "afternoon",
     quickFade: true,
     volumeBoost: 0.55,
-    playcount: 0
+      isNew: true,
+    newJingle: "track6"
 },
 
 {
@@ -13162,7 +13180,10 @@ quickFade: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Nick Straker bamd - Straight Ahead  (maxi).mp3",
 year: 1982,
-    timeCategory: "afternoon"
+   
+ timeCategory: "afternoon",
+  isNew: true,
+    newJingle: "track6"
 }, 
 {
   
@@ -13251,6 +13272,8 @@ year: 2022
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
       timeCategory: "afternoon",
+  isNew: true,
+    newJingle: "track6",
 year:2023
 },
 
@@ -13435,8 +13458,9 @@ year:2024
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Charlotte Day Wilson - Fever.mp3",
    timeCategory: "afternoon",
-year: 2023
-
+year: 2023,
+  isNew: true,
+    newJingle: "track6"
 },
 
 
@@ -13804,7 +13828,8 @@ loudnessValue: 0.85 ,
    timeCategory: "afternoon",
      quickFade: true,
     volumeBoost: 0.45,
-    playcount: 0
+     isNew: true,
+    newJingle: "track6"
 },
 
 
@@ -13974,7 +13999,9 @@ timeCategory: "afternoon"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/Lowrell - Mellow Mellow Right On.mp3",
    timeCategory: "afternoon",
-   quickfade:true
+     isNew: true,
+    newJingle: "track5",
+ quickfade:true
 },
 
 
@@ -14189,6 +14216,8 @@ year:2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Kool & The Gang -  Fresh.mp3",
            timeCategory: "afternoon",
+   isNew: true,
+    newJingle: "track5",
 volumeBoost: 1.00
 },
 
@@ -14205,7 +14234,9 @@ volumeBoost: 1.00
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Amerie - 1 Thing.mp3",
            timeCategory: "afternoon",
-   year:2005
+     isNew: true,
+    newJingle: "track5",
+ year:2005
 },
 
 
@@ -14266,7 +14297,9 @@ year: 1981
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Nelly - Hot In Herre.mp3",
            timeCategory: "afternoon",
-    year:2002
+    isNew: true,
+    newJingle: "track5",
+  year:2002
 },
 
 
@@ -14742,7 +14775,8 @@ timeCategory: "afternoon"
         timeCategory: "afternoon",
     quickFade: true,
     volumeBoost: 1.75,
-    playcount: 0
+     isNew: true,
+    newJingle: "track4"
 },
 
 
@@ -17229,8 +17263,9 @@ year: 2023
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Calvin Harris - Satisfy (new).mp3",
             timeCategory: "afternoon",
-volumeBoost: 0.10,
-year: 2026
+year: 2026,
+  isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -22781,7 +22816,7 @@ volumeBoost: 0.20
 
 
 
-
+/*
 
 {
     name: " Summer",
@@ -22792,7 +22827,7 @@ volumeBoost: 0.20
 year: 2014
 },
 
-
+*/
 
 {
     name: " Sunglasses",
@@ -35548,7 +35583,10 @@ const newTrackJingles = {
     track2: "muziek/jingles/New trac.mp3",
     track3: "muziek/jingles/back in Time jingle.mp3",
     track4: "muziek/jingles/time classic.mp3",
-    track5: "muziek/jingles/still love this song.mp3"
+    track5: "muziek/jingles/still love this song.mp3",
+ track6: "muziek/jingles/microfoon never forget.mp3"
+
+
 };
 
 
