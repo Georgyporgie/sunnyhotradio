@@ -3661,7 +3661,7 @@ volumeBoost:0.65
     artist: "Harvey Mason",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies04.netlify.app/Harvey Mason - Groovin' You.mp3",
-  volumeBoost: 0.40,
+  volumeBoost: 3.40,
   eq: { bass: 1, mid: 1, treble: +1 } ,
   timeCategory: "seventies"
 
@@ -4156,7 +4156,10 @@ volumeBoost: 1.50
 timeCategory: "seventies",
      quickFade: true,
     volumeBoost: 0.25,
-   eq: { bass: 0, mid: 2, treble: +1 } 
+  isNew: true,
+    newJingle: "track7"
+
+
 },
 
 {
@@ -8170,7 +8173,7 @@ volumeBoost: 0.50,
     artist: "Mouse T",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Mouse T - Horny.mp3",
-    timeCategory: "evening-late",
+      timeCategory: "nineties",
 year: 1998
 },
 
@@ -11781,7 +11784,7 @@ year: 1975
     artist: "Harvey Mason",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies04.netlify.app/Harvey Mason - Groovin' You.mp3",
-  volumeBoost: 0.40,
+  volumeBoost: 3.40,
   eq: { bass: 1, mid: 1, treble: +1 } ,
   timeCategory: "morning"
 
@@ -25792,6 +25795,8 @@ timeCategory: "evening-late"
 
 
 
+
+ 
 {
   
     name: "Spank (1979) ",
@@ -25801,8 +25806,12 @@ timeCategory: "evening-late"
 timeCategory: "evening-late",
      quickFade: true,
     volumeBoost: 0.25,
-   eq: { bass: 0, mid: 2, treble: +1 } 
+  isNew: true,
+    newJingle: "track7"
+
+
 },
+
 
 
 
@@ -35611,8 +35620,8 @@ const newTrackJingles = {
     track3: "muziek/jingles/back in Time jingle.mp3",
     track4: "muziek/jingles/time classic.mp3",
     track5: "muziek/jingles/still love this song.mp3",
- track6: "muziek/jingles/microfoon never forget.mp3"
-
+ track6: "muziek/jingles/microfoon never forget.mp3",
+ track7: "muziek/jingles/Microfoon standaard.mp3"
 
 };
 
@@ -35683,6 +35692,15 @@ if (lower.includes("female dj1best")) {
 
   console.log("🎧 Loading track:", cleanURL(track.path));
 
+// 📻 Stop previous track before creating another
+if (curr_track) {
+    curr_track.pause();
+    curr_track.onended = null;
+    curr_track.removeAttribute("src");
+    curr_track.load();
+}
+
+// 🎵 Create the new audio
 const audio = new Audio(cleanURL(track.path));
 
 // 🔇 Restore remembered mute state
