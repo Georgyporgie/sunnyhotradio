@@ -17944,7 +17944,9 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me.mp3",
           volumeBoost:0.30,  
 timeCategory: "afternoon",
- dateAdded: "2026-25-11",
+     isNew: true,
+    newJingle: "track1",
+dateAdded: "2026-25-11",
 year:2026
 
 },
@@ -17956,6 +17958,9 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Miley Cirus - Bass Persuades (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "afternoon",
+
+    isNew: true,
+    newJingle: "track1",
 year:2026
 
 },
@@ -23638,7 +23643,9 @@ isNew: true,
     artist: "Victoria Monet",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Victoria Monet - Juicy (new).mp3",
-   timeCategory: "evening"
+       isNew: true,
+    newJingle: "track1",
+timeCategory: "evening"
 
 },
 
@@ -30944,6 +30951,7 @@ year:2026
 },
 
 
+
 {
     name: "  Come Back To Me (new) ",
     artist: "Jungle",
@@ -30951,7 +30959,9 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me.mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
- dateAdded: "2026-25-11",
+     isNew: true,
+    newJingle: "track1",
+dateAdded: "2026-25-11",
 year:2026
 
 },
@@ -30963,10 +30973,12 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Miley Cirus - Bass Persuades (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
+
+    isNew: true,
+    newJingle: "track1",
 year:2026
 
 },
-
 
 
 {
@@ -30976,7 +30988,9 @@ year:2026
     path: "https://sunnydancemuziek01.netlify.app/Raoul de Souza - Sweet Lucy.mp3",
 timeCategory: "f afternoon",
 volumeBoost: 3.30,
-year: 1977
+year: 1977,
+    isNew: true,
+    newJingle: "track6"
 },
 
 
@@ -31290,9 +31304,10 @@ year: 2022
     path: "https://sunnydanceoldies04.netlify.app/Daft Punk - Around The World.mp3",
       timeCategory: "f afternoon",
      quickFade: true,
-     eq: { bass: 1, mid: 1, treble: +1 } ,
  volumeBoost: 0.45,
-    playcount: 0
+    isNew: true,
+    newJingle: "track6"
+
 },
 
 
@@ -31454,6 +31469,8 @@ year: 1999
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
         timeCategory: "f afternoon",
+    isNew: true,
+    newJingle: "track5",
 year:2023
 },
 
@@ -31500,8 +31517,9 @@ year:2023
     artist: "Bebe Rexha   ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Bebe Rexha - Looking now.mp3",
-   timeCategory: "f afternoon"
-
+   timeCategory: "f afternoon",
+    isNew: true,
+    newJingle: "track5"
 },
 
 
@@ -31700,8 +31718,9 @@ year: 1977,
     year: 2023,
  timeCategory: "f evening",
      isLoud: true,
-loudnessValue: 0.80
-
+loudnessValue: 0.80,
+    isNew: true,
+    newJingle: "track5"
 },
 
 
@@ -31722,7 +31741,9 @@ year: 1981
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/David Guetta - Titanium feat. Sia (2001).mp3",
        timeCategory: "f evening",
-    isLoud: true,          
+      isNew: true,
+    newJingle: "track5",
+  isLoud: true,          
   loudnessValue: 0.80,
 year: 2001
 },
@@ -31746,8 +31767,10 @@ year: 2001
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Candi Station - You Got The Love (1997).mp3",
     timeCategory: "f evening",
-    year: 1997
+    year: 1997,
 
+    isNew: true,
+    newJingle: "track5"
 },
 
 
@@ -31848,7 +31871,9 @@ year: 2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Darius - Cherie.mp3",
     timeCategory: "f evening",
-   year:2022
+   year:2022,
+    isNew: true,
+    newJingle: "track5"
 },
 
 
@@ -32375,7 +32400,9 @@ isNew: true,
     artist: "Victoria Monet",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Victoria Monet - Juicy (new).mp3",
-   timeCategory: "f evening"
+       isNew: true,
+    newJingle: "track1",
+timeCategory: "f evening"
 
 },
 
@@ -35041,7 +35068,8 @@ timeCategory: "f evening-late"
 timeCategory: "f evening-late",
    quickFade: true,
    volumeBoost: 0.65,
-   eq: { bass: 1, mid: 2, treble: 1 } ,
+       isNew: true,
+    newJingle: "track5",
 year: 1984
 },
 
