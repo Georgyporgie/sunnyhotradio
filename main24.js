@@ -4715,6 +4715,40 @@ part: 1
 },
 
 
+{
+  
+    name: "Shine (1978)  ",
+    artist: "Bar-Kays ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://danceoldies10.netlify.app/Bar-Kays - Shine 1978.mp3",
+year: 1978,
+timeCategory: "soulshow",
+     quickFade: true,
+    volumeBoost: 0.25,
+part: 2 
+},
+
+
+
+{
+    name: " Stellar Funk (1978)",
+    artist: "Slave  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Stellar Funk (1978).mp3",
+      volumeBoost: 1.50,
+year: 1978,
+   timeCategory: "soulshow",
+quickFade: true,
+part: 3
+
+},
+
+
+
+
+
+
+/*
 
 
 {
@@ -4726,6 +4760,10 @@ part: 1
 volumeBoost: 4.0,
 part: 2
 },
+*/
+
+
+/*
 
 
 {
@@ -4737,6 +4775,9 @@ part: 2
          timeCategory: "soulshow",
 part:3
 }, 
+
+*/
+
 
 
 
@@ -14281,7 +14322,7 @@ year: 1981
      name: " Is It Over Now ",
     artist: " Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now (new).mp3",
+    path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now.mp3",
        year: 2026,
     timeCategory: "afternoon",
   isNew: true,
@@ -31368,7 +31409,7 @@ year: 1999
      name: " Is It Over Now ",
     artist: " Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now (new).mp3",
+       path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now.mp3",
        year: 2026,
     timeCategory: "f afternoon",
   isNew: true,
@@ -34197,7 +34238,7 @@ volumeBoost: 0.90
      name: " Is It Over Now ",
     artist: " Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now (new).mp3",
+        path: "https://sunny-dancemusic03.netlify.app/Elderbrook - Is It Over Now.mp3",
        year: 2026,
       timeCategory: "f evening-late",
   isNew: true,
