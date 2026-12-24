@@ -13237,14 +13237,7 @@ year: 1982,
     path: "https://sunnydancemusic04.netlify.app/Troye Sivan - 1999.mp3",
     timeCategory: "afternoon"
 },
-{
-    name: "   Break My Soul  ",
-    artist: "Beyonce ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic05.netlify.app/Beyoncé - Break My Soul.mp3",
-     timeCategory: "afternoon",
-    year: 2022
-},
+
 
 
 {
@@ -14365,6 +14358,17 @@ year: 1981
 
 
 
+{
+    name: "Never Gonna Give ",
+    artist: "Rick Astley ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://jazzmusic05.netlify.app/Rick Astley - Never Gonna Give.mp3",
+        timeCategory: "afternoon",
+        isNew: true,
+    newJingle: "track4",
+quickFade: false
+ 
+},
 
 
 
@@ -14549,7 +14553,9 @@ timeCategory: "afternoon"
     artist: "Wham  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Wham - Everything She Wants.mp3",
-    timeCategory: "afternoon"
+    timeCategory: "afternoon",
+    isNew: true,
+    newJingle: "track4"
 },
 
 
@@ -17974,7 +17980,8 @@ year:2026
    timeCategory: "afternoon",
    year:2026,
     isNew: true,
-    newJingle: "track1"
+   volumeBoost: 1.00,
+ newJingle: "track1"
 },
 
 
@@ -19274,7 +19281,8 @@ year: 2025
     artist: "Detroit Spinners ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Detroit Spinners- Rubberband Man.mp3",
-
+    isNew: true,
+    newJingle: "track6",
   timeCategory: "evening"
 }, 
 
@@ -19297,7 +19305,8 @@ year: 2025
     artist: "The Spinners ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/The Spinners - Could It Be I Am Falling In Love.mp3",
-
+    isNew: true,
+    newJingle: "track6",
   timeCategory: "evening"
 }, 
 
@@ -19320,7 +19329,8 @@ year: 2025
     artist: "Romy ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Romy - Loveher.mp3",
-
+    isNew: true,
+    newJingle: "track7",
   timeCategory: "evening"
 }, 
 
@@ -19610,7 +19620,9 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Dua Lipa - In Love Again.mp3",
     timeCategory: "evening",
-    volumeBoost: 1.15,
+        isNew: true,
+    newJingle: "track5",
+volumeBoost: 1.15,
 year: 2020
 },
 
@@ -19669,7 +19681,10 @@ year: 2023
     artist: "BB & Q Band",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/B B & Q Band - Starlette (extended version).mp3",
-    timeCategory: "evening"
+    timeCategory: "evening",
+    isNew: true,
+    newJingle: "track6"
+
 },
 
 
@@ -23983,7 +23998,7 @@ timeCategory: "evening"
 quickFade: true,
 timeCategory: "evening",
 isNew: true,
-    newJingle: "track5"
+    newJingle: "track6"
 },
 
 
@@ -25310,7 +25325,9 @@ year: 2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Gary s Gang - Showtimemix.mp3",
            timeCategory: "evening-late",
-    volumeBoost: 2.0
+      isNew: true,
+    newJingle: "track8",
+  volumeBoost: 2.0
 },
 
 
@@ -25333,7 +25350,9 @@ year: 2026
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Kool & The Gang - Straight Ahead.mp3",
             timeCategory: "evening-late",
-   year:1984,
+       isNew: true,
+    newJingle: "track8",
+year:1984,
  quickFade: true
  
 },
@@ -25426,7 +25445,9 @@ year: 2026
     artist: "The Notorious B.I.G  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies03.netlify.app/Hypnotize--The Notorious B.I.G..mp3",
-       timeCategory: "evening-late"
+       timeCategory: "evening-late",
+    isNew: true,
+    newJingle: "track8"
 },
 
 {
@@ -25678,6 +25699,8 @@ volumeBoost: 0.25
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Stephanie Mills - The Medicine Song.mp3",
   timeCategory: " evening-late",
+    isNew: true,
+    newJingle: "track8",
 volumeBoost: 2.25,
 year: 1984
 },
@@ -26304,7 +26327,9 @@ volumeBoost: 2.00,
     artist: "SL2  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies06.netlify.app/SL2 - DJ Take Control.mp3",
-   isLoud: true,          
+      isNew: true,
+    newJingle: "track5",
+ isLoud: true,          
   loudnessValue: 0.70,  
     timeCategory: "evening-late"
 
@@ -26395,6 +26420,8 @@ quickFade: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/oldies07/Kid Frost - La Raza 1.mp3",
        timeCategory: "evening-late",
+    isNew: true,
+    newJingle: "track5",
 year: 1990
 },
 
@@ -26592,8 +26619,8 @@ timeCategory: "evening-late"
     path: "https://sunnylounge01.netlify.app/Lil Louis - French Kiss.mp3",
     timeCategory: "evening-late",
      quickFade: true,
-    eq: { bass: 1, mid: 1, treble: +1 } ,  
-playcount: 0,
+        isNew: true,
+    newJingle: "track8",
  quickFade: true,
     volumeBoost: 0.25
 },
@@ -26621,7 +26648,9 @@ playcount: 0,
     timeCategory: "evening-late",
        year: 1990,
  quickFade: true,
-   volumeBoost: 1.0
+       isNew: true,
+    newJingle: "track3",
+volumeBoost: 2.0
 },
 
 
@@ -26644,6 +26673,8 @@ playcount: 0,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/Lfo - Lfo.mp3",
   volumeBoost: 0.25,
+    isNew: true,
+    newJingle: "track3",
  year: 1990,
   timeCategory: "evening-late"
 },
@@ -26655,7 +26686,9 @@ playcount: 0,
     artist: "Jesse Glyne ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/Jesse Glyne - right here.mp3",
-  timeCategory: "evening-late",
+     isNew: true,
+    newJingle: "track8",
+ timeCategory: "evening-late",
 year: 2014
 },
 
@@ -26685,6 +26718,8 @@ year: 2014
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnylounge01.netlify.app/Aurra - Like I like It.mp3",
   timeCategory: "evening-late",
+    isNew: true,
+    newJingle: "track3",
  year: 1985,
 volumeBoost: 0.15
 
@@ -26696,7 +26731,9 @@ volumeBoost: 0.15
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnylounge01.netlify.app/19 - Paul Hardcastle.mp3",
     timeCategory: "evening-late",
- year: 1985
+     isNew: true,
+    newJingle: "track3",
+year: 1985
 
 },
 
@@ -26809,9 +26846,11 @@ volumeBoost: 0.30
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/oldies07/Cameo - Ugly Ego.mp3",
    timeCategory: "evening-late",
-    year: 1978,
+        isNew: true,
+    newJingle: "track3",
+year: 1978,
 quickFade: true,
-volumeBoost:0.10
+volumeBoost:1.10
 },
 
 
@@ -26924,7 +26963,10 @@ timeCategory: "evening-late"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/I Got 5 On It - Luniz.mp3",
    year:1995,
-    timeCategory: "evening-late"
+       isNew: true,
+    newJingle: "track8",
+ timeCategory: "evening-late"
+
 },
 
 
@@ -30263,7 +30305,9 @@ year:2026,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Rick Astley - Never Gonna Give.mp3",
         timeCategory: "f afternoon",
-    quickFade: true
+        isNew: true,
+    newJingle: "track4",
+quickFade: true
  
 },
 
@@ -35684,13 +35728,15 @@ function cleanURL(url) {
 
 
 const newTrackJingles = {
-    track1: "muziek/jingles/New jingle.mp3",
+
+     track1: "muziek/jingles/New jingle.mp3",
     track2: "muziek/jingles/New trac.mp3",
     track3: "muziek/jingles/back in Time jingle.mp3",
     track4: "muziek/jingles/time classic.mp3",
     track5: "muziek/jingles/still love this song.mp3",
  track6: "muziek/jingles/microfoon never forget.mp3",
- track7: "muziek/jingles/Microfoon standaard.mp3"
+ track7: "muziek/jingles/Microfoon standaard.mp3",
+ track8: "muziek/jingles/microfoon great tune.mp3"
 
 };
 
