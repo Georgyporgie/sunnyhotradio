@@ -15880,6 +15880,7 @@ quickFade: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Natasha King - AM-FM.mp3",
          timeCategory: "afternoon"
+
 }, 
 
 
@@ -17316,7 +17317,15 @@ year: 2023
    year: 2023
 },
 
-
+{
+    name: " Pillow Fight (new)",
+    artist: " Tinashe",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://danceoldies10.netlify.app/Tinashe - Pillow Fight (new).mp3",
+    timeCategory: "afternoon",
+    isNew: true,
+    newJingle: "track2"
+},
 
 
 
@@ -27926,8 +27935,9 @@ quickFade: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Martin Garrix - Not Giving up on us (new).mp3",
   timeCategory: "evening-late",
-  dateAdded: "2026-10-08"
-
+  dateAdded: "2026-10-08",
+    isNew: true,
+    newJingle: "track2"
 }, 
 
 
@@ -29026,8 +29036,9 @@ volumeBoost: 1.50
     artist: "Becky Hill",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Becky Hill - Changes (new).mp3",
-      timeCategory: "evening-late"
-
+      timeCategory: "evening-late",
+    isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -29040,8 +29051,9 @@ volumeBoost: 1.50
     artist: "Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Elderbrook - Never Get Enough (new).mp3",
-      timeCategory: "evening-late"
-
+      timeCategory: "evening-late",
+    isNew: true,
+    newJingle: "track1"
 },
 
  
@@ -29239,7 +29251,9 @@ volumeBoost: 1.50
         timeCategory: "evening-late",
     quickFade: true,
   year: 2026,
-isNew: true
+
+    isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -30956,7 +30970,9 @@ year: 1982
     artist: "Natasha King",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Natasha King - AM-FM.mp3",
-         timeCategory: "f afternoon"
+         timeCategory: "f afternoon",
+    isNew: true,
+    newJingle: "track7"
 }, 
 
 {
@@ -32644,7 +32660,11 @@ volumeBoost: 0.10
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/Zara Larsson - Blue Moon (new).mp3",
     timeCategory: "f evening",
-   year:2026
+   year:2026,
+    isNew: true,
+    newJingle: "track1"
+
+
 },
 
 
@@ -33343,8 +33363,9 @@ timeCategory: "f evening"
     artist: " Tinashe",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tinashe - Pillow Fight (new).mp3",
-    timeCategory: "f evening"
-
+    timeCategory: "f evening",
+    isNew: true,
+    newJingle: "track2"
 },
 
 
@@ -33483,6 +33504,20 @@ year: 2025
 
 
 
+
+
+{
+    name: "Save Me Tonight (new) ",
+    artist: " Jennifer Lopez",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://jazzmusic05.netlify.app/Jennifer Lopez - Save Me Tonight (new).mp3",
+             timeCategory: "f evening",
+    quickFade: true,
+  year: 2026,
+
+    isNew: true,
+    newJingle: "track2"
+},
 
 
 
@@ -33630,7 +33665,9 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/Olivia Rodrigo - Expectations (new) rework.mp3",
     timeCategory: "f evening-late",
-   year:2026
+   year:2026,
+    isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -33640,8 +33677,9 @@ year: 2025
     artist: "Becky Hill",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Becky Hill - Changes (new).mp3",
-      timeCategory: "f evening-late"
-
+      timeCategory: "f evening",
+    isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -33654,8 +33692,9 @@ year: 2025
     artist: "Elderbrook ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Elderbrook - Never Get Enough (new).mp3",
-      timeCategory: "f evening-late"
-
+      timeCategory: "f evening-late",
+   isNew: true,
+    newJingle: "track1"
 },
 
 
@@ -34378,18 +34417,16 @@ volumeBoost: 2.3
 
 
 
-
-
 {
     name: "  Not Giving up on us (new)",
     artist: "Martin Garrix",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Martin Garrix - Not Giving up on us (new).mp3",
   timeCategory: "f evening-late",
-  dateAdded: "2026-10-08"
-
+  dateAdded: "2026-10-08",
+    isNew: true,
+    newJingle: "track2"
 }, 
-
 
 
 
@@ -35042,6 +35079,18 @@ timeCategory: "f afternoon"
 
 
 
+{
+    name: "  Blue Moon (new) ",
+    artist: "Zara Larsson ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://dancemusic06.netlify.app/Zara Larsson - Blue Moon (new).mp3",
+    timeCategory: "f afternoon",
+   year:2026,
+    isNew: true,
+    newJingle: "track1"
+
+
+},
 
 
 
@@ -36747,7 +36796,7 @@ function renderLiveLog(currentTrack) {
 
   // --- MOOD TAGS ---
   const formatMood = (track) => {
-    if (!track.mood) return "";
+    if (!track.mood) return "";load
     return `<span class="mood mood-${track.mood}">${track.mood}</span>`;
   };
 
