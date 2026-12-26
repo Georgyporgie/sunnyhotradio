@@ -4811,7 +4811,7 @@ part:5
 
 {
     name: "    Youre The One For Me",
-    artist: "D Train -",
+    artist: "D Train ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/D Train - Youre The One For Me(strictly.mp3",
     timeCategory: "soulshow",
@@ -13259,7 +13259,7 @@ year: 1982,
     name: " Club To Your Arms (new)",
     artist: "Rose Gray",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
+    path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms  (new).mp3",
         timeCategory: "afternoon",
           dateAdded: "2026-25-10",
   isNew: true,
@@ -17636,6 +17636,13 @@ year:2022
 
 
 
+{
+     name: " Rock With You  ",
+    artist: "Michael Jackson ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydanceoldies09.netlify.app/Michael Jackson - Rock With You (purrfection).mp3",
+    timeCategory: "afternoon"
+},
 
 
 
@@ -17998,7 +18005,7 @@ year:2026
     name: "  Come Back To Me (new) ",
     artist: "Jungle",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me.mp3",
+    path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me .mp3",
           volumeBoost:0.30,  
 timeCategory: "afternoon",
      isNew: true,
@@ -30169,8 +30176,10 @@ timeCategory: "evening-late"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnylounge01.netlify.app/Laufey - Madwoman.mp3",
     year: 2026,
-    timeCategory: "f afternoon"
-
+    timeCategory: "f afternoon",
+    isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed"
 },
 
 
@@ -30230,7 +30239,9 @@ volumeBoost: 0.65
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/audio/Elderbrook - Lost In The View (new).mp3",
     timeCategory: "f afternoon",
-playcount: 0
+     isNew: true,
+    newJingle: "track2",
+ jingleTiming: "delayed"
    
 
 
@@ -30274,8 +30285,8 @@ playcount: 0
 year:2026,
 
   isNew: true,
-
-    newJingle: "track2"  
+    newJingle: "track2",
+    jingleTiming: "delayed"
 },
   
 
@@ -30321,8 +30332,9 @@ year:2026,
         timeCategory: "f afternoon",
         isNew: true,
     newJingle: "track4",
-quickFade: true
- 
+quickFade: true,
+
+jingleTiming: "delayed"
 },
 
 
@@ -30460,8 +30472,8 @@ year: 2026,
     timeCategory: " f afternoon",
   isNew: true,
 
-    newJingle: "track2"
-
+    newJingle: "track2",
+    jingleTiming: "delayed"
 }, 
 
 
@@ -30472,7 +30484,14 @@ year: 2026,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Lola Young - One Thing.mp3",
 year: 2023,
-    timeCategory: " f afternoon"
+    timeCategory: " f afternoon",
+
+
+isNew: true,
+newJingle: "track8",
+jingleTiming: "delayed"
+
+
 }, 
 
 
@@ -30483,18 +30502,15 @@ year: 2023,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Vance Joy - Riptide vlboost.mp3",
 year: 2023,
-    timeCategory: " f afternoon"
+    timeCategory: " f afternoon",
+
+isNew: true,
+newJingle: "track8",
+jingleTiming: "delayed"
 }, 
 
 
 
-{
-    name: " 10 35",
-    artist: "Tate McRae ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydancemusic05.netlify.app/Tate McRae - 10 35.mp3",
-      timeCategory: "f afternoon"
-},
 
 
 {
@@ -30609,7 +30625,7 @@ year: 2026
     name: " Club To Your Arms (new)",
     artist: "Rose Gray",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
+    path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms  (new).mp3",
         timeCategory: "f afternoon",
           dateAdded: "2026-25-10",
   isNew: true,
@@ -30748,8 +30764,10 @@ timeCategory: "f afternoon"
     path: "https://dancemusic09.netlify.app/Armin Van Buuren - This Is What It Feels Like (2013).mp3",
        timeCategory: "f afternoon",
   year: 2013,
-  isNew: true,
-    newJingle: "track3"
+
+isNew: true,
+newJingle: "track7",
+jingleTiming: "delayed"
 
 
 },
@@ -30779,7 +30797,11 @@ timeCategory: "f afternoon"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Celeda - Music Is The Answer (1998).mp3",
        timeCategory: "f afternoon",
-  year: 1998
+  year: 1998,
+
+isNew: true,
+newJingle: "track8",
+jingleTiming: "delayed"
 },
 
 
@@ -30921,6 +30943,10 @@ year: 1976,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Jennifer Lopez - Allright.mp3",
        timeCategory: "f afternoon",
+
+isNew: true,
+newJingle: "track8",
+jingleTiming: "delayed",
 year:2004
 },
 
@@ -31009,8 +31035,9 @@ volumeBoost: 1.50
     path: "https://sunny-dancemusic03.netlify.app/Babel - Loose My Mind (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
-    isNew: true,
+     isNew: true,
     newJingle: "track2",
+ jingleTiming: "delayed",
 year:2026
 
 },
@@ -31024,7 +31051,7 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Becky Hill - Say Something (new).mp3",
      volumeBoost:0.70,  
    timeCategory: "f afternoon",
-   
+       jingleTiming: "delayed",
     isNew: true,
     newJingle: "track2",
 year:2026
@@ -31047,8 +31074,9 @@ year:2026
     volumeBoost:1.50,  
    timeCategory: "f afternoon",
    year:2026,
+       jingleTiming: "delayed",
     isNew: true,
-    newJingle: "track1"
+    newJingle: "track2"
 },
 
 
@@ -31057,11 +31085,12 @@ year:2026
     name: "  Come Back To Me (new) ",
     artist: "Jungle",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me.mp3",
+    path: "https://sunny-dancemusic03.netlify.app/Jungle - Come Back To Me .mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
-     isNew: true,
-    newJingle: "track1",
+        jingleTiming: "delayed",
+    isNew: true,
+    newJingle: "track2",
 dateAdded: "2026-25-11",
 year:2026
 
@@ -31074,9 +31103,9 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Miley Cirus - Bass Persuades (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "f afternoon",
-
+       jingleTiming: "delayed",
     isNew: true,
-    newJingle: "track1",
+    newJingle: "track2",
 year:2026
 
 },
@@ -31303,8 +31332,9 @@ isNew: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Lady Gaga - RunWay (new).mp3",
     timeCategory: "f afternoon",
- isNew: true,
-    newJingle: "track1",
+       jingleTiming: "delayed",
+    isNew: true,
+    newJingle: "track2",
 year: 2026
 
 },
@@ -31975,6 +32005,7 @@ year: 2026
    year:2022,
     isNew: true,
     newJingle: "track5"
+
 },
 
 
@@ -32230,7 +32261,7 @@ timeCategory: "f evening"
     name: " Club To Your Arms (new)",
     artist: "Rose Gray",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms (new).mp3",
+    path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms  (new).mp3",
         timeCategory: "f evening",
      year: 2026,
   isNew: true,
@@ -32273,10 +32304,12 @@ timeCategory: "f evening"
     artist: "Kiesza ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Kiesza - When I'm Dancing (new).mp3",
-     newJingle: "track2",
+   isNew: true,
+    newJingle: "track2",
 timeCategory: "f evening",
- year: 2026, 
-isNew: true
+     jingleTiming: "delayed",
+year: 2026
+
 },
 
 
@@ -32522,13 +32555,6 @@ timeCategory: "f evening"
 
 
 
-{
-     name: " Rock With You  ",
-    artist: "Michael Jackson ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies09.netlify.app/Michael Jackson - Rock With You (purrfection).mp3",
-    timeCategory: "f afternoon"
-},
 
 
 
@@ -34228,17 +34254,6 @@ volumeBoost: 0.90
 
 
 
-{
-  name: "Patient Zero (new)",
-  artist: "Taylor Swift",
-  image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
-  path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
-
-  dateAdded: "2026-10-08",
-
-  timeCategory: "f evening-late"
-},
-
 
  
 
@@ -34886,7 +34901,7 @@ year: 2020
 
 {
     name: "    Youre The One For Me",
-    artist: "D Train -",
+    artist: "D Train ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/D Train - Youre The One For Me(strictly.mp3",
   timeCategory: "f evening-late"
@@ -36349,6 +36364,165 @@ function formatTrackLabel(track) {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+// ========================================
+// 🎚️ SUNNY RADIO AUDIO DUCKING ENGINE
+// ========================================
+
+const duckingSettings = {
+    voiceover: {
+        volume: 0.25,
+        fadeDown: 600,
+        fadeUp: 1200
+    },
+    jingle: {
+        volume: 0.40,
+        fadeDown: 400,
+        fadeUp: 900
+    }
+};
+
+const activeDucking = new Map();
+
+let duckingInterval = null;
+let duckingTrack = null;
+let duckingOriginalVolume = null;
+
+function fadeMusicVolume(targetVolume, duration) {
+
+    clearInterval(duckingInterval);
+    duckingInterval = null;
+
+    const track = curr_track;
+    if (!track) return;
+
+    const startVolume = track.volume;
+    const startTime = performance.now();
+
+    targetVolume = Math.max(0, Math.min(1, targetVolume));
+
+    if (duration <= 0) {
+        track.volume = targetVolume;
+        return;
+    }
+
+    duckingInterval = setInterval(() => {
+
+        if (curr_track !== track) {
+            clearInterval(duckingInterval);
+            duckingInterval = null;
+            return;
+        }
+
+        const progress = Math.min(
+            (performance.now() - startTime) / duration,
+            1
+        );
+
+        track.volume =
+            startVolume +
+            (targetVolume - startVolume) * progress;
+
+        if (progress >= 1) {
+            clearInterval(duckingInterval);
+            duckingInterval = null;
+        }
+
+    }, 30);
+}
+
+function duckMusic(type = "voiceover", source = type) {
+
+    const settings = duckingSettings[type];
+    if (!settings || !curr_track) return;
+
+    // Remember the current track's normal volume
+    if (duckingTrack !== curr_track) {
+        duckingTrack = curr_track;
+        duckingOriginalVolume = curr_track.volume;
+    }
+
+    activeDucking.set(source, type);
+
+    const lowestVolume = Math.min(
+        ...Array.from(activeDucking.values()).map(
+            t => duckingSettings[t].volume
+        )
+    );
+
+    fadeMusicVolume(
+        duckingOriginalVolume * lowestVolume,
+        settings.fadeDown
+    );
+}
+
+function restoreMusic(source = "voiceover") {
+
+    if (!activeDucking.has(source)) return;
+
+    const type = activeDucking.get(source);
+    activeDucking.delete(source);
+
+    if (!curr_track || duckingOriginalVolume === null) {
+        return;
+    }
+
+    if (activeDucking.size > 0) {
+
+        const lowestVolume = Math.min(
+            ...Array.from(activeDucking.values()).map(
+                t => duckingSettings[t].volume
+            )
+        );
+
+        fadeMusicVolume(
+            duckingOriginalVolume * lowestVolume,
+            600
+        );
+
+        return;
+    }
+
+    const originalVolume = duckingOriginalVolume;
+
+    fadeMusicVolume(
+        originalVolume,
+        duckingSettings[type].fadeUp
+    );
+
+    duckingOriginalVolume = null;
+    duckingTrack = null;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // 📻 PLAY TRACK WITH LIVE RADIO START
 function playTrack() {
 
@@ -36519,71 +36693,178 @@ function attachTrackEvents(curr_track, index) {
 
 let activeNewTrackJingle = null;
 let newTrackJingleRequest = 0;
- 
+ let newTrackJingleTimer = null;
+
+
 function playNewTrackJingle() {
- 
+
     const request = ++newTrackJingleRequest;
     const track = scheduledMp3Files[track_index];
- 
-    // Stop eventueel nog spelende jingle
+
+    // Cancel previous delayed jingle
+    clearTimeout(newTrackJingleTimer);
+    newTrackJingleTimer = null;
+
+    // Stop previous jingle
     if (activeNewTrackJingle) {
         activeNewTrackJingle.pause();
         activeNewTrackJingle = null;
     }
- 
-    // Geen nieuw nummer? Gewoon afspelen
+
+    // Restore ducking from previous DJ
+   //  restoreMusic("djVoice");
+
+    // No new track? Play music normally
     if (!track?.isNew) {
         playTrack();
         return;
     }
- 
-    console.log("🎙️ NEW MUSIC JINGLE:", track.name);
- 
-    const jingle = new Audio(newTrackJingles[track.newJingle]);
-    activeNewTrackJingle = jingle;
- 
-    jingle.muted = radioMuted;
- 
-    let finished = false;
- 
-    function startMusic() {
-        if (finished || request !== newTrackJingleRequest) return;
- 
-        finished = true;
-        activeNewTrackJingle = null;
- 
+
+    const jingleUrl = newTrackJingles[track.newJingle];
+
+    // No matching jingle? Play music normally
+    if (!jingleUrl) {
         playTrack();
+        return;
     }
- 
-    jingle.addEventListener("ended", startMusic, { once: true });
- 
-    jingle.addEventListener("error", startMusic, { once: true });
- 
-    jingle.play().catch(startMusic);
+
+    const timing = track.jingleTiming || "before";
+
+    console.log(
+        "🎙️ NEW MUSIC JINGLE:",
+        track.name,
+        timing
+    );
+
+    // Create DJ introduction
+    const jingle = new Audio(jingleUrl);
+
+    activeNewTrackJingle = jingle;
+    jingle.muted = radioMuted;
+
+    // ========================================
+    // 🎚️ DJ DUCKING
+    // ========================================
+
+    jingle.addEventListener("playing", () => {
+
+        if (
+            request !== newTrackJingleRequest ||
+            activeNewTrackJingle !== jingle
+        ) {
+            return;
+        }
+
+        // Only duck when music is playing
+        if (
+            timing === "delayed" &&
+            curr_track &&
+            !curr_track.paused
+        ) {
+            console.log("🎚️ DJ DUCKING ON");
+
+          //  duckMusic("voiceover", "djVoice");
+        }
+    });
+
+const restoreDJ = () => {
+
+    if (request === newTrackJingleRequest) {
+        console.log("🎚️ DJ DUCKING OFF");
+
+        // restoreMusic("djVoice");
+    }
+};
+
+    jingle.addEventListener("ended", restoreDJ);
+    jingle.addEventListener("pause", restoreDJ);
+
+    // ========================================
+    // 🎵 DELAYED JINGLE
+    // ========================================
+
+    if (timing === "delayed") {
+
+        // Start music immediately
+        playTrack();
+
+        // DJ starts 3 seconds later
+        newTrackJingleTimer = setTimeout(() => {
+
+            if (request !== newTrackJingleRequest) return;
+            if (!curr_track || curr_track.paused) return;
+
+            jingle.play().catch(err => {
+                console.error("DJ playback failed:", err);
+                restoreDJ();
+            });
+
+        }, 3000);
+
+        jingle.addEventListener("ended", () => {
+
+            if (activeNewTrackJingle === jingle) {
+                activeNewTrackJingle = null;
+            }
+
+        }, { once: true });
+
+        return;
+    }
+
+    // ========================================
+    // 🎙️ BEFORE JINGLE
+    // ========================================
+
+    // DJ introduction plays before music
+    jingle.addEventListener("ended", () => {
+
+        if (request !== newTrackJingleRequest) return;
+
+        if (activeNewTrackJingle === jingle) {
+            activeNewTrackJingle = null;
+        }
+
+        console.log("🎵 DJ finished. Starting music.");
+
+        playTrack();
+
+    }, { once: true });
+
+    jingle.play().catch(err => {
+
+        console.error("DJ introduction failed:", err);
+
+        if (request !== newTrackJingleRequest) return;
+
+        if (activeNewTrackJingle === jingle) {
+            activeNewTrackJingle = null;
+        }
+
+        playTrack();
+    });
 }
 
 
-
-
 function nextTrack() {
- 
+
     console.log(
         "🎵 NEXT TRACK",
         track_index,
         Date.now()
     );
- 
+
     track_index =
         (track_index + 1) % scheduledMp3Files.length;
- 
+
     loadTrack(track_index);
- 
+
     // 🔇 Preserve mute between tracks
     curr_track.muted = radioMuted;
- 
-    // 🎙️ Check for NEW MUSIC jingle
+
+    // 🎙️ Handle selected jingle timing
     playNewTrackJingle();
- 
+
     updateSpectrumVolume();
 }
 
