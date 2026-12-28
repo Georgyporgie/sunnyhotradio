@@ -17996,7 +17996,8 @@ timeCategory: "afternoon"
           volumeBoost:0.30,  
 timeCategory: "afternoon",
     isNew: true,
-    newJingle: "track2",
+        jingleTiming: "delayed",
+newJingle: "track2",
 year:2026
 
 },
@@ -36610,11 +36611,12 @@ function playTrack() {
 
         const startLiveBroadcast = () => {
 
+            if (curr_track !== audio) return;
+
             if (
                 !Number.isFinite(audio.duration) ||
                 audio.duration <= 0
             ) {
-                audio.play().catch(console.error);
                 return;
             }
 
@@ -36631,15 +36633,20 @@ function playTrack() {
                 "seconds"
             );
 
-            audio.addEventListener("seeked", () => {
-                if (curr_track === audio) {
-                    audio.play().catch(console.error);
-                }
-            }, { once: true });
-
-            audio.currentTime = startPosition;
+            try {
+                audio.currentTime = startPosition;
+            } catch (error) {
+                console.error("Live seek error:", error);
+            }
         };
 
+        // Start playback immediately
+        audio.play().catch(error => {
+            console.error("Playback blocked:", error);
+            isPlaying = false;
+        });
+
+        // Seek when metadata is available
         if (audio.readyState >= 1) {
             startLiveBroadcast();
         } else {
@@ -36653,22 +36660,17 @@ function playTrack() {
     } else {
 
         // 🎶 All following tracks play normally
-        audio.play().catch(console.error);
-
+        audio.play().catch(error => {
+            console.error("Playback blocked:", error);
+            isPlaying = false;
+        });
     }
 
     isPlaying = true;
 
-    // Your existing UI logic stays here
+    // Existing UI logic
     showNextTracks();
 }
-
-
-
-
-
-
-
 
 
 
