@@ -12287,6 +12287,9 @@ year: 2022
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Elderbrook Cola - She.mp3",
     timeCategory: "morning",
+  isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
 year:2020
 
 },
@@ -12369,7 +12372,8 @@ year:2020
    isNew: true,
     newJingle: "track3",
 year: 1977,
-volumeBoost: 2.5
+volumeBoost: 2.5,
+   jingleTiming: "delayed"
 },
 
 
@@ -12793,6 +12797,9 @@ volumeBoost: 0.45
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Just A Touch (1979).mp3",
        timeCategory: "morning",
+  isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
 quickFade: true,
   year: 1979
 },
