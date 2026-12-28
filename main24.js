@@ -1738,7 +1738,10 @@ part: 8
     artist: "Jastin Martin ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic05.netlify.app/Jastin Martin - Right My Wrongs.mp3",
-  timeCategory: "ballads"
+     isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
+ timeCategory: "ballads"
 },
 
 
@@ -1793,7 +1796,10 @@ year: 1980,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Bill Withers - Lovey Day ((strictly).mp3",
       year: 1977,
- quickFade: true,
+     isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
+quickFade: true,
   timeCategory: "ballads"
 
   
@@ -1810,7 +1816,10 @@ year: 1980,
     path: "https://sunnydanceoldies03.netlify.app/Mark Morrison - Return of the mack.mp3",
                year: 1996,
 timeCategory: "ballads",
-  volumeBoost: 0.10
+      isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed",
+volumeBoost: 0.10
 
 
 },
@@ -1826,7 +1835,10 @@ timeCategory: "ballads",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Ray Parker jr - A woman needs love.mp3",
           timeCategory: "ballads",
-    quickFade: true,
+        isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
+ quickFade: true,
   volumeBoost: 3.0
 
 },
@@ -1900,8 +1912,11 @@ timeCategory: "ballads",
     artist: "Herb Alpert ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/Herb Alpert - Rise.mp3",
-   timeCategory: "ballads",
-volumeBoost: 2.5
+       isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
+timeCategory: "ballads",
+volumeBoost: 3.5
 },
 
 
@@ -1937,7 +1952,10 @@ volumeBoost: 2.5
     artist: "Azymuth ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://jazzmusic05.netlify.app/Azymuth - Fly over the horizon.mp3",
-     timeCategory: "ballads"
+         isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
+ timeCategory: "ballads"
 
 },
 
@@ -1963,9 +1981,12 @@ year: 1984
     artist: "Roger ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Roger - I wanna be your man.mp3",
-   timeCategory: "ballads",
+       isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
+timeCategory: "ballads",
  playcount: 0,        // start at zero
-    volumeBoost: 0.5     // target volume
+    volumeBoost: 2.5     // target volume
 },
 
 
@@ -1988,7 +2009,10 @@ year: 1984
     artist: "Kool And The Gang",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies03.netlify.app/Kool and the gang - Too hot.mp3",
-   timeCategory: "ballads"
+       isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed",
+timeCategory: "ballads"
 
 },
 
@@ -2046,7 +2070,10 @@ volumeBoost: 0.60
     artist: "James Brown",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/James Brown - Its A Man World.mp3",
-      timeCategory: "ballads"
+         isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
+  timeCategory: "ballads"
 
 },
 
@@ -2077,14 +2104,6 @@ volumeBoost: 0.60
 
 
 
-{
-    name: "   Un-break My Heart",
-    artist: " Toni Braxton ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydanceoldies04.netlify.app/Toni Braxton - Un-break my heart.mp3",
-    timeCategory: "ballads",
-volumeBoost: 0.80
-},
 
 
 //special
@@ -13030,7 +13049,10 @@ year: 1974
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/Cameo - Candy (1986).mp3",
     timeCategory: "afternoon",
-   year:1986
+      isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
+ year:1986
 },
 
 
@@ -13044,7 +13066,10 @@ year: 1974
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Double Dutch Bus Frankie Smith.mp3",
         year: 1981,
-  timeCategory: " afternoon"
+        isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
+timeCategory: " afternoon"
 
   
 },
@@ -13122,6 +13147,8 @@ timeCategory: "afternoon"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Corona - Rhythm Of The Night.mp3",
        year: 1994,
+    newJingle: "track9",
+    jingleTiming: "delayed",
 timeCategory: " afternoon"
 
   
@@ -13215,7 +13242,8 @@ quickFade: true
     quickFade: true,
     volumeBoost: 0.55,
       isNew: true,
-    newJingle: "track6"
+    newJingle: "track8",
+    jingleTiming: "delayed"
 },
 
 {
@@ -13248,7 +13276,7 @@ year: 1982,
         timeCategory: "afternoon",
     dateAdded: "2026-25-10",
   isNew: true,
-
+   jingleTiming: "delayed",
     newJingle: "track1"
 
 },
@@ -13332,7 +13360,8 @@ year:2023
   timeCategory: "afternoon",
   isNew: true,
 year: 2026,
-    newJingle: "track2"
+       jingleTiming: "delayed",
+newJingle: "track2"
 },
 
 
@@ -13634,8 +13663,10 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Sabrina Carpenter - Tears.mp3",
            timeCategory: "afternoon",
-  playcount: 0,
-volumeBoost: 0.40
+volumeBoost: 0.40,
+    isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed"
 },
 
 {
@@ -13876,7 +13907,11 @@ loudnessValue: 0.85 ,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/Warren G - Regulate.mp3",
    timeCategory: "afternoon",
+    isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
 year:1994
+
 },
 
 
@@ -15471,7 +15506,7 @@ year: 2007
     name: " I Dont Wanna Hurt You ",
     artist: "Clean Bandit ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You (new).mp3",
+    path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You.mp3",
             timeCategory: "afternoon",
 volumeBoost: 0.10
 },
@@ -18583,9 +18618,9 @@ year: 2021
     path: "https://sunnydanceoldies02.netlify.app/The Knocks - Classic.mp3",
     timeCategory: "evening",
 volumeBoost: 0.50,
-  isNew: true,
-
-    newJingle: "track5",
+    isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
 year:2016
 },
 
@@ -18805,8 +18840,8 @@ year: 2020
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic07.netlify.app/Tyla - Truth Or Dare.mp3",
     isNew: true,
-
-    newJingle: "track5",
+     newJingle: "track8",
+    jingleTiming: "delayed",
  timeCategory: "evening"
 },
 
@@ -19135,7 +19170,8 @@ year: 2021
     path: "https://sunnydancemusic04.netlify.app/Rose Gray - Promise Me.mp3",
     isNew: true,
 
-    newJingle: "track5",
+    newJingle: "track7",
+    jingleTiming: "delayed",
  timeCategory: "evening"
 },
 
@@ -19199,7 +19235,8 @@ isLoud: true,
   loudnessValue: 0.80,
   isNew: true,
 
-    newJingle: "track5",
+    newJingle: "track8",
+    jingleTiming: "delayed",
 year: 2025
 },
 
@@ -19322,7 +19359,8 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/The Spinners - Could It Be I Am Falling In Love.mp3",
     isNew: true,
-    newJingle: "track6",
+       newJingle: "track7",
+    jingleTiming: "delayed",
   timeCategory: "evening"
 }, 
 
@@ -19346,7 +19384,8 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Romy - Loveher.mp3",
     isNew: true,
-    newJingle: "track7",
+      jingleTiming: "delayed",
+ newJingle: "track8",
   timeCategory: "evening"
 }, 
 
@@ -22852,6 +22891,16 @@ isLoud: true,
 
 
 
+{
+     name: "   Showtime  mix ",
+    artist: "Gary s Gang  ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://dancemusic09.netlify.app/Gary s Gang - Showtimemix.mp3",
+           timeCategory: "evening",
+      isNew: true,
+    newJingle: "track8",
+  volumeBoost: 2.0
+},
 
 
 
@@ -25340,7 +25389,7 @@ year: 2026
     artist: "Gary s Gang  ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Gary s Gang - Showtimemix.mp3",
-           timeCategory: "evening-late",
+           timeCategory: "evening",
       isNew: true,
     newJingle: "track8",
   volumeBoost: 2.0
@@ -30331,10 +30380,11 @@ year:2026,
     path: "https://jazzmusic05.netlify.app/Rick Astley - Never Gonna Give.mp3",
         timeCategory: "f afternoon",
         isNew: true,
-    newJingle: "track4",
-quickFade: true,
+    newJingle: "track9",
+jingleTiming: "delayed",
+quickFade: true
 
-jingleTiming: "delayed"
+
 },
 
 
@@ -30458,7 +30508,10 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic02.netlify.app/Bebe Rexha - Free love.mp3",
          timeCategory: "f afternoon",
- year: 2020
+         isNew: true,
+    newJingle: "track7",
+jingleTiming: "delayed",
+year: 2020
 
 },
 
@@ -30505,7 +30558,7 @@ year: 2023,
     timeCategory: " f afternoon",
 
 isNew: true,
-newJingle: "track8",
+newJingle: "track7",
 jingleTiming: "delayed"
 }, 
 
@@ -30629,6 +30682,7 @@ year: 2026
         timeCategory: "f afternoon",
           dateAdded: "2026-25-10",
   isNew: true,
+jingleTiming: "delayed",
 year: 2026,
     newJingle: "track1"
 
@@ -30642,7 +30696,10 @@ year: 2026,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/The Cannons - Loving You.mp3",
        year: 2025,
- timeCategory: "f afternoon"
+         isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed",
+timeCategory: "f afternoon"
 },
 
 {
@@ -30784,7 +30841,9 @@ jingleTiming: "delayed"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Cuba Cooding - Happiness just (1983).mp3",
        timeCategory: "f afternoon",
-  year: 1983
+          isNew: true,
+    newJingle: "track3",
+year: 1983
 },
 
 
@@ -32590,6 +32649,7 @@ timeCategory: "f evening"
     timeCategory: "f evening",
   volumeBoost: 0.25,
    year: 2026, 
+  jingleTiming: "delayed",
 isNew: true,
     newJingle: "track2"
 },
@@ -32666,7 +32726,7 @@ timeCategory: "f evening"
     name: " I Dont Wanna Hurt You ",
     artist: "Clean Bandit ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You (new).mp3",
+    path: "https://sunny-dancemusic03.netlify.app/Clean Bandit - I Dont Wanna Hurt You.mp3",
             timeCategory: "f evening",
 volumeBoost: 0.10
 
@@ -33075,7 +33135,10 @@ timeCategory: "f evening"
     path: "https://danceoldies10.netlify.app/Man Parish Hip Hop Be Bop.mp3",
      isLoud: true,          
   loudnessValue: 0.90, 
-   timeCategory: "f evening"
+    
+    isNew: true,
+    newJingle: "track3",
+ timeCategory: "f evening"
 
 },
 
@@ -33422,13 +33485,7 @@ timeCategory: "f evening"
 
 
 
-{
-    name: " Michael Jackson (maxi)",
-    artist: "Bad",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://sunnydance25.netlify.app/Bad Michael Jackson.mp3",
-       timeCategory: "f evening"
-}, 
+
 
 
 
@@ -33540,7 +33597,7 @@ year: 2025
              timeCategory: "f evening",
     quickFade: true,
   year: 2026,
-
+jingleTiming: "delayed",
     isNew: true,
     newJingle: "track2"
 },
@@ -34127,7 +34184,9 @@ year: 1982
     artist: "Love Unlimited",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Love Unlimited - High  Steppin Hip.mp3",
-
+    isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed",
   timeCategory: "f evening-late"
 }, 
 
@@ -34654,17 +34713,6 @@ year: 2020
 
 
 
-
-{
-     name: "   Showtime   ",
-    artist: "Gary s Gang  ",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "https://dancemusic09.netlify.app/Gary s Gang - Showtime.mp3",
-           timeCategory: "f evening-late",
-      volumeBoost: 2.0
-},
-
-
 {
      name: "   Showtime  mix ",
     artist: "Gary s Gang  ",
@@ -34809,7 +34857,10 @@ year: 2020
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/Fatback - Is This the Future.mp3",
     timeCategory: "f evening-late",
-     quickFade: true,
+         isNew: true,
+    newJingle: "track3",
+    jingleTiming: "delayed",
+quickFade: true,
      volumeBoost: 2.5
  
 },
@@ -34891,7 +34942,10 @@ year: 2020
     artist: "Delegation",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
-  timeCategory: "f evening-late"
+      isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed",
+timeCategory: "f evening-late"
 
 
 }, 
@@ -35048,6 +35102,9 @@ year: 2020
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
   timeCategory: "f evening-late",
+    isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
 quickFade: true
 
 }, 
@@ -35060,7 +35117,11 @@ quickFade: true
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/Lasgo - Something (2001).mp3",
     timeCategory: "f evening-late",
-   year:2001
+       isNew: true,
+    newJingle: "track7",
+    jingleTiming: "delayed",
+year:2001
+
 },
 
 {
@@ -35145,6 +35206,9 @@ timeCategory: "f afternoon"
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic07.netlify.app/Zara Larsson - Midnight Sun.mp3",
     isLoud: true,          
+    isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed",
   loudnessValue: 0.80,
 timeCategory: "f evening-late",
 year: 2025
@@ -35326,9 +35390,9 @@ isLoud: true,
     timeCategory: "f evening-late",
   volumeBoost: 2.0,
 quickFade: true,
-  isNew: true,
-
-    newJingle: "track4",
+    isNew: true,
+    newJingle: "track8",
+    jingleTiming: "delayed"
 },
 
 
@@ -35800,8 +35864,8 @@ const newTrackJingles = {
     track5: "muziek/jingles/still love this song.mp3",
  track6: "muziek/jingles/microfoon never forget.mp3",
  track7: "muziek/jingles/Microfoon standaard.mp3",
- track8: "muziek/jingles/microfoon great tune.mp3"
-
+ track8: "muziek/jingles/microfoon great tune.mp3",
+ track9: "muziek/jingles/microfoon here we go.mp3"
 };
 
 
@@ -36473,9 +36537,15 @@ function restoreMusic(source = "voiceover") {
     const type = activeDucking.get(source);
     activeDucking.delete(source);
 
-    if (!curr_track || duckingOriginalVolume === null) {
-        return;
-    }
+  if (
+    !curr_track ||
+    duckingOriginalVolume === null ||
+    duckingTrack !== curr_track
+) {
+    duckingOriginalVolume = null;
+    duckingTrack = null;
+    return;
+}
 
     if (activeDucking.size > 0) {
 
@@ -36712,7 +36782,7 @@ function playNewTrackJingle() {
     }
 
     // Restore ducking from previous DJ
-   //  restoreMusic("djVoice");
+    restoreMusic("djVoice");
 
     // No new track? Play music normally
     if (!track?.isNew) {
@@ -36730,10 +36800,30 @@ function playNewTrackJingle() {
 
     const timing = track.jingleTiming || "before";
 
-    console.log(
+    // ========================================
+    // 🎚️ DUCKING ONLY FOR TRACKS 7 AND 8
+    // ========================================
+
+    // JavaScript indexes start at 0
+// Duck ONLY for newJingle track7 and track8
+
+
+
+const allowDucking = [
+    "track7",
+    "track8",
+    "track9"
+
+].includes(track.newJingle);
+    
+
+
+
+console.log(
         "🎙️ NEW MUSIC JINGLE:",
         track.name,
-        timing
+        timing,
+        "Ducking:", allowDucking
     );
 
     // Create DJ introduction
@@ -36755,26 +36845,35 @@ function playNewTrackJingle() {
             return;
         }
 
-        // Only duck when music is playing
+        // Only duck tracks 7 and 8
+        // when music is already playing
         if (
+            allowDucking &&
             timing === "delayed" &&
             curr_track &&
             !curr_track.paused
         ) {
             console.log("🎚️ DJ DUCKING ON");
 
-          //  duckMusic("voiceover", "djVoice");
+            duckMusic("jingle", "djVoice");
         }
     });
 
-const restoreDJ = () => {
+    // ========================================
+    // 🎚️ RESTORE MUSIC
+    // ========================================
 
-    if (request === newTrackJingleRequest) {
-        console.log("🎚️ DJ DUCKING OFF");
+    const restoreDJ = () => {
 
-        // restoreMusic("djVoice");
-    }
-};
+        if (request === newTrackJingleRequest) {
+
+            if (allowDucking) {
+                console.log("🎚️ DJ DUCKING OFF");
+
+                restoreMusic("djVoice");
+            }
+        }
+    };
 
     jingle.addEventListener("ended", restoreDJ);
     jingle.addEventListener("pause", restoreDJ);
@@ -36844,6 +36943,8 @@ const restoreDJ = () => {
         playTrack();
     });
 }
+
+
 
 
 function nextTrack() {
@@ -37343,13 +37444,13 @@ function toggleMute() {
         volume_slider.value = previousVolume;
 
         curr_track.muted = false;
-        curr_track.volume = previousVolume / 100;
+        curr_track.volume = previousVolume / 100;she
 
         document.getElementById("volume-value").textContent =
             "vol " + previousVolume + "%";
 
         document.getElementById("muteBtn").textContent =
-            "🔊";
+            "🔊";cl
     }
 
     updateSpectrumVolume();
