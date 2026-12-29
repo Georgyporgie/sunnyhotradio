@@ -14079,8 +14079,9 @@ timeCategory: "afternoon"
     path: "https://sunnydanceoldies05.netlify.app/Lowrell - Mellow Mellow Right On.mp3",
    timeCategory: "afternoon",
      isNew: true,
-    newJingle: "track5",
- quickfade:true
+    newJingle: "track7",
+     jingleTiming: "delayed",
+quickfade:true
 },
 
 
@@ -14314,8 +14315,9 @@ volumeBoost: 1.00
     path: "https://sunny-dancemusic03.netlify.app/Amerie - 1 Thing.mp3",
            timeCategory: "afternoon",
      isNew: true,
-    newJingle: "track5",
- year:2005
+    newJingle: "track7",
+     jingleTiming: "delayed",
+year:2005
 },
 
 
@@ -14377,8 +14379,9 @@ year: 1981
     path: "https://sunny-dancemusic03.netlify.app/Nelly - Hot In Herre.mp3",
            timeCategory: "afternoon",
     isNew: true,
-    newJingle: "track5",
-  year:2002
+    newJingle: "track7",
+      jingleTiming: "delayed",
+year:2002
 },
 
 
@@ -18518,8 +18521,9 @@ year: 2024
     path: "https://sunnydancemusic04.netlify.app/MK, Burns - Better.mp3",
     timeCategory: "evening",
      isNew: true,
-    newJingle: "track5",
- year: 2022
+    newJingle: "track7",
+     jingleTiming: "delayed",
+year: 2022
 },
 
 
@@ -18686,8 +18690,8 @@ year: 2021
    year:1996,
    volumeBoost: 0.40,
   isNew: true,
-
-    newJingle: "track5"
+    jingleTiming: "delayed",
+    newJingle: "track7"
 },
 
 
@@ -19266,8 +19270,8 @@ year: 2025
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Bebe Rexha - Looking now.mp3",
    isNew: true,
-
-    newJingle: "track5",
+    jingleTiming: "delayed",
+    newJingle: "track9",
  timeCategory: "evening"
 },
 
@@ -19412,8 +19416,8 @@ year: 2025
     path: "https://sunnydancemusic05.netlify.app/Everything But The Girl - Caution To The Wind.mp3",
   timeCategory: "evening",
   isNew: true,
-
-    newJingle: "track5",
+    jingleTiming: "delayed",
+    newJingle: "track9",
 year: 2023
 },
  
@@ -19684,7 +19688,8 @@ playcount: 0
     path: "https://dancemusic09.netlify.app/Dua Lipa - In Love Again.mp3",
     timeCategory: "evening",
         isNew: true,
-    newJingle: "track5",
+    newJingle: "track9",
+    jingleTiming: "delayed",
 volumeBoost: 1.15,
 year: 2020
 },
@@ -19746,8 +19751,8 @@ year: 2023
     path: "https://sunnydancemusic04.netlify.app/B B & Q Band - Starlette (extended version).mp3",
     timeCategory: "evening",
     isNew: true,
-    newJingle: "track6"
-
+    newJingle: "track8",
+    jingleTiming: "delayed"
 },
 
 
@@ -20116,7 +20121,10 @@ volumeBoost: 0.10
     path: "https://sunnydanceoldies03.netlify.app/Sylvester- Dance 1978.mp3",
    timeCategory: "evening",
    year:1978,
-volumeBoost: 0.60
+volumeBoost: 0.60,
+    isNew: true,
+    newJingle: "track3"
+
 },
 
 
@@ -20485,7 +20493,10 @@ year: 2020
     artist: "MFSB  ",
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/MFSB - K-Jee.mp3",
-         timeCategory: "evening"
+         timeCategory: "evening",
+    isNew: true,
+    newJingle: "track9",
+    jingleTiming: "delayed"
 },
 
 
@@ -30976,7 +30987,14 @@ timeCategory: "f afternoon"
 
 
 
-
+{
+     name: "  1 Thing",
+    artist: " Amerie ",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunny-dancemusic03.netlify.app/Amerie - 1 Thing.mp3",
+   timeCategory: "f afternoon",
+year:2005
+},
 
 
 {
@@ -32603,13 +32621,13 @@ isNew: true,
     path: "https://sunnydancemuziek01.netlify.app/Victoria Monet - Juicy (new).mp3",
        isNew: true,
     newJingle: "track1",
-timeCategory: "f evening"
-
+timeCategory: "f evening",
+    jingleTiming: "delayed"
 },
 
 
 {
-    name: "So Good (new)",
+    name: "So Good",
     artist: "Jhene Aiko ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Jhene Aiko - So Good (new).mp3",
@@ -35445,6 +35463,71 @@ quickFade: true,
 ];
 
 
+
+
+function showNewJingleStatistics(tracks) {
+
+    const stats = {};
+    let grandTotalTracks = 0;
+    let grandTotalJingles = 0;
+
+    tracks.forEach(track => {
+
+        const category = track.timeCategory || "Uncategorized";
+
+        if (!stats[category]) {
+            stats[category] = {
+                totalTracks: 0,
+                jingleTracks: 0,
+                jingles: {}
+            };
+        }
+
+        stats[category].totalTracks++;
+        grandTotalTracks++;
+
+        if (track.newJingle) {
+
+            const jingle = track.newJingle;
+
+            stats[category].jingleTracks++;
+
+            stats[category].jingles[jingle] =
+                (stats[category].jingles[jingle] || 0) + 1;
+
+            grandTotalJingles++;
+        }
+    });
+
+    console.log("🎙️ NEW JINGLE STATISTICS PER TIMECATEGORY");
+
+    Object.entries(stats).forEach(([category, data]) => {
+
+        console.group(`📻 ${category}`);
+
+        console.table(
+            Object.entries(data.jingles).map(([jingle, count]) => ({
+                newJingle: jingle,
+                Tracks: count
+            }))
+        );
+
+        console.log("🎵 Total tracks:", data.totalTracks);
+        console.log("🎙️ Tracks with newJingle:", data.jingleTracks);
+        console.log(
+            "🎶 Unique jingles:",
+            Object.keys(data.jingles).length
+        );
+
+        console.groupEnd();
+    });
+
+    console.log("🔥 GRAND TOTALS");
+    console.log("Total tracks:", grandTotalTracks);
+    console.log("Tracks with newJingle:", grandTotalJingles);
+}
+
+showNewJingleStatistics(trackList);
 
 
 
