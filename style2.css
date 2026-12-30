@@ -2507,5 +2507,33 @@ position: relative;
     }
     to {
         box-shadow: 0 0 22px rgba(255, 0, 0, 0.9);
+    }/* 🎙️ SUNNY DANCERADIO - MOBILE MIC FIX */
+
+@media (max-width: 768px) {
+
+    .mic-on-air.active,
+    .mic-live.active {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        width: fit-content;
+        max-width: 100%;
+        box-sizing: border-box;
+
+        padding: 5px 8px;
+        gap: 5px;
+
+        font-size: 10px;
+        letter-spacing: 1px;
+
+        flex-shrink: 0;
+        z-index: 9999;
     }
+
 }
+}
+
+
+
+

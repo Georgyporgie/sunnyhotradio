@@ -33806,16 +33806,76 @@ jingleTiming: "delayed",
 
 
 
+//test
+
+
+
+{
+    name: "    Something (2001)",
+    artist: "Lasgo",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://dancemusic06.netlify.app/Lasgo - Something (2001).mp3",
+    timeCategory: "test",
+       isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track7",
+    jingleTiming: "delayed",
+year:2001
+
+},
 
 
 
 
 
+{
+    name: "   Vibe Like This",
+    artist: "SG Lewis",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
+  timeCategory: "test",
+    isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track7",
+    jingleTiming: "delayed",
+quickFade: true
+
+}, 
+
+{
+    name: "   High  Steppin Hip",
+    artist: "Love Unlimited",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Love Unlimited - High  Steppin Hip.mp3",
+    isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track8",
+    jingleTiming: "delayed",
+  timeCategory: "test"
+}, 
 
 
 
 
 
+{
+    name: "    Put a little love on Me",
+    artist: "Delegation",
+    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
+    path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+
+newJingle: "track8",
+    jingleTiming: "delayed",
+timeCategory: "test"
+
+
+}, 
 
 
 
