@@ -1741,7 +1741,9 @@ part: 8
      isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed",
- timeCategory: "ballads"
+ timeCategory: "ballads",
+micIntro: true,
+micDelay: 2000
 },
 
 
@@ -1800,7 +1802,10 @@ year: 1980,
     newJingle: "track7",
     jingleTiming: "delayed",
 quickFade: true,
-  timeCategory: "ballads"
+  
+micIntro: true,
+micDelay: 2000,
+timeCategory: "ballads"
 
   
 },
@@ -1819,6 +1824,9 @@ timeCategory: "ballads",
       isNew: true,
     newJingle: "track8",
     jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 volumeBoost: 0.10
 
 
@@ -12290,6 +12298,9 @@ year: 2022
   isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 year:2020
 
 },
@@ -12371,6 +12382,9 @@ year:2020
  timeCategory: "morning",
    isNew: true,
     newJingle: "track3",
+
+micIntro: true,
+micDelay: 2000,
 year: 1977,
 volumeBoost: 2.5,
    jingleTiming: "delayed"
@@ -12798,7 +12812,10 @@ volumeBoost: 0.45
     path: "https://sunnyhotradio.com/muziek/oldies07/Slave - Just A Touch (1979).mp3",
        timeCategory: "morning",
   isNew: true,
-    newJingle: "track9",
+    
+micIntro: true,
+micDelay: 2000,
+newJingle: "track9",
     jingleTiming: "delayed",
 quickFade: true,
   year: 1979
@@ -13059,7 +13076,10 @@ year: 1974
       isNew: true,
     newJingle: "track7",
     jingleTiming: "delayed",
- year:1986
+ 
+micIntro: true,
+micDelay: 2000,
+year:1986
 },
 
 
@@ -13076,6 +13096,9 @@ year: 1974
         isNew: true,
     newJingle: "track7",
     jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 timeCategory: " afternoon"
 
   
@@ -13156,6 +13179,9 @@ timeCategory: "afternoon"
        year: 1994,
     newJingle: "track9",
     jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 timeCategory: " afternoon"
 
   
@@ -13250,7 +13276,10 @@ quickFade: true
     volumeBoost: 0.55,
       isNew: true,
     newJingle: "track8",
-    jingleTiming: "delayed"
+   
+micIntro: true,
+micDelay: 2000,
+ jingleTiming: "delayed"
 },
 
 {
@@ -13673,7 +13702,10 @@ year: 2025
 volumeBoost: 0.40,
     isNew: true,
     newJingle: "track8",
-    jingleTiming: "delayed"
+   
+micIntro: true,
+micDelay: 2000,
+ jingleTiming: "delayed"
 },
 
 {
@@ -13916,7 +13948,10 @@ loudnessValue: 0.85 ,
    timeCategory: "afternoon",
     isNew: true,
     newJingle: "track9",
-    jingleTiming: "delayed",
+  
+micIntro: true,
+micDelay: 2000,
+  jingleTiming: "delayed",
 year:1994
 
 },
@@ -14081,6 +14116,9 @@ timeCategory: "afternoon"
      isNew: true,
     newJingle: "track7",
      jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 quickfade:true
 },
 
@@ -14317,6 +14355,9 @@ volumeBoost: 1.00
      isNew: true,
     newJingle: "track7",
      jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 year:2005
 },
 
@@ -14381,6 +14422,9 @@ year: 1981
     isNew: true,
     newJingle: "track7",
       jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 year:2002
 },
 
@@ -18522,7 +18566,10 @@ year: 2024
     timeCategory: "evening",
      isNew: true,
     newJingle: "track7",
-     jingleTiming: "delayed",
+   
+micIntro: true,
+micDelay: 2000,
+  jingleTiming: "delayed",
 year: 2022
 },
 
@@ -18633,6 +18680,9 @@ volumeBoost: 0.50,
     isNew: true,
     newJingle: "track7",
     jingleTiming: "delayed",
+
+micIntro: true,
+micDelay: 2000,
 year:2016
 },
 
@@ -18691,7 +18741,10 @@ year: 2021
    volumeBoost: 0.40,
   isNew: true,
     jingleTiming: "delayed",
-    newJingle: "track7"
+   
+micIntro: true,
+micDelay: 2000,
+ newJingle: "track7"
 },
 
 
@@ -18854,7 +18907,10 @@ year: 2020
     isNew: true,
      newJingle: "track8",
     jingleTiming: "delayed",
- timeCategory: "evening"
+ 
+micIntro: true,
+micDelay: 2000,
+timeCategory: "evening"
 },
 
 
@@ -19247,6 +19303,8 @@ isLoud: true,
   loudnessValue: 0.80,
   isNew: true,
 
+micIntro: true,
+micDelay: 2000,
     newJingle: "track8",
     jingleTiming: "delayed",
 year: 2025
@@ -19270,7 +19328,10 @@ year: 2025
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemuziek01.netlify.app/Bebe Rexha - Looking now.mp3",
    isNew: true,
-    jingleTiming: "delayed",
+    
+micIntro: true,
+micDelay: 2000,
+jingleTiming: "delayed",
     newJingle: "track9",
  timeCategory: "evening"
 },
@@ -19371,7 +19432,10 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/The Spinners - Could It Be I Am Falling In Love.mp3",
     isNew: true,
-       newJingle: "track7",
+      
+micIntro: true,
+micDelay: 2000,
+ newJingle: "track7",
     jingleTiming: "delayed",
   timeCategory: "evening"
 }, 
@@ -19396,7 +19460,10 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Romy - Loveher.mp3",
     isNew: true,
-      jingleTiming: "delayed",
+      
+micIntro: true,
+micDelay: 2000,
+jingleTiming: "delayed",
  newJingle: "track8",
   timeCategory: "evening"
 }, 
@@ -19416,7 +19483,10 @@ year: 2025
     path: "https://sunnydancemusic05.netlify.app/Everything But The Girl - Caution To The Wind.mp3",
   timeCategory: "evening",
   isNew: true,
-    jingleTiming: "delayed",
+    
+micIntro: true,
+micDelay: 2000,
+jingleTiming: "delayed",
     newJingle: "track9",
 year: 2023
 },
@@ -19687,7 +19757,10 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Dua Lipa - In Love Again.mp3",
     timeCategory: "evening",
-        isNew: true,
+      
+micIntro: true,
+micDelay: 2000,
+  isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed",
 volumeBoost: 1.15,
@@ -19750,7 +19823,10 @@ year: 2023
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/B B & Q Band - Starlette (extended version).mp3",
     timeCategory: "evening",
-    isNew: true,
+  
+micIntro: true,
+micDelay: 2000,
+  isNew: true,
     newJingle: "track8",
     jingleTiming: "delayed"
 },
@@ -20494,7 +20570,9 @@ year: 2020
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies05.netlify.app/MFSB - K-Jee.mp3",
          timeCategory: "evening",
-    isNew: true,
+    micIntro: true,
+micDelay: 2000,
+isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed"
 },
@@ -30245,7 +30323,9 @@ timeCategory: "evening-late"
     path: "https://sunnylounge01.netlify.app/Laufey - Madwoman.mp3",
     year: 2026,
     timeCategory: "f afternoon",
-    isNew: true,
+   micIntro: true,
+micDelay: 2000,
+ isNew: true,
     newJingle: "track8",
     jingleTiming: "delayed"
 },
@@ -30527,7 +30607,9 @@ year: 2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic02.netlify.app/Bebe Rexha - Free love.mp3",
          timeCategory: "f afternoon",
-         isNew: true,
+       micIntro: true,
+micDelay: 2000,
+  isNew: true,
     newJingle: "track7",
 jingleTiming: "delayed",
 year: 2020
@@ -30557,7 +30639,8 @@ year: 2026,
     path: "https://sunnydance25.netlify.app/Lola Young - One Thing.mp3",
 year: 2023,
     timeCategory: " f afternoon",
-
+micIntro: true,
+micDelay: 2000,
 
 isNew: true,
 newJingle: "track8",
@@ -30700,7 +30783,10 @@ year: 2026
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms  (new).mp3",
         timeCategory: "f afternoon",
           dateAdded: "2026-25-10",
-  isNew: true,
+ micIntro: true,
+micDelay: 2000,
+
+ isNew: true,
 jingleTiming: "delayed",
 year: 2026,
     newJingle: "track1"
@@ -30715,7 +30801,9 @@ year: 2026,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic06.netlify.app/The Cannons - Loving You.mp3",
        year: 2025,
-         isNew: true,
+      micIntro: true,
+micDelay: 2000,
+   isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed",
 timeCategory: "f afternoon"
@@ -30840,7 +30928,8 @@ timeCategory: "f afternoon"
     path: "https://dancemusic09.netlify.app/Armin Van Buuren - This Is What It Feels Like (2013).mp3",
        timeCategory: "f afternoon",
   year: 2013,
-
+micIntro: true,
+micDelay: 2000,
 isNew: true,
 newJingle: "track7",
 jingleTiming: "delayed"
@@ -30876,7 +30965,8 @@ year: 1983
     path: "https://dancemusic09.netlify.app/Celeda - Music Is The Answer (1998).mp3",
        timeCategory: "f afternoon",
   year: 1998,
-
+micIntro: true,
+micDelay: 2000,
 isNew: true,
 newJingle: "track8",
 jingleTiming: "delayed"
@@ -31028,7 +31118,8 @@ year: 1976,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Jennifer Lopez - Allright.mp3",
        timeCategory: "f afternoon",
-
+micIntro: true,
+micDelay: 2000,
 isNew: true,
 newJingle: "track8",
 jingleTiming: "delayed",
@@ -34211,7 +34302,9 @@ year: 1982
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Love Unlimited - High  Steppin Hip.mp3",
     isNew: true,
-    newJingle: "track8",
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track8",
     jingleTiming: "delayed",
   timeCategory: "f evening-late"
 }, 
@@ -34969,7 +35062,10 @@ quickFade: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
       isNew: true,
-    newJingle: "track8",
+    micIntro: true,
+micDelay: 2000,
+
+newJingle: "track8",
     jingleTiming: "delayed",
 timeCategory: "f evening-late"
 
@@ -35129,7 +35225,9 @@ timeCategory: "f evening-late"
     path: "https://sunnydance25.netlify.app/SG Lewis - Vibe Like Thiss.mp3",
   timeCategory: "f evening-late",
     isNew: true,
-    newJingle: "track7",
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track7",
     jingleTiming: "delayed",
 quickFade: true
 
@@ -35144,7 +35242,9 @@ quickFade: true
     path: "https://dancemusic06.netlify.app/Lasgo - Something (2001).mp3",
     timeCategory: "f evening-late",
        isNew: true,
-    newJingle: "track7",
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track7",
     jingleTiming: "delayed",
 year:2001
 
@@ -35233,7 +35333,9 @@ timeCategory: "f afternoon"
     path: "https://sunnydancemusic07.netlify.app/Zara Larsson - Midnight Sun.mp3",
     isLoud: true,          
     isNew: true,
-    newJingle: "track8",
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track8",
     jingleTiming: "delayed",
   loudnessValue: 0.80,
 timeCategory: "f evening-late",
@@ -35418,7 +35520,11 @@ isLoud: true,
 quickFade: true,
     isNew: true,
     newJingle: "track8",
-    jingleTiming: "delayed"
+    jingleTiming: "delayed",
+micIntro: true,
+micDelay: 2000
+
+
 },
 
 
@@ -36849,7 +36955,13 @@ function attachTrackEvents(curr_track, index) {
 
 
 
-
+const micVoices = [
+    "muziek/jingles/still love this song.mp3",
+    "muziek/jingles/microfoon never forget.mp3",
+    "muziek/jingles/Microfoon standaard.mp3",
+    "muziek/jingles/microfoon great tune.mp3",
+    "muziek/jingles/microfoon here we go.mp3"
+];
 
 
 
@@ -36863,178 +36975,190 @@ function playNewTrackJingle() {
     const request = ++newTrackJingleRequest;
     const track = scheduledMp3Files[track_index];
 
-    // Cancel previous delayed jingle
+    // ========================================
+    // CANCEL PREVIOUS ANNOUNCEMENT
+    // ========================================
+
     clearTimeout(newTrackJingleTimer);
     newTrackJingleTimer = null;
 
-    // Stop previous jingle
     if (activeNewTrackJingle) {
         activeNewTrackJingle.pause();
         activeNewTrackJingle = null;
     }
 
-    // Restore ducking from previous DJ
+    hideMicOnAir();
     restoreMusic("djVoice");
 
-    // No new track? Play music normally
-    if (!track?.isNew) {
+    if (!track) {
         playTrack();
         return;
     }
 
-    const jingleUrl = newTrackJingles[track.newJingle];
+    // ========================================
+    // CHOOSE ONE ANNOUNCEMENT
+    // ========================================
 
-    // No matching jingle? Play music normally
-    if (!jingleUrl) {
+    const hasMicIntro = Boolean(track.micIntro);
+
+    const hasNewJingle = Boolean(
+        track.isNew &&
+        track.newJingle &&
+        newTrackJingles[track.newJingle]
+    );
+
+    const availableMicVoices =
+        typeof micVoices !== "undefined" &&
+        Array.isArray(micVoices)
+            ? micVoices.filter(Boolean)
+            : [];
+
+    let announcementUrl = null;
+    let isMic = false;
+
+    if (hasMicIntro && availableMicVoices.length) {
+
+        // Select ONE random microphone recording
+        announcementUrl = availableMicVoices[
+            Math.floor(Math.random() * availableMicVoices.length)
+        ];
+
+        isMic = true;
+
+    } else if (hasNewJingle) {
+
+        // Fall back to the original newJingle
+        announcementUrl = newTrackJingles[track.newJingle];
+    }
+
+    if (!announcementUrl) {
         playTrack();
         return;
     }
 
     const timing = track.jingleTiming || "before";
 
-    // ========================================
-    // 🎚️ DUCKING ONLY FOR TRACKS 7 AND 8
-    // ========================================
+    const allowDucking = isMic || [
+        "track7",
+        "track8",
+        "track9"
+    ].includes(track.newJingle);
 
-    // JavaScript indexes start at 0
-// Duck ONLY for newJingle track7 and track8
-
-
-
-const allowDucking = [
-    "track7",
-    "track8",
-    "track9"
-
-].includes(track.newJingle);
-    
-
-
-
-console.log(
-        "🎙️ NEW MUSIC JINGLE:",
-        track.name,
-        timing,
-        "Ducking:", allowDucking
+    console.log(
+        "🎙️ SELECTED ANNOUNCEMENT:",
+        announcementUrl,
+        "Type:", isMic ? "MIC" : "NEW JINGLE",
+        "Timing:", timing
     );
 
-    // Create DJ introduction
-    const jingle = new Audio(jingleUrl);
-
-    activeNewTrackJingle = jingle;
-    jingle.muted = radioMuted;
-
     // ========================================
-    // 🎚️ DJ DUCKING
+    // CREATE ANNOUNCEMENT AUDIO
     // ========================================
 
-    jingle.addEventListener("playing", () => {
+    const voice = new Audio(announcementUrl);
+
+    activeNewTrackJingle = voice;
+    voice.muted = radioMuted;
+
+    let finished = false;
+
+    function finishAnnouncement() {
+
+        if (finished) return;
+        finished = true;
+
+        if (request !== newTrackJingleRequest) return;
+
+        if (isMic) {
+            hideMicOnAir();
+        }
+
+        restoreMusic("djVoice");
+
+        if (activeNewTrackJingle === voice) {
+            activeNewTrackJingle = null;
+        }
+
+        // Before-jingle: start music afterward
+        if (timing !== "delayed") {
+            playTrack();
+        }
+    }
+
+    // ========================================
+    // PLAYBACK EVENTS
+    // ========================================
+
+    voice.addEventListener("playing", () => {
 
         if (
             request !== newTrackJingleRequest ||
-            activeNewTrackJingle !== jingle
-        ) {
-            return;
+            activeNewTrackJingle !== voice
+        ) return;
+
+        if (isMic) {
+            showMicOnAir();
         }
 
-        // Only duck tracks 7 and 8
-        // when music is already playing
         if (
             allowDucking &&
             timing === "delayed" &&
             curr_track &&
             !curr_track.paused
         ) {
-            console.log("🎚️ DJ DUCKING ON");
-
             duckMusic("jingle", "djVoice");
         }
     });
 
+    voice.addEventListener("ended", finishAnnouncement, {
+        once: true
+    });
+
+    voice.addEventListener("error", finishAnnouncement, {
+        once: true
+    });
+
+    function startAnnouncement() {
+
+        if (request !== newTrackJingleRequest) return;
+
+        voice.play().catch(error => {
+            console.error("🎙️ Announcement failed:", error);
+            finishAnnouncement();
+        });
+    }
+
     // ========================================
-    // 🎚️ RESTORE MUSIC
-    // ========================================
-
-    const restoreDJ = () => {
-
-        if (request === newTrackJingleRequest) {
-
-            if (allowDucking) {
-                console.log("🎚️ DJ DUCKING OFF");
-
-                restoreMusic("djVoice");
-            }
-        }
-    };
-
-    jingle.addEventListener("ended", restoreDJ);
-    jingle.addEventListener("pause", restoreDJ);
-
-    // ========================================
-    // 🎵 DELAYED JINGLE
+    // DELAYED ANNOUNCEMENT
     // ========================================
 
     if (timing === "delayed") {
 
-        // Start music immediately
         playTrack();
 
-        // DJ starts 3 seconds later
+        const delay = isMic
+            ? Math.max(0, Number(track.micDelay) || 0)
+            : 3000;
+
         newTrackJingleTimer = setTimeout(() => {
 
             if (request !== newTrackJingleRequest) return;
             if (!curr_track || curr_track.paused) return;
 
-            jingle.play().catch(err => {
-                console.error("DJ playback failed:", err);
-                restoreDJ();
-            });
+            startAnnouncement();
 
-        }, 3000);
-
-        jingle.addEventListener("ended", () => {
-
-            if (activeNewTrackJingle === jingle) {
-                activeNewTrackJingle = null;
-            }
-
-        }, { once: true });
+        }, delay);
 
         return;
     }
 
     // ========================================
-    // 🎙️ BEFORE JINGLE
+    // BEFORE ANNOUNCEMENT
     // ========================================
 
-    // DJ introduction plays before music
-    jingle.addEventListener("ended", () => {
-
-        if (request !== newTrackJingleRequest) return;
-
-        if (activeNewTrackJingle === jingle) {
-            activeNewTrackJingle = null;
-        }
-
-        console.log("🎵 DJ finished. Starting music.");
-
-        playTrack();
-
-    }, { once: true });
-
-    jingle.play().catch(err => {
-
-        console.error("DJ introduction failed:", err);
-
-        if (request !== newTrackJingleRequest) return;
-
-        if (activeNewTrackJingle === jingle) {
-            activeNewTrackJingle = null;
-        }
-
-        playTrack();
-    });
+    startAnnouncement();
 }
+
 
 
 
@@ -37547,3 +37671,17 @@ function toggleMute() {
 
     updateSpectrumVolume();
 }
+
+
+
+
+function showMicOnAir() {
+    document.getElementById("micOnAir")?.classList.add("active");
+}
+
+function hideMicOnAir() {
+    document.getElementById("micOnAir")?.classList.remove("active");
+}
+
+
+

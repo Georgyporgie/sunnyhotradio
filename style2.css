@@ -751,7 +751,7 @@ width: 355px; height: 370px;
 .ham  {    width: 40px;  height: 40px; filter: brightness(110%) saturate(110%) contrast(110%) opacity(70%); transform: rotate(0deg); z-index: -200; margin-bottom: -11px; margin-right: 4px;margin-top: -10px; color: white;
 }
 
-#logo  {    width: 120px;  height: 90px;filter:opacity (70%); transform: rotate(0deg); z-index: 0; margin-top: -20px;margin-bottom: -20px;margin-left: 8px;  border-radius: 5px;
+#logo  {    width: 120px;  height: 90px;filter:opacity (70%); transform: rotate(0deg);  margin-top: -20px;margin-bottom: -20px;margin-left: 8px;  border-radius: 5px;
 }
 
 
@@ -2437,4 +2437,75 @@ position: relative;
     0 0 5px #ff4444,
     0 0 10px #ff4444,
     0 0 20px #ff4444;
+}
+
+
+
+.mic-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+
+    background: #220000;
+    color: #ff4545;
+
+    border: 1px solid #ff3030;
+    border-radius: 8px;
+
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.mic-live.active {
+    opacity: 1;
+    visibility: visible;
+    animation: micGlow 1.5s infinite alternate;
+}
+
+@keyframes micGlow {
+    from {
+        box-shadow: 0 0 8px rgba(255, 0, 0, 0.4);
+    }
+    to {
+        box-shadow: 0 0 25px rgba(255, 0, 0, 0.9);
+    }
+}
+
+/* 🎙️ SUNNY MIC ON AIR */
+.mic-on-air {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    padding: 8px 16px;
+    border: 1px solid #ffd700;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #750000, #d00000);
+    color: #fff;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.mic-on-air.active {
+    display: flex;
+    animation: micGlow 1.5s infinite alternate;
+}
+
+@keyframes micGlow {
+    from {
+        box-shadow: 0 0 8px rgba(255, 0, 0, 0.4);
+    }
+    to {
+        box-shadow: 0 0 22px rgba(255, 0, 0, 0.9);
+    }
 }
