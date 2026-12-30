@@ -2440,6 +2440,10 @@ position: relative;
 }
 
 
+/* ========================================
+/* ========================================
+   🎙️ SUNNY DANCERADIO - MIC LIVE
+======================================== */
 
 .mic-live {
     display: inline-flex;
@@ -2461,6 +2465,7 @@ position: relative;
 
     opacity: 0;
     visibility: hidden;
+
     transition: opacity 0.4s ease, visibility 0.4s ease;
 }
 
@@ -2470,29 +2475,29 @@ position: relative;
     animation: micGlow 1.5s infinite alternate;
 }
 
-@keyframes micGlow {
-    from {
-        box-shadow: 0 0 8px rgba(255, 0, 0, 0.4);
-    }
-    to {
-        box-shadow: 0 0 25px rgba(255, 0, 0, 0.9);
-    }
-}
 
-/* 🎙️ SUNNY MIC ON AIR */
+/* ========================================
+   🎙️ SUNNY DANCERADIO - MIC ON AIR
+======================================== */
+
 .mic-on-air {
     display: none;
     align-items: center;
     gap: 8px;
+
     width: fit-content;
     padding: 8px 16px;
+
     border: 1px solid #ffd700;
     border-radius: 8px;
+
     background: linear-gradient(135deg, #750000, #d00000);
     color: #fff;
+
     font-weight: bold;
     font-size: 13px;
     letter-spacing: 2px;
+
     box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
 }
 
@@ -2501,13 +2506,27 @@ position: relative;
     animation: micGlow 1.5s infinite alternate;
 }
 
+
+/* ========================================
+   🔴 MICROPHONE GLOW ANIMATION
+======================================== */
+
 @keyframes micGlow {
+
     from {
         box-shadow: 0 0 8px rgba(255, 0, 0, 0.4);
     }
+
     to {
         box-shadow: 0 0 22px rgba(255, 0, 0, 0.9);
-    }/* 🎙️ SUNNY DANCERADIO - MOBILE MIC FIX */
+    }
+
+}
+
+
+/* ========================================
+   📱 SUNNY DANCERADIO - MOBILE MIC FIX
+======================================== */
 
 @media (max-width: 768px) {
 
@@ -2531,9 +2550,22 @@ position: relative;
         z-index: 9999;
     }
 
+    /* 🎙️ Center MIC ON AIR on mobile */
+
+    #micOnAir.active {
+        display: flex;
+        position: relative;
+
+        width: max-content;
+        max-width: 90%;
+
+        margin: 12px auto;
+        clear: both;
+
+        padding: 6px 10px;
+        font-size: 11px;
+
+        z-index: 9999;
+    }
+
 }
-}
-
-
-
-
