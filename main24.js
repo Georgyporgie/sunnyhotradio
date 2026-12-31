@@ -8203,7 +8203,7 @@ volumeBoost: 1.0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies02.netlify.app/Gat Decor - Passion.mp3",
     timeCategory: "nineties",
-     volumeBoost: 1.35,
+     volumeBoost: 3.35,
    year:1992
 },
 
@@ -21429,7 +21429,7 @@ volumeBoost: 2.0
        isNew: true,
 
     newJingle: "track5",
-volumeBoost: 2.35,
+volumeBoost: 3.35,
    year:1992
  
 },
