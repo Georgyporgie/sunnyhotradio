@@ -2554,18 +2554,17 @@ position: relative;
 
     #micOnAir.active {
         display: flex;
-        position: relative;
+display: block;
 
         width: max-content;
         max-width: 90%;
 
-        margin: 12px auto;
+        margin: 52px auto;
         clear: both;
 
         padding: 6px 10px;
         font-size: 11px;
 
-        z-index: 9999;
     }
 
 }
