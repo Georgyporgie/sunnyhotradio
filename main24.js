@@ -14334,7 +14334,9 @@ year:2025
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Kool & The Gang -  Fresh.mp3",
            timeCategory: "afternoon",
-   isNew: true,
+ micIntro: true,
+micDelay: 2000,
+  isNew: true,
     newJingle: "track5",
 volumeBoost: 1.00
 },
@@ -18112,7 +18114,7 @@ year:2026
     path: "https://sunny-dancemusic03.netlify.app/Miley Cirus - Bass Persuades (new).mp3",
           volumeBoost:0.30,  
 timeCategory: "afternoon",
-
+       jingleTiming: "delayed",
     isNew: true,
     newJingle: "track1",
 year:2026
