@@ -2552,9 +2552,9 @@ position: relative;
 
     /* 🎙️ Center MIC ON AIR on mobile */
 
-    #micOnAir.active {
-        display: flex;
-display: block;
+display: flex;
+align-items: center;
+justify-content: center;
 
         width: max-content;
         max-width: 90%;
