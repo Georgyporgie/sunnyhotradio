@@ -1921,7 +1921,8 @@ volumeBoost: 0.10
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies09.netlify.app/Herb Alpert - Rise.mp3",
        isNew: true,
-    newJingle: "track9",
+    
+newJingle: "track9",
     jingleTiming: "delayed",
 timeCategory: "ballads",
 volumeBoost: 3.5
@@ -4181,7 +4182,9 @@ volumeBoost: 1.50
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Jimmy Bo Horne - Spank (1979).mp3",
 timeCategory: "seventies",
-     quickFade: true,
+   
+    jingleTiming: "delayed",
+ quickFade: true,
     volumeBoost: 0.25,
   isNew: true,
     newJingle: "track7"
@@ -5281,7 +5284,7 @@ part: 4
     path: "https://soulfullforever.netlify.app/Dan Hartman - Instant replay.mp3",
         timeCategory: "soulshow",
      quickFade: true,
-    volumeBoost:2.50,
+    volumeBoost:4.50,
 part: 10
 },
 
@@ -10388,7 +10391,9 @@ timeCategory: "morning",
    playcount: 0,
 timeCategory: "morning",
   volumeBoost: 0.40,
-   isNew: true,
+micDelay: 2000,
+    jingleTiming: "delayed",
+ isNew: true,
     newJingle: "track6",
 year: 1997
 },
@@ -13126,7 +13131,8 @@ timeCategory: " afternoon"
     path: "https://jazzmusic05.netlify.app/Spank 69.mp3",
         timeCategory: " afternoon",
     quickFade: true,
-      isLoud: true,          
+     micDelay: 2000,
+ isLoud: true,          
   loudnessValue: 0.80,
 year: 1981,
     isNew: true,
@@ -13288,7 +13294,7 @@ micDelay: 2000,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydance25.netlify.app/Nick Straker bamd - Straight Ahead  (maxi).mp3",
 year: 1982,
-   
+   micDelay: 2000,
  timeCategory: "afternoon",
   isNew: true,
     newJingle: "track6"
@@ -13373,7 +13379,9 @@ year: 2022
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
       timeCategory: "afternoon",
-  isNew: true,
+      jingleTiming: "delayed",
+micDelay: 2000,
+isNew: true,
     newJingle: "track6",
 year:2023
 },
@@ -13561,8 +13569,10 @@ year:2024
     path: "https://sunnydancemusic05.netlify.app/Charlotte Day Wilson - Fever.mp3",
    timeCategory: "afternoon",
 year: 2023,
-  isNew: true,
-    newJingle: "track6"
+     jingleTiming: "delayed",
+ isNew: true,
+    micDelay: 2000,
+newJingle: "track6"
 },
 
 
@@ -13946,7 +13956,8 @@ loudnessValue: 0.85 ,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies08.netlify.app/Warren G - Regulate.mp3",
    timeCategory: "afternoon",
-    isNew: true,
+       jingleTiming: "delayed",
+ isNew: true,
     newJingle: "track9",
   
 micIntro: true,
@@ -19239,7 +19250,7 @@ year: 2021
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Rose Gray - Promise Me.mp3",
     isNew: true,
-
+micDelay: 2000,
     newJingle: "track7",
     jingleTiming: "delayed",
  timeCategory: "evening"
@@ -25517,7 +25528,8 @@ year: 2026
        isNew: true,
     newJingle: "track8",
 year:1984,
- quickFade: true
+ micDelay: 2000,
+quickFade: true
  
 },
 
@@ -25863,7 +25875,8 @@ volumeBoost: 0.25
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Stephanie Mills - The Medicine Song.mp3",
   timeCategory: " evening-late",
-    isNew: true,
+    micDelay: 2000,
+isNew: true,
     newJingle: "track8",
 volumeBoost: 2.25,
 year: 1984
@@ -26783,7 +26796,8 @@ timeCategory: "evening-late"
     path: "https://sunnylounge01.netlify.app/Lil Louis - French Kiss.mp3",
     timeCategory: "evening-late",
      quickFade: true,
-        isNew: true,
+     
+  isNew: true,
     newJingle: "track8",
  quickFade: true,
     volumeBoost: 0.25
@@ -30360,7 +30374,7 @@ micDelay: 2000,
 },
 
 
-
+/*
 
 
 {
@@ -30375,7 +30389,7 @@ volumeBoost: 0.65
 
 
 
-
+*/
 
 
 
@@ -30389,9 +30403,13 @@ volumeBoost: 0.65
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/audio/Elderbrook - Lost In The View (new).mp3",
     timeCategory: "f afternoon",
-     isNew: true,
-    newJingle: "track2",
- jingleTiming: "delayed"
+
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track2",
+    jingleTiming: "delayed"
    
 
 
@@ -30434,8 +30452,12 @@ volumeBoost: 0.65
       timeCategory: "f afternoon",
 year:2026,
 
-  isNew: true,
-    newJingle: "track2",
+
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track2",
     jingleTiming: "delayed"
 },
   
@@ -30480,9 +30502,13 @@ year:2026,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Rick Astley - Never Gonna Give.mp3",
         timeCategory: "f afternoon",
-        isNew: true,
-    newJingle: "track9",
-jingleTiming: "delayed",
+
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track9",
+    jingleTiming: "delayed",
 quickFade: true
 
 
@@ -30626,9 +30652,12 @@ year: 2020
     path: "https://sunnydance25.netlify.app/Bebe Rexha - Nobody is There (new).mp3",
 year: 2026,
     timeCategory: " f afternoon",
-  isNew: true,
 
-    newJingle: "track2",
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track2",
     jingleTiming: "delayed"
 }, 
 
@@ -30660,7 +30689,8 @@ jingleTiming: "delayed"
     path: "https://sunnydance25.netlify.app/Vance Joy - Riptide vlboost.mp3",
 year: 2023,
     timeCategory: " f afternoon",
-
+micIntro: true,
+micDelay: 2000,
 isNew: true,
 newJingle: "track7",
 jingleTiming: "delayed"
@@ -32028,8 +32058,11 @@ year: 1977,
  timeCategory: "f evening",
      isLoud: true,
 loudnessValue: 0.80,
-    isNew: true,
-    newJingle: "track5"
+     isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track7",
+    jingleTiming: "delayed"
 },
 
 
@@ -32040,6 +32073,13 @@ loudnessValue: 0.80,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Level 42 - Love Games (maxi).mp3",
     timeCategory: "f evening",
+
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track9",
+    jingleTiming: "delayed",
 year: 1981
 },
 
@@ -32050,8 +32090,13 @@ year: 1981
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/David Guetta - Titanium feat. Sia (2001).mp3",
        timeCategory: "f evening",
+
+
       isNew: true,
-    newJingle: "track5",
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track8",
+    jingleTiming: "delayed",
   isLoud: true,          
   loudnessValue: 0.80,
 year: 2001
@@ -32065,7 +32110,14 @@ year: 2001
     artist: "Jam & Spoon",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://dancemusic09.netlify.app/Jam & Spoon - Stella (1992).mp3",
-       timeCategory: "f evening",
+   
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track6",
+    jingleTiming: "delayed",
+    timeCategory: "f evening",
  volumeBoost: 2.0,
  year: 1992
 },
@@ -32114,7 +32166,14 @@ volumeBoost:3.50
     artist: "Felix ",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://jazzmusic05.netlify.app/Felix - Don t You Want Me (1992).mp3",
-      timeCategory: "f evening",
+      
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track9",
+    jingleTiming: "delayed",
+timeCategory: "f evening",
 volumeBoost: 0.40 ,
 year: 1992
 },
@@ -32160,7 +32219,7 @@ year: 2026
     path: "https://soulfullforever.netlify.app/Dan Hartman - Instant replay.mp3",
         timeCategory: "f evening",
      quickFade: true,
-    volumeBoost:2.50
+    volumeBoost:4.50
 
 },
 
@@ -32181,8 +32240,11 @@ year: 2026
     path: "https://sunnydancemusic05.netlify.app/Darius - Cherie.mp3",
     timeCategory: "f evening",
    year:2022,
-    isNew: true,
-    newJingle: "track5"
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track6",
+    jingleTiming: "delayed"
 
 },
 
@@ -32226,9 +32288,13 @@ year: 2023,
     path: "https://sunnydance25.netlify.app/Cher - The Music s No Good (new).mp3",
 year: 2026,
     timeCategory: "f evening",
-  isNew: true,
 
-    newJingle: "track1"
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track1",
+    jingleTiming: "delayed"
 }, 
 
 
@@ -32386,7 +32452,14 @@ year: 2026
     artist: "Kid Frost",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/muziek/oldies07/Kid Frost - La Raza 1.mp3",
-  timeCategory: "f evening",
+  
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track7",
+    jingleTiming: "delayed",
+timeCategory: "f evening",
 year: 1990
 },
 
@@ -32442,9 +32515,15 @@ timeCategory: "f evening"
     path: "https://danceoldies10.netlify.app/Rose Gray - Club To Your Arms  (new).mp3",
         timeCategory: "f evening",
      year: 2026,
-  isNew: true,
 
-    newJingle: "track1"
+
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track1",
+    jingleTiming: "delayed"
+
 },
 
 
