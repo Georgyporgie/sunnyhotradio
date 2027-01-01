@@ -1743,7 +1743,7 @@ part: 8
     jingleTiming: "delayed",
  timeCategory: "ballads",
 micIntro: true,
-micDelay: 2000
+micDelay: 4000
 },
 
 
@@ -1804,7 +1804,7 @@ year: 1980,
 quickFade: true,
   
 micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 timeCategory: "ballads"
 
   
@@ -10391,7 +10391,7 @@ timeCategory: "morning",
    playcount: 0,
 timeCategory: "morning",
   volumeBoost: 0.40,
-micDelay: 2000,
+micDelay: 5000,
     jingleTiming: "delayed",
  isNew: true,
     newJingle: "track6",
@@ -12389,7 +12389,7 @@ year:2020
     newJingle: "track3",
 
 micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 year: 1977,
 volumeBoost: 2.5,
    jingleTiming: "delayed"
@@ -12819,7 +12819,7 @@ volumeBoost: 0.45
   isNew: true,
     
 micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 newJingle: "track9",
     jingleTiming: "delayed",
 quickFade: true,
@@ -13103,7 +13103,7 @@ year:1986
     jingleTiming: "delayed",
 
 micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
 timeCategory: " afternoon"
 
   
@@ -13131,7 +13131,7 @@ timeCategory: " afternoon"
     path: "https://jazzmusic05.netlify.app/Spank 69.mp3",
         timeCategory: " afternoon",
     quickFade: true,
-     micDelay: 2000,
+     micDelay: 4000,
  isLoud: true,          
   loudnessValue: 0.80,
 year: 1981,
@@ -13284,7 +13284,7 @@ quickFade: true
     newJingle: "track8",
    
 micIntro: true,
-micDelay: 2000,
+micDelay: 6000,
  jingleTiming: "delayed"
 },
 
@@ -13380,7 +13380,7 @@ year: 2022
     path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
       timeCategory: "afternoon",
       jingleTiming: "delayed",
-micDelay: 2000,
+micDelay: 3000,
 isNew: true,
     newJingle: "track6",
 year:2023
@@ -13714,7 +13714,7 @@ volumeBoost: 0.40,
     newJingle: "track8",
    
 micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
  jingleTiming: "delayed"
 },
 
@@ -14129,7 +14129,7 @@ timeCategory: "afternoon"
      jingleTiming: "delayed",
 
 micIntro: true,
-micDelay: 2000,
+micDelay: 6000,
 quickfade:true
 },
 
@@ -14346,7 +14346,7 @@ year:2025
     path: "https://sunnydanceoldies08.netlify.app/Kool & The Gang -  Fresh.mp3",
            timeCategory: "afternoon",
  micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
   isNew: true,
     newJingle: "track5",
 volumeBoost: 1.00
@@ -14370,7 +14370,7 @@ volumeBoost: 1.00
      jingleTiming: "delayed",
 
 micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
 year:2005
 },
 
@@ -14734,7 +14734,8 @@ playcount: 0
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyhotradio.com/audio/Elderbrook - Lost In The View (new).mp3",
     timeCategory: "afternoon",
-     isNew: true,
+        dateAdded: "2026-25-10",
+ isNew: true,
     newJingle: "track2"
 
 
@@ -14751,7 +14752,7 @@ playcount: 0
     path: "https://sunnyhotradio.com/audio/Lisa - Tarantino (new).mp3",
     timeCategory: "afternoon",
   isNew: true,
-
+    dateAdded: "2026-25-10",
     newJingle: "track1"
    
 
@@ -15831,7 +15832,7 @@ year:2006
 year: 2026,
     timeCategory: " afternoon",
   isNew: true,
-
+    dateAdded: "2026-15-06",
     newJingle: "track2"
 
 }, 
@@ -16583,7 +16584,7 @@ volumeBoost: 2.0,
     path: "https://jazzmusic05.netlify.app/Leon Bridges - Talk It Over (new).mp3",
       timeCategory: "afternoon",
 year:2026,
-
+    dateAdded: "2026-25-08",
   isNew: true,
 
     newJingle: "track2"  
@@ -17054,7 +17055,8 @@ year: 1982
     artist: "Taylor Swift ",
     image: "https://i.ibb.co/nMW5jgc/jazzdivas.png",
     path: "https://danceoldies10.netlify.app/Taylor Swift - Patient Zero (new).mp3",
-     isNew: true,
+       dateAdded: "2026-25-10",
+  isNew: true,
     newJingle: "track2",
    timeCategory: "afternoon"
 
@@ -17424,7 +17426,8 @@ year: 2023
     artist: " Tinashe",
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://danceoldies10.netlify.app/Tinashe - Pillow Fight (new).mp3",
-    timeCategory: "afternoon",
+       dateAdded: "2026-25-09",
+ timeCategory: "afternoon",
     isNew: true,
     newJingle: "track2"
 },
@@ -17437,6 +17440,7 @@ year: 2023
    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunny-dancemusic03.netlify.app/Calvin Harris - Satisfy (new).mp3",
             timeCategory: "afternoon",
+    dateAdded: "2026-25-07",
 year: 2026,
   isNew: true,
     newJingle: "track2"
@@ -18581,7 +18585,7 @@ year: 2024
     newJingle: "track7",
    
 micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
   jingleTiming: "delayed",
 year: 2022
 },
@@ -18695,7 +18699,7 @@ volumeBoost: 0.50,
     jingleTiming: "delayed",
 
 micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 year:2016
 },
 
@@ -19250,7 +19254,7 @@ year: 2021
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Rose Gray - Promise Me.mp3",
     isNew: true,
-micDelay: 2000,
+micDelay: 3000,
     newJingle: "track7",
     jingleTiming: "delayed",
  timeCategory: "evening"
@@ -19317,7 +19321,7 @@ isLoud: true,
   isNew: true,
 
 micIntro: true,
-micDelay: 2000,
+micDelay: 7000,
     newJingle: "track8",
     jingleTiming: "delayed",
 year: 2025
@@ -19343,7 +19347,7 @@ year: 2025
    isNew: true,
     
 micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
 jingleTiming: "delayed",
     newJingle: "track9",
  timeCategory: "evening"
@@ -19475,7 +19479,7 @@ micDelay: 2000,
     isNew: true,
       
 micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 jingleTiming: "delayed",
  newJingle: "track8",
   timeCategory: "evening"
@@ -19772,7 +19776,7 @@ playcount: 0
     timeCategory: "evening",
       
 micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
   isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed",
@@ -20584,7 +20588,7 @@ year: 2020
     path: "https://sunnydanceoldies05.netlify.app/MFSB - K-Jee.mp3",
          timeCategory: "evening",
     micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed"
@@ -25528,7 +25532,7 @@ year: 2026
        isNew: true,
     newJingle: "track8",
 year:1984,
- micDelay: 2000,
+ micDelay: 7000,
 quickFade: true
  
 },
@@ -25875,7 +25879,7 @@ volumeBoost: 0.25
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydanceoldies08.netlify.app/Stephanie Mills - The Medicine Song.mp3",
   timeCategory: " evening-late",
-    micDelay: 2000,
+    micDelay: 4000,
 isNew: true,
     newJingle: "track8",
 volumeBoost: 2.25,
@@ -30407,7 +30411,7 @@ volumeBoost: 0.65
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
 newJingle: "track2",
     jingleTiming: "delayed"
    
@@ -30506,7 +30510,7 @@ newJingle: "track2",
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
 newJingle: "track9",
     jingleTiming: "delayed",
 quickFade: true
@@ -30656,7 +30660,7 @@ year: 2026,
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 6000,
 newJingle: "track2",
     jingleTiming: "delayed"
 }, 
@@ -30834,7 +30838,7 @@ year: 2026,
     path: "https://dancemusic06.netlify.app/The Cannons - Loving You.mp3",
        year: 2025,
       micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
    isNew: true,
     newJingle: "track9",
     jingleTiming: "delayed",
@@ -30998,7 +31002,7 @@ year: 1983
        timeCategory: "f afternoon",
   year: 1998,
 micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 isNew: true,
 newJingle: "track8",
 jingleTiming: "delayed"
@@ -31151,7 +31155,7 @@ year: 1976,
     path: "https://dancemusic09.netlify.app/Jennifer Lopez - Allright.mp3",
        timeCategory: "f afternoon",
 micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 isNew: true,
 newJingle: "track8",
 jingleTiming: "delayed",
@@ -31330,7 +31334,7 @@ year: 1977,
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 newJingle: "track6",
     jingleTiming: "delayed"
 },
@@ -31813,7 +31817,7 @@ year: 1999
     path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
         timeCategory: "f afternoon",
        micIntro: true,
-micDelay: 2000,
+micDelay: 5000,
  isNew: true,
     newJingle: "track5",
 year:2023
@@ -31865,7 +31869,7 @@ year:2023
    timeCategory: "f afternoon",
     isNew: true,
       micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
   newJingle: "track5"
 },
 
@@ -32085,7 +32089,7 @@ newJingle: "track7",
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 7000,
 newJingle: "track9",
     jingleTiming: "delayed",
 year: 1981
@@ -32102,7 +32106,7 @@ year: 1981
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 newJingle: "track8",
     jingleTiming: "delayed",
   isLoud: true,          
@@ -32138,7 +32142,7 @@ newJingle: "track6",
     timeCategory: "f evening",
     year: 1997,
     micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
     isNew: true,
     newJingle: "track5"
 },
@@ -32251,7 +32255,7 @@ year: 2026
    year:2022,
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 newJingle: "track6",
     jingleTiming: "delayed"
 
@@ -32465,7 +32469,7 @@ year: 2026
 
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 newJingle: "track7",
     jingleTiming: "delayed",
 timeCategory: "f evening",
@@ -33925,7 +33929,7 @@ year:2001
   timeCategory: "test",
     isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 newJingle: "track7",
     jingleTiming: "delayed",
 quickFade: true
@@ -33956,7 +33960,7 @@ newJingle: "track8",
     path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 4000,
 
 newJingle: "track8",
     jingleTiming: "delayed",
@@ -34451,7 +34455,7 @@ year: 1982
     path: "https://sunnydance25.netlify.app/Love Unlimited - High  Steppin Hip.mp3",
     isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 newJingle: "track8",
     jingleTiming: "delayed",
   timeCategory: "f evening-late"
@@ -35211,7 +35215,7 @@ quickFade: true,
     path: "https://sunnydance25.netlify.app/Delegation - Put a little love on Me (12inch).mp3",
       isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 7000,
 
 newJingle: "track8",
     jingleTiming: "delayed",
@@ -35374,7 +35378,7 @@ timeCategory: "f evening-late"
   timeCategory: "f evening-late",
     isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 newJingle: "track7",
     jingleTiming: "delayed",
 quickFade: true
@@ -35482,7 +35486,7 @@ timeCategory: "f afternoon"
     isLoud: true,          
     isNew: true,
     micIntro: true,
-micDelay: 2000,
+micDelay: 3000,
 newJingle: "track8",
     jingleTiming: "delayed",
   loudnessValue: 0.80,
