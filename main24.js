@@ -30572,7 +30572,7 @@ timeCategory: "f afternoon"
 
 
 
-
+/*
 
 {
     name: " Bounce Skate Roll (12inch) ",
@@ -30583,7 +30583,7 @@ timeCategory: "f afternoon"
   volumeBoost: 0.35
 },
 
-
+*/
 
 
 {
@@ -35800,7 +35800,7 @@ showNewJingleStatistics(trackList);
 
 const counts = {};
 
-trackList.forEach(track => {
+trackList.slice(0, 2).forEach(track => {
     const cat = (track.timeCategory || "").trim();
     counts[cat] = (counts[cat] || 0) + 1;
 });
@@ -37842,5 +37842,63 @@ function hideMicOnAir() {
     document.getElementById("micOnAir")?.classList.remove("active");
 }
 
+function checkNewTracksExpiry() {
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    console.log("🎶 SUNNY RADIO - NEW TRACKS CHECK 🎶");
+
+    trackList.forEach(track => {
+
+        if (!track.dateAdded) return;
+
+        const parts = track.dateAdded.split("-").map(Number);
+
+        if (parts.length !== 3) return;
+
+        const [year, month, day] = parts;
+
+        const added = new Date(year, month - 1, day);
+
+        if (
+            added.getFullYear() !== year ||
+            added.getMonth() !== month - 1 ||
+            added.getDate() !== day
+        ) {
+            console.warn("Invalid date:", track.dateAdded);
+            return;
+        }
+
+        const expiry = new Date(added);
+
+        // Exactly 6 calendar months after dateAdded
+        expiry.setMonth(expiry.getMonth() + 6);
+
+        const daysLeft = Math.ceil(
+            (expiry - today) / (1000 * 60 * 60 * 24)
+        );
+
+        const title = track.title || track.name || "Unknown track";
+
+        if (daysLeft <= 0) {
+
+            console.log(
+                `🔴 EXPIRED: ${title} | Expired: ${expiry.toLocaleDateString("nl-NL")}`
+            );
+
+        } else {
+
+            console.log(
+                `🟢 NEW: ${title} | ${daysLeft} days left | Remove: ${expiry.toLocaleDateString("nl-NL")}`
+            );
+
+        }
+
+    });
+
+}
 
 
+
+checkNewTracksExpiry();
