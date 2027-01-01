@@ -31327,8 +31327,12 @@ year:2026
 timeCategory: "f afternoon",
 volumeBoost: 3.30,
 year: 1977,
-    isNew: true,
-    newJingle: "track6"
+
+      isNew: true,
+    micIntro: true,
+micDelay: 2000,
+newJingle: "track6",
+    jingleTiming: "delayed"
 },
 
 
@@ -31808,7 +31812,9 @@ year: 1999
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnydancemusic04.netlify.app/Jessie Ware - Free Yourself.mp3",
         timeCategory: "f afternoon",
-    isNew: true,
+       micIntro: true,
+micDelay: 2000,
+ isNew: true,
     newJingle: "track5",
 year:2023
 },
@@ -31858,7 +31864,9 @@ year:2023
     path: "https://sunnydancemuziek01.netlify.app/Bebe Rexha - Looking now.mp3",
    timeCategory: "f afternoon",
     isNew: true,
-    newJingle: "track5"
+      micIntro: true,
+micDelay: 2000,
+  newJingle: "track5"
 },
 
 
@@ -32129,7 +32137,8 @@ newJingle: "track6",
     path: "https://dancemusic09.netlify.app/Candi Station - You Got The Love (1997).mp3",
     timeCategory: "f evening",
     year: 1997,
-
+    micIntro: true,
+micDelay: 2000,
     isNew: true,
     newJingle: "track5"
 },
@@ -32518,8 +32527,6 @@ timeCategory: "f evening"
 
 
 
-      isNew: true,
-    micIntro: true,
 micDelay: 2000,
 newJingle: "track1",
     jingleTiming: "delayed"
@@ -33801,7 +33808,7 @@ jingleTiming: "delayed",
 },
 
 
-
+/*
 
 {
     name: "  Lessons In Love",
@@ -33813,7 +33820,7 @@ jingleTiming: "delayed",
 },
 
 
-
+*/
 
 
 
